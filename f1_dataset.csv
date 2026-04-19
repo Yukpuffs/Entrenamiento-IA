@@ -1,0 +1,2980 @@
+season,round,driverId,constructorId,GridPosition,FinishingPosition,Points,Status,IsWinner,raceName
+2018,1,5,,3.0,1.0,25.0,Finished,1,Australian Grand Prix
+2018,1,44,,1.0,2.0,18.0,Finished,0,Australian Grand Prix
+2018,1,7,,2.0,3.0,15.0,Finished,0,Australian Grand Prix
+2018,1,3,,8.0,4.0,12.0,Finished,0,Australian Grand Prix
+2018,1,14,,10.0,5.0,10.0,Finished,0,Australian Grand Prix
+2018,1,33,,4.0,6.0,8.0,Finished,0,Australian Grand Prix
+2018,1,27,,7.0,7.0,6.0,Finished,0,Australian Grand Prix
+2018,1,77,,15.0,8.0,4.0,Finished,0,Australian Grand Prix
+2018,1,2,,11.0,9.0,2.0,Finished,0,Australian Grand Prix
+2018,1,55,,9.0,10.0,1.0,Finished,0,Australian Grand Prix
+2018,1,11,,12.0,11.0,0.0,Finished,0,Australian Grand Prix
+2018,1,31,,14.0,12.0,0.0,Finished,0,Australian Grand Prix
+2018,1,16,,18.0,13.0,0.0,Finished,0,Australian Grand Prix
+2018,1,18,,13.0,14.0,0.0,Finished,0,Australian Grand Prix
+2018,1,28,,16.0,15.0,0.0,+1 Lap,0,Australian Grand Prix
+2018,1,8,,6.0,16.0,0.0,Wheel,0,Australian Grand Prix
+2018,1,20,,5.0,17.0,0.0,Wheel,0,Australian Grand Prix
+2018,1,10,,20.0,18.0,0.0,Engine,0,Australian Grand Prix
+2018,1,9,,17.0,19.0,0.0,Steering,0,Australian Grand Prix
+2018,1,35,,19.0,20.0,0.0,Brakes,0,Australian Grand Prix
+2018,2,5,,1.0,1.0,25.0,Finished,1,Bahrain Grand Prix
+2018,2,77,,3.0,2.0,18.0,Finished,0,Bahrain Grand Prix
+2018,2,44,,9.0,3.0,15.0,Finished,0,Bahrain Grand Prix
+2018,2,10,,5.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2018,2,20,,6.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2018,2,27,,7.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2018,2,14,,13.0,7.0,6.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,2,,14.0,8.0,4.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,9,,17.0,9.0,2.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,31,,8.0,10.0,1.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,55,,10.0,11.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,16,,19.0,12.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,8,,16.0,13.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,18,,20.0,14.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,35,,18.0,15.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,11,,12.0,16.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,28,,11.0,17.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2018,2,7,,2.0,18.0,0.0,Wheel,0,Bahrain Grand Prix
+2018,2,33,,15.0,19.0,0.0,Puncture,0,Bahrain Grand Prix
+2018,2,3,,4.0,20.0,0.0,Electrical,0,Bahrain Grand Prix
+2018,3,3,,6.0,1.0,25.0,Finished,1,Chinese Grand Prix
+2018,3,77,,3.0,2.0,18.0,Finished,0,Chinese Grand Prix
+2018,3,7,,2.0,3.0,15.0,Finished,0,Chinese Grand Prix
+2018,3,44,,4.0,4.0,12.0,Finished,0,Chinese Grand Prix
+2018,3,33,,5.0,5.0,10.0,Finished,0,Chinese Grand Prix
+2018,3,27,,7.0,6.0,8.0,Finished,0,Chinese Grand Prix
+2018,3,14,,13.0,7.0,6.0,Finished,0,Chinese Grand Prix
+2018,3,5,,1.0,8.0,4.0,Finished,0,Chinese Grand Prix
+2018,3,55,,9.0,9.0,2.0,Finished,0,Chinese Grand Prix
+2018,3,20,,11.0,10.0,1.0,Finished,0,Chinese Grand Prix
+2018,3,31,,12.0,11.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,11,,8.0,12.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,2,,14.0,13.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,18,,18.0,14.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,35,,16.0,15.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,9,,20.0,16.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,8,,10.0,17.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,10,,17.0,18.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,16,,19.0,19.0,0.0,Finished,0,Chinese Grand Prix
+2018,3,28,,15.0,20.0,0.0,Collision damage,0,Chinese Grand Prix
+2018,4,44,,2.0,1.0,25.0,Finished,1,Azerbaijan Grand Prix
+2018,4,7,,6.0,2.0,18.0,Finished,0,Azerbaijan Grand Prix
+2018,4,11,,8.0,3.0,15.0,Finished,0,Azerbaijan Grand Prix
+2018,4,5,,1.0,4.0,12.0,Finished,0,Azerbaijan Grand Prix
+2018,4,55,,9.0,5.0,10.0,Finished,0,Azerbaijan Grand Prix
+2018,4,16,,13.0,6.0,8.0,Finished,0,Azerbaijan Grand Prix
+2018,4,14,,12.0,7.0,6.0,Finished,0,Azerbaijan Grand Prix
+2018,4,18,,10.0,8.0,4.0,Finished,0,Azerbaijan Grand Prix
+2018,4,2,,16.0,9.0,2.0,Finished,0,Azerbaijan Grand Prix
+2018,4,28,,19.0,10.0,1.0,Finished,0,Azerbaijan Grand Prix
+2018,4,9,,18.0,11.0,0.0,Finished,0,Azerbaijan Grand Prix
+2018,4,10,,17.0,12.0,0.0,Finished,0,Azerbaijan Grand Prix
+2018,4,20,,15.0,13.0,0.0,Finished,0,Azerbaijan Grand Prix
+2018,4,77,,3.0,14.0,0.0,Puncture,0,Azerbaijan Grand Prix
+2018,4,8,,20.0,15.0,0.0,Accident,0,Azerbaijan Grand Prix
+2018,4,33,,5.0,16.0,0.0,Collision,0,Azerbaijan Grand Prix
+2018,4,3,,4.0,17.0,0.0,Collision,0,Azerbaijan Grand Prix
+2018,4,27,,14.0,18.0,0.0,Accident,0,Azerbaijan Grand Prix
+2018,4,31,,7.0,19.0,0.0,Collision,0,Azerbaijan Grand Prix
+2018,4,35,,11.0,20.0,0.0,Collision,0,Azerbaijan Grand Prix
+2018,5,44,,1.0,1.0,25.0,Finished,1,Spanish Grand Prix
+2018,5,77,,2.0,2.0,18.0,Finished,0,Spanish Grand Prix
+2018,5,33,,5.0,3.0,15.0,Finished,0,Spanish Grand Prix
+2018,5,5,,3.0,4.0,12.0,Finished,0,Spanish Grand Prix
+2018,5,3,,6.0,5.0,10.0,Finished,0,Spanish Grand Prix
+2018,5,20,,7.0,6.0,8.0,+1 Lap,0,Spanish Grand Prix
+2018,5,55,,9.0,7.0,6.0,+1 Lap,0,Spanish Grand Prix
+2018,5,14,,8.0,8.0,4.0,+1 Lap,0,Spanish Grand Prix
+2018,5,11,,15.0,9.0,2.0,+2 Laps,0,Spanish Grand Prix
+2018,5,16,,14.0,10.0,1.0,+2 Laps,0,Spanish Grand Prix
+2018,5,18,,18.0,11.0,0.0,+2 Laps,0,Spanish Grand Prix
+2018,5,28,,20.0,12.0,0.0,+2 Laps,0,Spanish Grand Prix
+2018,5,9,,17.0,13.0,0.0,+2 Laps,0,Spanish Grand Prix
+2018,5,35,,19.0,14.0,0.0,+3 Laps,0,Spanish Grand Prix
+2018,5,2,,11.0,15.0,0.0,Gearbox,0,Spanish Grand Prix
+2018,5,31,,13.0,16.0,0.0,Oil leak,0,Spanish Grand Prix
+2018,5,7,,4.0,17.0,0.0,Turbo,0,Spanish Grand Prix
+2018,5,8,,10.0,18.0,0.0,Collision,0,Spanish Grand Prix
+2018,5,10,,12.0,19.0,0.0,Collision,0,Spanish Grand Prix
+2018,5,27,,16.0,20.0,0.0,Collision,0,Spanish Grand Prix
+2018,6,3,,1.0,1.0,25.0,Finished,1,Monaco Grand Prix
+2018,6,5,,2.0,2.0,18.0,Finished,0,Monaco Grand Prix
+2018,6,44,,3.0,3.0,15.0,Finished,0,Monaco Grand Prix
+2018,6,7,,4.0,4.0,12.0,Finished,0,Monaco Grand Prix
+2018,6,77,,5.0,5.0,10.0,Finished,0,Monaco Grand Prix
+2018,6,31,,6.0,6.0,8.0,Finished,0,Monaco Grand Prix
+2018,6,10,,10.0,7.0,6.0,Finished,0,Monaco Grand Prix
+2018,6,27,,11.0,8.0,4.0,Finished,0,Monaco Grand Prix
+2018,6,33,,20.0,9.0,2.0,Finished,0,Monaco Grand Prix
+2018,6,55,,8.0,10.0,1.0,Finished,0,Monaco Grand Prix
+2018,6,9,,16.0,11.0,0.0,Finished,0,Monaco Grand Prix
+2018,6,11,,9.0,12.0,0.0,Finished,0,Monaco Grand Prix
+2018,6,20,,19.0,13.0,0.0,Finished,0,Monaco Grand Prix
+2018,6,2,,12.0,14.0,0.0,+1 Lap,0,Monaco Grand Prix
+2018,6,8,,18.0,15.0,0.0,+1 Lap,0,Monaco Grand Prix
+2018,6,35,,13.0,16.0,0.0,+1 Lap,0,Monaco Grand Prix
+2018,6,18,,17.0,17.0,0.0,+2 Laps,0,Monaco Grand Prix
+2018,6,16,,14.0,18.0,0.0,Collision,0,Monaco Grand Prix
+2018,6,28,,15.0,19.0,0.0,Collision,0,Monaco Grand Prix
+2018,6,14,,7.0,20.0,0.0,Gearbox,0,Monaco Grand Prix
+2018,7,5,,1.0,1.0,25.0,Finished,1,Canadian Grand Prix
+2018,7,77,,2.0,2.0,18.0,Finished,0,Canadian Grand Prix
+2018,7,33,,3.0,3.0,15.0,Finished,0,Canadian Grand Prix
+2018,7,3,,6.0,4.0,12.0,Finished,0,Canadian Grand Prix
+2018,7,44,,4.0,5.0,10.0,Finished,0,Canadian Grand Prix
+2018,7,7,,5.0,6.0,8.0,Finished,0,Canadian Grand Prix
+2018,7,27,,7.0,7.0,6.0,+1 Lap,0,Canadian Grand Prix
+2018,7,55,,9.0,8.0,4.0,+1 Lap,0,Canadian Grand Prix
+2018,7,31,,8.0,9.0,2.0,+1 Lap,0,Canadian Grand Prix
+2018,7,16,,13.0,10.0,1.0,+1 Lap,0,Canadian Grand Prix
+2018,7,10,,16.0,11.0,0.0,+1 Lap,0,Canadian Grand Prix
+2018,7,8,,20.0,12.0,0.0,+1 Lap,0,Canadian Grand Prix
+2018,7,20,,11.0,13.0,0.0,+1 Lap,0,Canadian Grand Prix
+2018,7,11,,10.0,14.0,0.0,+1 Lap,0,Canadian Grand Prix
+2018,7,9,,19.0,15.0,0.0,+2 Laps,0,Canadian Grand Prix
+2018,7,2,,15.0,16.0,0.0,+2 Laps,0,Canadian Grand Prix
+2018,7,35,,18.0,17.0,0.0,+2 Laps,0,Canadian Grand Prix
+2018,7,14,,14.0,18.0,0.0,Exhaust,0,Canadian Grand Prix
+2018,7,28,,12.0,19.0,0.0,Collision,0,Canadian Grand Prix
+2018,7,18,,17.0,20.0,0.0,Collision,0,Canadian Grand Prix
+2018,8,44,,1.0,1.0,25.0,Finished,1,French Grand Prix
+2018,8,33,,4.0,2.0,18.0,Finished,0,French Grand Prix
+2018,8,7,,6.0,3.0,15.0,Finished,0,French Grand Prix
+2018,8,3,,5.0,4.0,12.0,Finished,0,French Grand Prix
+2018,8,5,,3.0,5.0,10.0,Finished,0,French Grand Prix
+2018,8,20,,9.0,6.0,8.0,Finished,0,French Grand Prix
+2018,8,77,,2.0,7.0,6.0,Finished,0,French Grand Prix
+2018,8,55,,7.0,8.0,4.0,Finished,0,French Grand Prix
+2018,8,27,,12.0,9.0,2.0,Finished,0,French Grand Prix
+2018,8,16,,8.0,10.0,1.0,Finished,0,French Grand Prix
+2018,8,8,,10.0,11.0,0.0,+1 Lap,0,French Grand Prix
+2018,8,2,,17.0,12.0,0.0,+1 Lap,0,French Grand Prix
+2018,8,9,,15.0,13.0,0.0,+1 Lap,0,French Grand Prix
+2018,8,28,,20.0,14.0,0.0,+1 Lap,0,French Grand Prix
+2018,8,35,,18.0,15.0,0.0,+1 Lap,0,French Grand Prix
+2018,8,14,,16.0,16.0,0.0,Wheel,0,French Grand Prix
+2018,8,18,,19.0,17.0,0.0,Puncture,0,French Grand Prix
+2018,8,11,,13.0,18.0,0.0,Engine,0,French Grand Prix
+2018,8,31,,11.0,19.0,0.0,Collision,0,French Grand Prix
+2018,8,10,,14.0,20.0,0.0,Collision,0,French Grand Prix
+2018,9,33,,4.0,1.0,25.0,Finished,1,Austrian Grand Prix
+2018,9,7,,3.0,2.0,18.0,Finished,0,Austrian Grand Prix
+2018,9,5,,6.0,3.0,15.0,Finished,0,Austrian Grand Prix
+2018,9,8,,5.0,4.0,12.0,+1 Lap,0,Austrian Grand Prix
+2018,9,20,,8.0,5.0,10.0,+1 Lap,0,Austrian Grand Prix
+2018,9,31,,11.0,6.0,8.0,+1 Lap,0,Austrian Grand Prix
+2018,9,11,,16.0,7.0,6.0,+1 Lap,0,Austrian Grand Prix
+2018,9,14,,13.0,8.0,4.0,+1 Lap,0,Austrian Grand Prix
+2018,9,16,,18.0,9.0,2.0,+1 Lap,0,Austrian Grand Prix
+2018,9,9,,20.0,10.0,1.0,+1 Lap,0,Austrian Grand Prix
+2018,9,10,,12.0,11.0,0.0,+1 Lap,0,Austrian Grand Prix
+2018,9,55,,9.0,12.0,0.0,+1 Lap,0,Austrian Grand Prix
+2018,9,35,,17.0,13.0,0.0,+2 Laps,0,Austrian Grand Prix
+2018,9,18,,14.0,14.0,0.0,+2 Laps,0,Austrian Grand Prix
+2018,9,2,,15.0,15.0,0.0,Collision damage,0,Austrian Grand Prix
+2018,9,44,,2.0,16.0,0.0,Fuel pressure,0,Austrian Grand Prix
+2018,9,28,,19.0,17.0,0.0,Hydraulics,0,Austrian Grand Prix
+2018,9,3,,7.0,18.0,0.0,Exhaust,0,Austrian Grand Prix
+2018,9,77,,1.0,19.0,0.0,Hydraulics,0,Austrian Grand Prix
+2018,9,27,,10.0,20.0,0.0,Engine,0,Austrian Grand Prix
+2018,10,5,,2.0,1.0,25.0,Finished,1,British Grand Prix
+2018,10,44,,1.0,2.0,18.0,Finished,0,British Grand Prix
+2018,10,7,,3.0,3.0,15.0,Finished,0,British Grand Prix
+2018,10,77,,4.0,4.0,12.0,Finished,0,British Grand Prix
+2018,10,3,,6.0,5.0,10.0,Finished,0,British Grand Prix
+2018,10,27,,11.0,6.0,8.0,Finished,0,British Grand Prix
+2018,10,31,,10.0,7.0,6.0,Finished,0,British Grand Prix
+2018,10,14,,13.0,8.0,4.0,Finished,0,British Grand Prix
+2018,10,20,,7.0,9.0,2.0,Finished,0,British Grand Prix
+2018,10,11,,12.0,10.0,1.0,Finished,0,British Grand Prix
+2018,10,2,,17.0,11.0,0.0,Finished,0,British Grand Prix
+2018,10,18,,19.0,12.0,0.0,Finished,0,British Grand Prix
+2018,10,10,,14.0,13.0,0.0,Finished,0,British Grand Prix
+2018,10,35,,18.0,14.0,0.0,Finished,0,British Grand Prix
+2018,10,33,,5.0,15.0,0.0,Brakes,0,British Grand Prix
+2018,10,8,,8.0,16.0,0.0,Collision,0,British Grand Prix
+2018,10,55,,16.0,17.0,0.0,Collision,0,British Grand Prix
+2018,10,9,,15.0,18.0,0.0,Accident,0,British Grand Prix
+2018,10,16,,9.0,19.0,0.0,Tyre,0,British Grand Prix
+2018,10,28,,0.0,20.0,0.0,Power Unit,0,British Grand Prix
+2018,11,44,,14.0,1.0,25.0,Finished,1,German Grand Prix
+2018,11,77,,2.0,2.0,18.0,Finished,0,German Grand Prix
+2018,11,7,,3.0,3.0,15.0,Finished,0,German Grand Prix
+2018,11,33,,4.0,4.0,12.0,Finished,0,German Grand Prix
+2018,11,27,,7.0,5.0,10.0,Finished,0,German Grand Prix
+2018,11,8,,6.0,6.0,8.0,Finished,0,German Grand Prix
+2018,11,11,,10.0,7.0,6.0,Finished,0,German Grand Prix
+2018,11,31,,15.0,8.0,4.0,Finished,0,German Grand Prix
+2018,11,9,,13.0,9.0,2.0,Finished,0,German Grand Prix
+2018,11,28,,17.0,10.0,1.0,Finished,0,German Grand Prix
+2018,11,20,,5.0,11.0,0.0,Finished,0,German Grand Prix
+2018,11,55,,8.0,12.0,0.0,Finished,0,German Grand Prix
+2018,11,2,,19.0,13.0,0.0,Finished,0,German Grand Prix
+2018,11,10,,16.0,14.0,0.0,+1 Lap,0,German Grand Prix
+2018,11,16,,9.0,15.0,0.0,+1 Lap,0,German Grand Prix
+2018,11,14,,11.0,16.0,0.0,Retired,0,German Grand Prix
+2018,11,18,,18.0,17.0,0.0,Engine,0,German Grand Prix
+2018,11,5,,1.0,18.0,0.0,Accident,0,German Grand Prix
+2018,11,35,,12.0,19.0,0.0,Engine,0,German Grand Prix
+2018,11,3,,20.0,20.0,0.0,Engine,0,German Grand Prix
+2018,12,44,,1.0,1.0,25.0,Finished,1,Hungarian Grand Prix
+2018,12,5,,4.0,2.0,18.0,Finished,0,Hungarian Grand Prix
+2018,12,7,,3.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2018,12,3,,12.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2018,12,77,,2.0,5.0,10.0,Finished,0,Hungarian Grand Prix
+2018,12,10,,6.0,6.0,8.0,Finished,0,Hungarian Grand Prix
+2018,12,20,,9.0,7.0,6.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,14,,11.0,8.0,4.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,55,,5.0,9.0,2.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,8,,10.0,10.0,1.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,28,,8.0,11.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,27,,13.0,12.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,31,,18.0,13.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,11,,19.0,14.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2018,12,9,,14.0,15.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2018,12,35,,20.0,16.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2018,12,18,,15.0,17.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2018,12,2,,16.0,18.0,0.0,Gearbox,0,Hungarian Grand Prix
+2018,12,33,,7.0,19.0,0.0,Power loss,0,Hungarian Grand Prix
+2018,12,16,,17.0,20.0,0.0,Suspension,0,Hungarian Grand Prix
+2018,13,5,,2.0,1.0,25.0,Finished,1,Belgian Grand Prix
+2018,13,44,,1.0,2.0,18.0,Finished,0,Belgian Grand Prix
+2018,13,33,,7.0,3.0,15.0,Finished,0,Belgian Grand Prix
+2018,13,77,,19.0,4.0,12.0,Finished,0,Belgian Grand Prix
+2018,13,11,,4.0,5.0,10.0,Finished,0,Belgian Grand Prix
+2018,13,31,,3.0,6.0,8.0,Finished,0,Belgian Grand Prix
+2018,13,8,,5.0,7.0,6.0,Finished,0,Belgian Grand Prix
+2018,13,20,,9.0,8.0,4.0,Finished,0,Belgian Grand Prix
+2018,13,10,,10.0,9.0,2.0,Finished,0,Belgian Grand Prix
+2018,13,9,,13.0,10.0,1.0,+1 Lap,0,Belgian Grand Prix
+2018,13,55,,14.0,11.0,0.0,+1 Lap,0,Belgian Grand Prix
+2018,13,35,,16.0,12.0,0.0,+1 Lap,0,Belgian Grand Prix
+2018,13,18,,17.0,13.0,0.0,+1 Lap,0,Belgian Grand Prix
+2018,13,28,,11.0,14.0,0.0,+1 Lap,0,Belgian Grand Prix
+2018,13,2,,18.0,15.0,0.0,+1 Lap,0,Belgian Grand Prix
+2018,13,3,,8.0,16.0,0.0,Retired,0,Belgian Grand Prix
+2018,13,7,,6.0,17.0,0.0,Brakes,0,Belgian Grand Prix
+2018,13,16,,12.0,18.0,0.0,Accident,0,Belgian Grand Prix
+2018,13,14,,15.0,19.0,0.0,Accident,0,Belgian Grand Prix
+2018,13,27,,20.0,20.0,0.0,Accident,0,Belgian Grand Prix
+2018,14,44,,3.0,1.0,25.0,Finished,1,Italian Grand Prix
+2018,14,7,,1.0,2.0,18.0,Finished,0,Italian Grand Prix
+2018,14,77,,4.0,3.0,15.0,Finished,0,Italian Grand Prix
+2018,14,5,,2.0,4.0,12.0,Finished,0,Italian Grand Prix
+2018,14,33,,5.0,5.0,10.0,Finished,0,Italian Grand Prix
+2018,14,31,,8.0,6.0,8.0,Finished,0,Italian Grand Prix
+2018,14,11,,14.0,7.0,6.0,Finished,0,Italian Grand Prix
+2018,14,55,,7.0,8.0,4.0,Finished,0,Italian Grand Prix
+2018,14,18,,10.0,9.0,2.0,+1 Lap,0,Italian Grand Prix
+2018,14,35,,12.0,10.0,1.0,+1 Lap,0,Italian Grand Prix
+2018,14,16,,15.0,11.0,0.0,+1 Lap,0,Italian Grand Prix
+2018,14,2,,17.0,12.0,0.0,+1 Lap,0,Italian Grand Prix
+2018,14,27,,20.0,13.0,0.0,+1 Lap,0,Italian Grand Prix
+2018,14,10,,9.0,14.0,0.0,+1 Lap,0,Italian Grand Prix
+2018,14,9,,18.0,15.0,0.0,+1 Lap,0,Italian Grand Prix
+2018,14,20,,11.0,16.0,0.0,+1 Lap,0,Italian Grand Prix
+2018,14,3,,19.0,17.0,0.0,Engine,0,Italian Grand Prix
+2018,14,14,,13.0,18.0,0.0,Engine,0,Italian Grand Prix
+2018,14,28,,16.0,19.0,0.0,Brakes,0,Italian Grand Prix
+2018,14,8,,6.0,20.0,0.0,Disqualified,0,Italian Grand Prix
+2018,15,44,,1.0,1.0,25.0,Finished,1,Singapore Grand Prix
+2018,15,33,,2.0,2.0,18.0,Finished,0,Singapore Grand Prix
+2018,15,5,,3.0,3.0,15.0,Finished,0,Singapore Grand Prix
+2018,15,77,,4.0,4.0,12.0,Finished,0,Singapore Grand Prix
+2018,15,7,,5.0,5.0,10.0,Finished,0,Singapore Grand Prix
+2018,15,3,,6.0,6.0,8.0,Finished,0,Singapore Grand Prix
+2018,15,14,,11.0,7.0,6.0,Finished,0,Singapore Grand Prix
+2018,15,55,,12.0,8.0,4.0,+1 Lap,0,Singapore Grand Prix
+2018,15,16,,13.0,9.0,2.0,+1 Lap,0,Singapore Grand Prix
+2018,15,27,,10.0,10.0,1.0,+1 Lap,0,Singapore Grand Prix
+2018,15,9,,14.0,11.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,2,,18.0,12.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,10,,15.0,13.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,18,,20.0,14.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,8,,8.0,15.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,11,,7.0,16.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,28,,17.0,17.0,0.0,+1 Lap,0,Singapore Grand Prix
+2018,15,20,,16.0,18.0,0.0,+2 Laps,0,Singapore Grand Prix
+2018,15,35,,19.0,19.0,0.0,+2 Laps,0,Singapore Grand Prix
+2018,15,31,,9.0,20.0,0.0,Collision,0,Singapore Grand Prix
+2018,16,44,,2.0,1.0,25.0,Finished,1,Russian Grand Prix
+2018,16,77,,1.0,2.0,18.0,Finished,0,Russian Grand Prix
+2018,16,5,,3.0,3.0,15.0,Finished,0,Russian Grand Prix
+2018,16,7,,4.0,4.0,12.0,Finished,0,Russian Grand Prix
+2018,16,33,,19.0,5.0,10.0,Finished,0,Russian Grand Prix
+2018,16,3,,18.0,6.0,8.0,Finished,0,Russian Grand Prix
+2018,16,16,,7.0,7.0,6.0,Finished,0,Russian Grand Prix
+2018,16,20,,5.0,8.0,4.0,+1 Lap,0,Russian Grand Prix
+2018,16,31,,6.0,9.0,2.0,+1 Lap,0,Russian Grand Prix
+2018,16,11,,8.0,10.0,1.0,+1 Lap,0,Russian Grand Prix
+2018,16,8,,9.0,11.0,0.0,+1 Lap,0,Russian Grand Prix
+2018,16,27,,12.0,12.0,0.0,+1 Lap,0,Russian Grand Prix
+2018,16,9,,10.0,13.0,0.0,+1 Lap,0,Russian Grand Prix
+2018,16,14,,16.0,14.0,0.0,+1 Lap,0,Russian Grand Prix
+2018,16,18,,14.0,15.0,0.0,+1 Lap,0,Russian Grand Prix
+2018,16,2,,15.0,16.0,0.0,+2 Laps,0,Russian Grand Prix
+2018,16,55,,11.0,17.0,0.0,+2 Laps,0,Russian Grand Prix
+2018,16,35,,13.0,18.0,0.0,+2 Laps,0,Russian Grand Prix
+2018,16,10,,17.0,19.0,0.0,Brakes,0,Russian Grand Prix
+2018,16,28,,20.0,20.0,0.0,Brakes,0,Russian Grand Prix
+2018,17,44,,1.0,1.0,25.0,Finished,1,Japanese Grand Prix
+2018,17,77,,2.0,2.0,18.0,Finished,0,Japanese Grand Prix
+2018,17,33,,3.0,3.0,15.0,Finished,0,Japanese Grand Prix
+2018,17,3,,15.0,4.0,12.0,Finished,0,Japanese Grand Prix
+2018,17,7,,4.0,5.0,10.0,Finished,0,Japanese Grand Prix
+2018,17,5,,8.0,6.0,8.0,Finished,0,Japanese Grand Prix
+2018,17,11,,9.0,7.0,6.0,Finished,0,Japanese Grand Prix
+2018,17,8,,5.0,8.0,4.0,Finished,0,Japanese Grand Prix
+2018,17,31,,11.0,9.0,2.0,Finished,0,Japanese Grand Prix
+2018,17,55,,13.0,10.0,1.0,+1 Lap,0,Japanese Grand Prix
+2018,17,10,,7.0,11.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,9,,20.0,12.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,28,,6.0,13.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,14,,18.0,14.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,2,,19.0,15.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,35,,17.0,16.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,18,,14.0,17.0,0.0,+1 Lap,0,Japanese Grand Prix
+2018,17,16,,10.0,18.0,0.0,Mechanical,0,Japanese Grand Prix
+2018,17,27,,16.0,19.0,0.0,Engine,0,Japanese Grand Prix
+2018,17,20,,12.0,20.0,0.0,Collision damage,0,Japanese Grand Prix
+2018,18,7,,2.0,1.0,25.0,Finished,1,United States Grand Prix
+2018,18,33,,18.0,2.0,18.0,Finished,0,United States Grand Prix
+2018,18,44,,1.0,3.0,15.0,Finished,0,United States Grand Prix
+2018,18,5,,5.0,4.0,12.0,Finished,0,United States Grand Prix
+2018,18,77,,3.0,5.0,10.0,Finished,0,United States Grand Prix
+2018,18,27,,7.0,6.0,8.0,Finished,0,United States Grand Prix
+2018,18,55,,11.0,7.0,6.0,Finished,0,United States Grand Prix
+2018,18,11,,10.0,8.0,4.0,Finished,0,United States Grand Prix
+2018,18,28,,20.0,9.0,2.0,+1 Lap,0,United States Grand Prix
+2018,18,9,,16.0,10.0,1.0,+1 Lap,0,United States Grand Prix
+2018,18,2,,17.0,11.0,0.0,+1 Lap,0,United States Grand Prix
+2018,18,10,,19.0,12.0,0.0,+1 Lap,0,United States Grand Prix
+2018,18,35,,14.0,13.0,0.0,+1 Lap,0,United States Grand Prix
+2018,18,18,,15.0,14.0,0.0,+2 Laps,0,United States Grand Prix
+2018,18,16,,9.0,15.0,0.0,Collision damage,0,United States Grand Prix
+2018,18,3,,4.0,16.0,0.0,Battery,0,United States Grand Prix
+2018,18,8,,8.0,17.0,0.0,Collision damage,0,United States Grand Prix
+2018,18,14,,13.0,18.0,0.0,Collision,0,United States Grand Prix
+2018,18,31,,6.0,19.0,0.0,Disqualified,0,United States Grand Prix
+2018,18,20,,12.0,20.0,0.0,Disqualified,0,United States Grand Prix
+2018,19,33,,2.0,1.0,25.0,Finished,1,Mexican Grand Prix
+2018,19,5,,4.0,2.0,18.0,Finished,0,Mexican Grand Prix
+2018,19,7,,6.0,3.0,15.0,Finished,0,Mexican Grand Prix
+2018,19,44,,3.0,4.0,12.0,Finished,0,Mexican Grand Prix
+2018,19,77,,5.0,5.0,10.0,+1 Lap,0,Mexican Grand Prix
+2018,19,27,,7.0,6.0,8.0,+2 Laps,0,Mexican Grand Prix
+2018,19,16,,9.0,7.0,6.0,+2 Laps,0,Mexican Grand Prix
+2018,19,2,,15.0,8.0,4.0,+2 Laps,0,Mexican Grand Prix
+2018,19,9,,10.0,9.0,2.0,+2 Laps,0,Mexican Grand Prix
+2018,19,10,,20.0,10.0,1.0,+2 Laps,0,Mexican Grand Prix
+2018,19,31,,11.0,11.0,0.0,+2 Laps,0,Mexican Grand Prix
+2018,19,18,,17.0,12.0,0.0,+2 Laps,0,Mexican Grand Prix
+2018,19,35,,19.0,13.0,0.0,+2 Laps,0,Mexican Grand Prix
+2018,19,28,,14.0,14.0,0.0,+2 Laps,0,Mexican Grand Prix
+2018,19,20,,16.0,15.0,0.0,+2 Laps,0,Mexican Grand Prix
+2018,19,8,,18.0,16.0,0.0,+3 Laps,0,Mexican Grand Prix
+2018,19,3,,1.0,17.0,0.0,Engine,0,Mexican Grand Prix
+2018,19,11,,13.0,18.0,0.0,Brakes,0,Mexican Grand Prix
+2018,19,55,,8.0,19.0,0.0,Suspension,0,Mexican Grand Prix
+2018,19,14,,12.0,20.0,0.0,Engine,0,Mexican Grand Prix
+2018,20,44,,1.0,1.0,25.0,Finished,1,Brazilian Grand Prix
+2018,20,33,,5.0,2.0,18.0,Finished,0,Brazilian Grand Prix
+2018,20,7,,4.0,3.0,15.0,Finished,0,Brazilian Grand Prix
+2018,20,3,,11.0,4.0,12.0,Finished,0,Brazilian Grand Prix
+2018,20,77,,3.0,5.0,10.0,Finished,0,Brazilian Grand Prix
+2018,20,5,,2.0,6.0,8.0,Finished,0,Brazilian Grand Prix
+2018,20,16,,7.0,7.0,6.0,Finished,0,Brazilian Grand Prix
+2018,20,8,,8.0,8.0,4.0,Finished,0,Brazilian Grand Prix
+2018,20,20,,10.0,9.0,2.0,Finished,0,Brazilian Grand Prix
+2018,20,11,,12.0,10.0,1.0,+1 Lap,0,Brazilian Grand Prix
+2018,20,28,,16.0,11.0,0.0,+1 Lap,0,Brazilian Grand Prix
+2018,20,55,,15.0,12.0,0.0,+1 Lap,0,Brazilian Grand Prix
+2018,20,10,,9.0,13.0,0.0,+1 Lap,0,Brazilian Grand Prix
+2018,20,2,,20.0,14.0,0.0,+1 Lap,0,Brazilian Grand Prix
+2018,20,31,,18.0,15.0,0.0,+1 Lap,0,Brazilian Grand Prix
+2018,20,35,,14.0,16.0,0.0,+2 Laps,0,Brazilian Grand Prix
+2018,20,14,,17.0,17.0,0.0,+2 Laps,0,Brazilian Grand Prix
+2018,20,18,,19.0,18.0,0.0,+2 Laps,0,Brazilian Grand Prix
+2018,20,27,,13.0,19.0,0.0,Overheating,0,Brazilian Grand Prix
+2018,20,9,,6.0,20.0,0.0,Collision,0,Brazilian Grand Prix
+2018,21,44,,1.0,1.0,25.0,Finished,1,Abu Dhabi Grand Prix
+2018,21,5,,3.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,33,,6.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,3,,5.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,77,,2.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,55,,11.0,6.0,8.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,16,,8.0,7.0,6.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,11,,14.0,8.0,4.0,Finished,0,Abu Dhabi Grand Prix
+2018,21,8,,7.0,9.0,2.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,20,,13.0,10.0,1.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,14,,15.0,11.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,28,,16.0,12.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,18,,20.0,13.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,2,,18.0,14.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,35,,19.0,15.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2018,21,10,,17.0,16.0,0.0,Engine,0,Abu Dhabi Grand Prix
+2018,21,31,,9.0,17.0,0.0,Engine,0,Abu Dhabi Grand Prix
+2018,21,9,,12.0,18.0,0.0,Power loss,0,Abu Dhabi Grand Prix
+2018,21,7,,4.0,19.0,0.0,Power loss,0,Abu Dhabi Grand Prix
+2018,21,27,,10.0,20.0,0.0,Collision,0,Abu Dhabi Grand Prix
+2019,1,77,,2.0,1.0,26.0,Finished,1,Australian Grand Prix
+2019,1,44,,1.0,2.0,18.0,Finished,0,Australian Grand Prix
+2019,1,33,,4.0,3.0,15.0,Finished,0,Australian Grand Prix
+2019,1,5,,3.0,4.0,12.0,Finished,0,Australian Grand Prix
+2019,1,16,,5.0,5.0,10.0,Finished,0,Australian Grand Prix
+2019,1,20,,7.0,6.0,8.0,Finished,0,Australian Grand Prix
+2019,1,27,,11.0,7.0,6.0,+1 Lap,0,Australian Grand Prix
+2019,1,7,,9.0,8.0,4.0,+1 Lap,0,Australian Grand Prix
+2019,1,18,,16.0,9.0,2.0,+1 Lap,0,Australian Grand Prix
+2019,1,26,,15.0,10.0,1.0,+1 Lap,0,Australian Grand Prix
+2019,1,10,,17.0,11.0,0.0,+1 Lap,0,Australian Grand Prix
+2019,1,4,,8.0,12.0,0.0,+1 Lap,0,Australian Grand Prix
+2019,1,11,,10.0,13.0,0.0,+1 Lap,0,Australian Grand Prix
+2019,1,23,,13.0,14.0,0.0,+1 Lap,0,Australian Grand Prix
+2019,1,99,,14.0,15.0,0.0,+1 Lap,0,Australian Grand Prix
+2019,1,63,,19.0,16.0,0.0,+2 Laps,0,Australian Grand Prix
+2019,1,88,,20.0,17.0,0.0,+3 Laps,0,Australian Grand Prix
+2019,1,8,,6.0,18.0,0.0,Wheel,0,Australian Grand Prix
+2019,1,3,,12.0,19.0,0.0,Damage,0,Australian Grand Prix
+2019,1,55,,18.0,20.0,0.0,Engine,0,Australian Grand Prix
+2019,2,44,,3.0,1.0,25.0,Finished,1,Bahrain Grand Prix
+2019,2,77,,4.0,2.0,18.0,Finished,0,Bahrain Grand Prix
+2019,2,16,,1.0,3.0,16.0,Finished,0,Bahrain Grand Prix
+2019,2,33,,5.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2019,2,5,,2.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2019,2,4,,9.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2019,2,7,,8.0,7.0,6.0,Finished,0,Bahrain Grand Prix
+2019,2,10,,13.0,8.0,4.0,Finished,0,Bahrain Grand Prix
+2019,2,23,,12.0,9.0,2.0,Finished,0,Bahrain Grand Prix
+2019,2,11,,14.0,10.0,1.0,Finished,0,Bahrain Grand Prix
+2019,2,99,,16.0,11.0,0.0,Finished,0,Bahrain Grand Prix
+2019,2,26,,15.0,12.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2019,2,20,,6.0,13.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2019,2,18,,18.0,14.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2019,2,63,,19.0,15.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2019,2,88,,20.0,16.0,0.0,+2 Laps,0,Bahrain Grand Prix
+2019,2,27,,17.0,17.0,0.0,Engine,0,Bahrain Grand Prix
+2019,2,3,,10.0,18.0,0.0,Out of fuel,0,Bahrain Grand Prix
+2019,2,55,,7.0,19.0,0.0,Collision damage,0,Bahrain Grand Prix
+2019,2,8,,11.0,20.0,0.0,Retired,0,Bahrain Grand Prix
+2019,3,44,,2.0,1.0,25.0,Finished,1,Chinese Grand Prix
+2019,3,77,,1.0,2.0,18.0,Finished,0,Chinese Grand Prix
+2019,3,5,,3.0,3.0,15.0,Finished,0,Chinese Grand Prix
+2019,3,33,,5.0,4.0,12.0,Finished,0,Chinese Grand Prix
+2019,3,16,,4.0,5.0,10.0,Finished,0,Chinese Grand Prix
+2019,3,10,,6.0,6.0,9.0,Finished,0,Chinese Grand Prix
+2019,3,3,,7.0,7.0,6.0,+1 Lap,0,Chinese Grand Prix
+2019,3,11,,12.0,8.0,4.0,+1 Lap,0,Chinese Grand Prix
+2019,3,7,,13.0,9.0,2.0,+1 Lap,0,Chinese Grand Prix
+2019,3,23,,0.0,10.0,1.0,+1 Lap,0,Chinese Grand Prix
+2019,3,8,,10.0,11.0,0.0,+1 Lap,0,Chinese Grand Prix
+2019,3,18,,16.0,12.0,0.0,+1 Lap,0,Chinese Grand Prix
+2019,3,20,,9.0,13.0,0.0,+1 Lap,0,Chinese Grand Prix
+2019,3,55,,14.0,14.0,0.0,+1 Lap,0,Chinese Grand Prix
+2019,3,99,,19.0,15.0,0.0,+1 Lap,0,Chinese Grand Prix
+2019,3,63,,17.0,16.0,0.0,+2 Laps,0,Chinese Grand Prix
+2019,3,88,,18.0,17.0,0.0,+2 Laps,0,Chinese Grand Prix
+2019,3,4,,15.0,18.0,0.0,Collision,0,Chinese Grand Prix
+2019,3,26,,11.0,19.0,0.0,Collision,0,Chinese Grand Prix
+2019,3,27,,8.0,20.0,0.0,Power Unit,0,Chinese Grand Prix
+2019,4,77,,1.0,1.0,25.0,Finished,1,Azerbaijan Grand Prix
+2019,4,44,,2.0,2.0,18.0,Finished,0,Azerbaijan Grand Prix
+2019,4,5,,3.0,3.0,15.0,Finished,0,Azerbaijan Grand Prix
+2019,4,33,,4.0,4.0,12.0,Finished,0,Azerbaijan Grand Prix
+2019,4,16,,8.0,5.0,11.0,Finished,0,Azerbaijan Grand Prix
+2019,4,11,,5.0,6.0,8.0,Finished,0,Azerbaijan Grand Prix
+2019,4,55,,9.0,7.0,6.0,Finished,0,Azerbaijan Grand Prix
+2019,4,4,,7.0,8.0,4.0,Finished,0,Azerbaijan Grand Prix
+2019,4,18,,13.0,9.0,2.0,Finished,0,Azerbaijan Grand Prix
+2019,4,7,,0.0,10.0,1.0,+1 Lap,0,Azerbaijan Grand Prix
+2019,4,23,,11.0,11.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2019,4,99,,17.0,12.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2019,4,20,,12.0,13.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2019,4,27,,15.0,14.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2019,4,63,,16.0,15.0,0.0,+2 Laps,0,Azerbaijan Grand Prix
+2019,4,88,,0.0,16.0,0.0,+2 Laps,0,Azerbaijan Grand Prix
+2019,4,10,,0.0,17.0,0.0,Transmission,0,Azerbaijan Grand Prix
+2019,4,8,,14.0,18.0,0.0,Brakes,0,Azerbaijan Grand Prix
+2019,4,26,,6.0,19.0,0.0,Collision,0,Azerbaijan Grand Prix
+2019,4,3,,10.0,20.0,0.0,Collision,0,Azerbaijan Grand Prix
+2019,5,44,,2.0,1.0,26.0,Finished,1,Spanish Grand Prix
+2019,5,77,,1.0,2.0,18.0,Finished,0,Spanish Grand Prix
+2019,5,33,,4.0,3.0,15.0,Finished,0,Spanish Grand Prix
+2019,5,5,,3.0,4.0,12.0,Finished,0,Spanish Grand Prix
+2019,5,16,,5.0,5.0,10.0,Finished,0,Spanish Grand Prix
+2019,5,10,,6.0,6.0,8.0,Finished,0,Spanish Grand Prix
+2019,5,20,,8.0,7.0,6.0,Finished,0,Spanish Grand Prix
+2019,5,55,,12.0,8.0,4.0,Finished,0,Spanish Grand Prix
+2019,5,26,,9.0,9.0,2.0,Finished,0,Spanish Grand Prix
+2019,5,8,,7.0,10.0,1.0,Finished,0,Spanish Grand Prix
+2019,5,23,,11.0,11.0,0.0,Finished,0,Spanish Grand Prix
+2019,5,3,,13.0,12.0,0.0,Finished,0,Spanish Grand Prix
+2019,5,27,,0.0,13.0,0.0,Finished,0,Spanish Grand Prix
+2019,5,7,,14.0,14.0,0.0,Finished,0,Spanish Grand Prix
+2019,5,11,,15.0,15.0,0.0,Finished,0,Spanish Grand Prix
+2019,5,99,,18.0,16.0,0.0,Finished,0,Spanish Grand Prix
+2019,5,63,,19.0,17.0,0.0,+1 Lap,0,Spanish Grand Prix
+2019,5,88,,17.0,18.0,0.0,+1 Lap,0,Spanish Grand Prix
+2019,5,18,,16.0,19.0,0.0,Collision,0,Spanish Grand Prix
+2019,5,4,,10.0,20.0,0.0,Collision,0,Spanish Grand Prix
+2019,6,44,,1.0,1.0,25.0,Finished,1,Monaco Grand Prix
+2019,6,5,,4.0,2.0,18.0,Finished,0,Monaco Grand Prix
+2019,6,77,,2.0,3.0,15.0,Finished,0,Monaco Grand Prix
+2019,6,33,,3.0,4.0,12.0,Finished,0,Monaco Grand Prix
+2019,6,10,,8.0,5.0,11.0,Finished,0,Monaco Grand Prix
+2019,6,55,,9.0,6.0,8.0,Finished,0,Monaco Grand Prix
+2019,6,26,,7.0,7.0,6.0,Finished,0,Monaco Grand Prix
+2019,6,23,,10.0,8.0,4.0,Finished,0,Monaco Grand Prix
+2019,6,3,,6.0,9.0,2.0,Finished,0,Monaco Grand Prix
+2019,6,8,,13.0,10.0,1.0,Finished,0,Monaco Grand Prix
+2019,6,4,,12.0,11.0,0.0,Finished,0,Monaco Grand Prix
+2019,6,11,,16.0,12.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,27,,11.0,13.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,20,,5.0,14.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,63,,19.0,15.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,18,,17.0,16.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,7,,14.0,17.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,88,,20.0,18.0,0.0,+1 Lap,0,Monaco Grand Prix
+2019,6,99,,18.0,19.0,0.0,+2 Laps,0,Monaco Grand Prix
+2019,6,16,,15.0,20.0,0.0,Collision,0,Monaco Grand Prix
+2019,7,44,,2.0,1.0,25.0,Finished,1,Canadian Grand Prix
+2019,7,5,,1.0,2.0,18.0,Finished,0,Canadian Grand Prix
+2019,7,16,,3.0,3.0,15.0,Finished,0,Canadian Grand Prix
+2019,7,77,,6.0,4.0,13.0,Finished,0,Canadian Grand Prix
+2019,7,33,,9.0,5.0,10.0,Finished,0,Canadian Grand Prix
+2019,7,3,,4.0,6.0,8.0,+1 Lap,0,Canadian Grand Prix
+2019,7,27,,7.0,7.0,6.0,+1 Lap,0,Canadian Grand Prix
+2019,7,10,,5.0,8.0,4.0,+1 Lap,0,Canadian Grand Prix
+2019,7,18,,17.0,9.0,2.0,+1 Lap,0,Canadian Grand Prix
+2019,7,26,,10.0,10.0,1.0,+1 Lap,0,Canadian Grand Prix
+2019,7,55,,11.0,11.0,0.0,+1 Lap,0,Canadian Grand Prix
+2019,7,11,,15.0,12.0,0.0,+1 Lap,0,Canadian Grand Prix
+2019,7,99,,12.0,13.0,0.0,+1 Lap,0,Canadian Grand Prix
+2019,7,8,,14.0,14.0,0.0,+1 Lap,0,Canadian Grand Prix
+2019,7,7,,16.0,15.0,0.0,+1 Lap,0,Canadian Grand Prix
+2019,7,63,,18.0,16.0,0.0,+2 Laps,0,Canadian Grand Prix
+2019,7,20,,0.0,17.0,0.0,+2 Laps,0,Canadian Grand Prix
+2019,7,88,,19.0,18.0,0.0,+3 Laps,0,Canadian Grand Prix
+2019,7,23,,13.0,19.0,0.0,Collision damage,0,Canadian Grand Prix
+2019,7,4,,8.0,20.0,0.0,Suspension,0,Canadian Grand Prix
+2019,8,44,,1.0,1.0,25.0,Finished,1,French Grand Prix
+2019,8,77,,2.0,2.0,18.0,Finished,0,French Grand Prix
+2019,8,16,,3.0,3.0,15.0,Finished,0,French Grand Prix
+2019,8,33,,4.0,4.0,12.0,Finished,0,French Grand Prix
+2019,8,5,,7.0,5.0,11.0,Finished,0,French Grand Prix
+2019,8,55,,6.0,6.0,8.0,Finished,0,French Grand Prix
+2019,8,7,,12.0,7.0,6.0,+1 Lap,0,French Grand Prix
+2019,8,27,,13.0,8.0,4.0,+1 Lap,0,French Grand Prix
+2019,8,4,,5.0,9.0,2.0,+1 Lap,0,French Grand Prix
+2019,8,10,,9.0,10.0,1.0,+1 Lap,0,French Grand Prix
+2019,8,3,,8.0,11.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,11,,14.0,12.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,18,,17.0,13.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,26,,19.0,14.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,23,,11.0,15.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,99,,10.0,16.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,20,,15.0,17.0,0.0,+1 Lap,0,French Grand Prix
+2019,8,88,,18.0,18.0,0.0,+2 Laps,0,French Grand Prix
+2019,8,63,,20.0,19.0,0.0,+2 Laps,0,French Grand Prix
+2019,8,8,,16.0,20.0,0.0,Retired,0,French Grand Prix
+2019,9,33,,2.0,1.0,26.0,Finished,1,Austrian Grand Prix
+2019,9,16,,1.0,2.0,18.0,Finished,0,Austrian Grand Prix
+2019,9,77,,3.0,3.0,15.0,Finished,0,Austrian Grand Prix
+2019,9,5,,9.0,4.0,12.0,Finished,0,Austrian Grand Prix
+2019,9,44,,4.0,5.0,10.0,Finished,0,Austrian Grand Prix
+2019,9,4,,5.0,6.0,8.0,+1 Lap,0,Austrian Grand Prix
+2019,9,10,,8.0,7.0,6.0,+1 Lap,0,Austrian Grand Prix
+2019,9,55,,19.0,8.0,4.0,+1 Lap,0,Austrian Grand Prix
+2019,9,7,,6.0,9.0,2.0,+1 Lap,0,Austrian Grand Prix
+2019,9,99,,7.0,10.0,1.0,+1 Lap,0,Austrian Grand Prix
+2019,9,11,,13.0,11.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,3,,12.0,12.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,27,,15.0,13.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,18,,14.0,14.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,23,,18.0,15.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,8,,11.0,16.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,26,,16.0,17.0,0.0,+1 Lap,0,Austrian Grand Prix
+2019,9,63,,0.0,18.0,0.0,+2 Laps,0,Austrian Grand Prix
+2019,9,20,,10.0,19.0,0.0,+2 Laps,0,Austrian Grand Prix
+2019,9,88,,17.0,20.0,0.0,+3 Laps,0,Austrian Grand Prix
+2019,10,44,,2.0,1.0,26.0,Finished,1,British Grand Prix
+2019,10,77,,1.0,2.0,18.0,Finished,0,British Grand Prix
+2019,10,16,,3.0,3.0,15.0,Finished,0,British Grand Prix
+2019,10,10,,5.0,4.0,12.0,Finished,0,British Grand Prix
+2019,10,33,,4.0,5.0,10.0,Finished,0,British Grand Prix
+2019,10,55,,13.0,6.0,8.0,Finished,0,British Grand Prix
+2019,10,3,,7.0,7.0,6.0,Finished,0,British Grand Prix
+2019,10,7,,12.0,8.0,4.0,Finished,0,British Grand Prix
+2019,10,26,,17.0,9.0,2.0,Finished,0,British Grand Prix
+2019,10,27,,10.0,10.0,1.0,Finished,0,British Grand Prix
+2019,10,4,,8.0,11.0,0.0,Finished,0,British Grand Prix
+2019,10,23,,9.0,12.0,0.0,Finished,0,British Grand Prix
+2019,10,18,,18.0,13.0,0.0,Finished,0,British Grand Prix
+2019,10,63,,19.0,14.0,0.0,+1 Lap,0,British Grand Prix
+2019,10,88,,20.0,15.0,0.0,+1 Lap,0,British Grand Prix
+2019,10,5,,6.0,16.0,0.0,+1 Lap,0,British Grand Prix
+2019,10,11,,15.0,17.0,0.0,+1 Lap,0,British Grand Prix
+2019,10,99,,11.0,18.0,0.0,Spun off,0,British Grand Prix
+2019,10,8,,14.0,19.0,0.0,Collision,0,British Grand Prix
+2019,10,20,,16.0,20.0,0.0,Collision,0,British Grand Prix
+2019,11,33,,2.0,1.0,26.0,Finished,1,German Grand Prix
+2019,11,5,,20.0,2.0,18.0,Finished,0,German Grand Prix
+2019,11,26,,14.0,3.0,15.0,Finished,0,German Grand Prix
+2019,11,18,,15.0,4.0,12.0,Finished,0,German Grand Prix
+2019,11,55,,7.0,5.0,10.0,Finished,0,German Grand Prix
+2019,11,23,,16.0,6.0,8.0,Finished,0,German Grand Prix
+2019,11,8,,6.0,7.0,6.0,Finished,0,German Grand Prix
+2019,11,20,,12.0,8.0,4.0,Finished,0,German Grand Prix
+2019,11,44,,1.0,9.0,2.0,Finished,0,German Grand Prix
+2019,11,88,,18.0,10.0,1.0,Finished,0,German Grand Prix
+2019,11,63,,17.0,11.0,0.0,Finished,0,German Grand Prix
+2019,11,7,,5.0,12.0,0.0,Finished,0,German Grand Prix
+2019,11,99,,11.0,13.0,0.0,Finished,0,German Grand Prix
+2019,11,10,,4.0,14.0,0.0,Collision,0,German Grand Prix
+2019,11,77,,3.0,15.0,0.0,Accident,0,German Grand Prix
+2019,11,27,,9.0,16.0,0.0,Accident,0,German Grand Prix
+2019,11,16,,10.0,17.0,0.0,Accident,0,German Grand Prix
+2019,11,4,,19.0,18.0,0.0,Power loss,0,German Grand Prix
+2019,11,3,,13.0,19.0,0.0,Exhaust,0,German Grand Prix
+2019,11,11,,8.0,20.0,0.0,Spun off,0,German Grand Prix
+2019,12,44,,3.0,1.0,25.0,Finished,1,Hungarian Grand Prix
+2019,12,33,,1.0,2.0,19.0,Finished,0,Hungarian Grand Prix
+2019,12,5,,5.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2019,12,16,,4.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2019,12,55,,8.0,5.0,10.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,10,,6.0,6.0,8.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,7,,10.0,7.0,6.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,77,,2.0,8.0,4.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,4,,7.0,9.0,2.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,23,,12.0,10.0,1.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,11,,16.0,11.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,27,,11.0,12.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,20,,14.0,13.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,3,,20.0,14.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2019,12,26,,13.0,15.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2019,12,63,,15.0,16.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2019,12,18,,18.0,17.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2019,12,99,,17.0,18.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2019,12,88,,19.0,19.0,0.0,+3 Laps,0,Hungarian Grand Prix
+2019,12,8,,9.0,20.0,0.0,Water pressure,0,Hungarian Grand Prix
+2019,13,16,,1.0,1.0,25.0,Finished,1,Belgian Grand Prix
+2019,13,44,,3.0,2.0,18.0,Finished,0,Belgian Grand Prix
+2019,13,77,,4.0,3.0,15.0,Finished,0,Belgian Grand Prix
+2019,13,5,,2.0,4.0,13.0,Finished,0,Belgian Grand Prix
+2019,13,23,,17.0,5.0,10.0,Finished,0,Belgian Grand Prix
+2019,13,11,,7.0,6.0,8.0,Finished,0,Belgian Grand Prix
+2019,13,26,,19.0,7.0,6.0,Finished,0,Belgian Grand Prix
+2019,13,27,,12.0,8.0,4.0,Finished,0,Belgian Grand Prix
+2019,13,10,,13.0,9.0,2.0,Finished,0,Belgian Grand Prix
+2019,13,18,,16.0,10.0,1.0,Finished,0,Belgian Grand Prix
+2019,13,4,,11.0,11.0,0.0,Engine,0,Belgian Grand Prix
+2019,13,20,,8.0,12.0,0.0,+1 Lap,0,Belgian Grand Prix
+2019,13,8,,9.0,13.0,0.0,+1 Lap,0,Belgian Grand Prix
+2019,13,3,,10.0,14.0,0.0,+1 Lap,0,Belgian Grand Prix
+2019,13,63,,14.0,15.0,0.0,+1 Lap,0,Belgian Grand Prix
+2019,13,7,,6.0,16.0,0.0,+1 Lap,0,Belgian Grand Prix
+2019,13,88,,0.0,17.0,0.0,+1 Lap,0,Belgian Grand Prix
+2019,13,99,,18.0,18.0,0.0,Accident,0,Belgian Grand Prix
+2019,13,55,,15.0,19.0,0.0,Power loss,0,Belgian Grand Prix
+2019,13,33,,5.0,20.0,0.0,Accident,0,Belgian Grand Prix
+2019,14,16,,1.0,1.0,25.0,Finished,1,Italian Grand Prix
+2019,14,77,,3.0,2.0,18.0,Finished,0,Italian Grand Prix
+2019,14,44,,2.0,3.0,16.0,Finished,0,Italian Grand Prix
+2019,14,3,,5.0,4.0,12.0,Finished,0,Italian Grand Prix
+2019,14,27,,6.0,5.0,10.0,Finished,0,Italian Grand Prix
+2019,14,23,,8.0,6.0,8.0,Finished,0,Italian Grand Prix
+2019,14,11,,18.0,7.0,6.0,Finished,0,Italian Grand Prix
+2019,14,33,,19.0,8.0,4.0,Finished,0,Italian Grand Prix
+2019,14,99,,10.0,9.0,2.0,+1 Lap,0,Italian Grand Prix
+2019,14,4,,16.0,10.0,1.0,+1 Lap,0,Italian Grand Prix
+2019,14,10,,17.0,11.0,0.0,+1 Lap,0,Italian Grand Prix
+2019,14,18,,9.0,12.0,0.0,+1 Lap,0,Italian Grand Prix
+2019,14,5,,4.0,13.0,0.0,+1 Lap,0,Italian Grand Prix
+2019,14,63,,14.0,14.0,0.0,+1 Lap,0,Italian Grand Prix
+2019,14,7,,0.0,15.0,0.0,+1 Lap,0,Italian Grand Prix
+2019,14,8,,13.0,16.0,0.0,+1 Lap,0,Italian Grand Prix
+2019,14,88,,15.0,17.0,0.0,+2 Laps,0,Italian Grand Prix
+2019,14,20,,11.0,18.0,0.0,Hydraulics,0,Italian Grand Prix
+2019,14,26,,12.0,19.0,0.0,Engine,0,Italian Grand Prix
+2019,14,55,,7.0,20.0,0.0,Wheel,0,Italian Grand Prix
+2019,15,5,,3.0,1.0,25.0,Finished,1,Singapore Grand Prix
+2019,15,16,,1.0,2.0,18.0,Finished,0,Singapore Grand Prix
+2019,15,33,,4.0,3.0,15.0,Finished,0,Singapore Grand Prix
+2019,15,44,,2.0,4.0,12.0,Finished,0,Singapore Grand Prix
+2019,15,77,,5.0,5.0,10.0,Finished,0,Singapore Grand Prix
+2019,15,23,,6.0,6.0,8.0,Finished,0,Singapore Grand Prix
+2019,15,4,,9.0,7.0,6.0,Finished,0,Singapore Grand Prix
+2019,15,10,,11.0,8.0,4.0,Finished,0,Singapore Grand Prix
+2019,15,27,,8.0,9.0,2.0,Finished,0,Singapore Grand Prix
+2019,15,99,,10.0,10.0,1.0,Finished,0,Singapore Grand Prix
+2019,15,8,,17.0,11.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,55,,7.0,12.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,18,,16.0,13.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,3,,20.0,14.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,26,,14.0,15.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,88,,19.0,16.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,20,,13.0,17.0,0.0,Finished,0,Singapore Grand Prix
+2019,15,7,,12.0,18.0,0.0,Collision,0,Singapore Grand Prix
+2019,15,11,,15.0,19.0,0.0,Engine,0,Singapore Grand Prix
+2019,15,63,,18.0,20.0,0.0,Collision,0,Singapore Grand Prix
+2019,16,44,,2.0,1.0,26.0,Finished,1,Russian Grand Prix
+2019,16,77,,4.0,2.0,18.0,Finished,0,Russian Grand Prix
+2019,16,16,,1.0,3.0,15.0,Finished,0,Russian Grand Prix
+2019,16,33,,9.0,4.0,12.0,Finished,0,Russian Grand Prix
+2019,16,23,,0.0,5.0,10.0,Finished,0,Russian Grand Prix
+2019,16,55,,5.0,6.0,8.0,Finished,0,Russian Grand Prix
+2019,16,11,,11.0,7.0,6.0,Finished,0,Russian Grand Prix
+2019,16,4,,7.0,8.0,4.0,Finished,0,Russian Grand Prix
+2019,16,20,,13.0,9.0,2.0,Finished,0,Russian Grand Prix
+2019,16,27,,6.0,10.0,1.0,Finished,0,Russian Grand Prix
+2019,16,18,,14.0,11.0,0.0,Finished,0,Russian Grand Prix
+2019,16,26,,19.0,12.0,0.0,Finished,0,Russian Grand Prix
+2019,16,7,,15.0,13.0,0.0,Finished,0,Russian Grand Prix
+2019,16,10,,16.0,14.0,0.0,Finished,0,Russian Grand Prix
+2019,16,99,,12.0,15.0,0.0,Finished,0,Russian Grand Prix
+2019,16,88,,18.0,16.0,0.0,Brakes,0,Russian Grand Prix
+2019,16,63,,17.0,17.0,0.0,Brakes,0,Russian Grand Prix
+2019,16,5,,3.0,18.0,0.0,Power loss,0,Russian Grand Prix
+2019,16,3,,10.0,19.0,0.0,Collision,0,Russian Grand Prix
+2019,16,8,,8.0,20.0,0.0,Collision,0,Russian Grand Prix
+2019,17,77,,3.0,1.0,25.0,Finished,1,Japanese Grand Prix
+2019,17,5,,1.0,2.0,18.0,Finished,0,Japanese Grand Prix
+2019,17,44,,4.0,3.0,16.0,Finished,0,Japanese Grand Prix
+2019,17,23,,6.0,4.0,12.0,Finished,0,Japanese Grand Prix
+2019,17,55,,7.0,5.0,10.0,Finished,0,Japanese Grand Prix
+2019,17,16,,2.0,6.0,8.0,+1 Lap,0,Japanese Grand Prix
+2019,17,10,,9.0,7.0,6.0,+1 Lap,0,Japanese Grand Prix
+2019,17,11,,17.0,8.0,4.0,+1 Lap,0,Japanese Grand Prix
+2019,17,18,,12.0,9.0,2.0,+1 Lap,0,Japanese Grand Prix
+2019,17,26,,14.0,10.0,1.0,+1 Lap,0,Japanese Grand Prix
+2019,17,4,,8.0,11.0,0.0,+1 Lap,0,Japanese Grand Prix
+2019,17,7,,13.0,12.0,0.0,+1 Lap,0,Japanese Grand Prix
+2019,17,8,,10.0,13.0,0.0,+1 Lap,0,Japanese Grand Prix
+2019,17,99,,11.0,14.0,0.0,+1 Lap,0,Japanese Grand Prix
+2019,17,20,,19.0,15.0,0.0,+1 Lap,0,Japanese Grand Prix
+2019,17,63,,18.0,16.0,0.0,+2 Laps,0,Japanese Grand Prix
+2019,17,88,,0.0,17.0,0.0,+2 Laps,0,Japanese Grand Prix
+2019,17,33,,5.0,18.0,0.0,Brakes,0,Japanese Grand Prix
+2019,17,3,,16.0,19.0,0.0,Disqualified,0,Japanese Grand Prix
+2019,17,27,,15.0,20.0,0.0,Disqualified,0,Japanese Grand Prix
+2019,18,44,,3.0,1.0,25.0,Finished,1,Mexican Grand Prix
+2019,18,5,,2.0,2.0,18.0,Finished,0,Mexican Grand Prix
+2019,18,77,,6.0,3.0,15.0,Finished,0,Mexican Grand Prix
+2019,18,16,,1.0,4.0,13.0,Finished,0,Mexican Grand Prix
+2019,18,23,,5.0,5.0,10.0,Finished,0,Mexican Grand Prix
+2019,18,33,,4.0,6.0,8.0,Finished,0,Mexican Grand Prix
+2019,18,11,,11.0,7.0,6.0,Finished,0,Mexican Grand Prix
+2019,18,3,,13.0,8.0,4.0,Finished,0,Mexican Grand Prix
+2019,18,10,,10.0,9.0,2.0,+1 Lap,0,Mexican Grand Prix
+2019,18,27,,12.0,10.0,1.0,+1 Lap,0,Mexican Grand Prix
+2019,18,26,,9.0,11.0,0.0,+1 Lap,0,Mexican Grand Prix
+2019,18,18,,16.0,12.0,0.0,+1 Lap,0,Mexican Grand Prix
+2019,18,55,,7.0,13.0,0.0,+1 Lap,0,Mexican Grand Prix
+2019,18,99,,15.0,14.0,0.0,+1 Lap,0,Mexican Grand Prix
+2019,18,20,,17.0,15.0,0.0,+2 Laps,0,Mexican Grand Prix
+2019,18,63,,19.0,16.0,0.0,+2 Laps,0,Mexican Grand Prix
+2019,18,8,,18.0,17.0,0.0,+2 Laps,0,Mexican Grand Prix
+2019,18,88,,20.0,18.0,0.0,+2 Laps,0,Mexican Grand Prix
+2019,18,7,,14.0,19.0,0.0,Overheating,0,Mexican Grand Prix
+2019,18,4,,8.0,20.0,0.0,Withdrew,0,Mexican Grand Prix
+2019,19,77,,1.0,1.0,25.0,Finished,1,United States Grand Prix
+2019,19,44,,5.0,2.0,18.0,Finished,0,United States Grand Prix
+2019,19,33,,3.0,3.0,15.0,Finished,0,United States Grand Prix
+2019,19,16,,4.0,4.0,13.0,Finished,0,United States Grand Prix
+2019,19,23,,6.0,5.0,10.0,Finished,0,United States Grand Prix
+2019,19,3,,9.0,6.0,8.0,Finished,0,United States Grand Prix
+2019,19,4,,8.0,7.0,6.0,Finished,0,United States Grand Prix
+2019,19,55,,7.0,8.0,4.0,+1 Lap,0,United States Grand Prix
+2019,19,27,,11.0,9.0,2.0,+1 Lap,0,United States Grand Prix
+2019,19,11,,0.0,10.0,1.0,+1 Lap,0,United States Grand Prix
+2019,19,7,,17.0,11.0,0.0,+1 Lap,0,United States Grand Prix
+2019,19,26,,13.0,12.0,0.0,+1 Lap,0,United States Grand Prix
+2019,19,18,,14.0,13.0,0.0,+1 Lap,0,United States Grand Prix
+2019,19,99,,16.0,14.0,0.0,+1 Lap,0,United States Grand Prix
+2019,19,8,,15.0,15.0,0.0,+1 Lap,0,United States Grand Prix
+2019,19,10,,10.0,16.0,0.0,Suspension,0,United States Grand Prix
+2019,19,63,,18.0,17.0,0.0,+2 Laps,0,United States Grand Prix
+2019,19,20,,12.0,18.0,0.0,Brakes,0,United States Grand Prix
+2019,19,88,,19.0,19.0,0.0,Oil leak,0,United States Grand Prix
+2019,19,5,,2.0,20.0,0.0,Suspension,0,United States Grand Prix
+2019,20,33,,1.0,1.0,25.0,Finished,1,Brazilian Grand Prix
+2019,20,10,,6.0,2.0,18.0,Finished,0,Brazilian Grand Prix
+2019,20,55,,20.0,3.0,15.0,Finished,0,Brazilian Grand Prix
+2019,20,7,,8.0,4.0,12.0,Finished,0,Brazilian Grand Prix
+2019,20,99,,12.0,5.0,10.0,Finished,0,Brazilian Grand Prix
+2019,20,3,,11.0,6.0,8.0,Finished,0,Brazilian Grand Prix
+2019,20,44,,3.0,7.0,6.0,Finished,0,Brazilian Grand Prix
+2019,20,4,,10.0,8.0,4.0,Finished,0,Brazilian Grand Prix
+2019,20,11,,15.0,9.0,2.0,Finished,0,Brazilian Grand Prix
+2019,20,26,,16.0,10.0,1.0,Finished,0,Brazilian Grand Prix
+2019,20,20,,9.0,11.0,0.0,Finished,0,Brazilian Grand Prix
+2019,20,63,,18.0,12.0,0.0,Finished,0,Brazilian Grand Prix
+2019,20,8,,7.0,13.0,0.0,Finished,0,Brazilian Grand Prix
+2019,20,23,,5.0,14.0,0.0,Finished,0,Brazilian Grand Prix
+2019,20,27,,13.0,15.0,0.0,Finished,0,Brazilian Grand Prix
+2019,20,88,,19.0,16.0,0.0,+1 Lap,0,Brazilian Grand Prix
+2019,20,5,,2.0,17.0,0.0,Collision,0,Brazilian Grand Prix
+2019,20,16,,14.0,18.0,0.0,Collision,0,Brazilian Grand Prix
+2019,20,18,,17.0,19.0,0.0,Suspension,0,Brazilian Grand Prix
+2019,20,77,,4.0,20.0,0.0,Power Unit,0,Brazilian Grand Prix
+2019,21,44,,1.0,1.0,26.0,Finished,1,Abu Dhabi Grand Prix
+2019,21,33,,2.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2019,21,16,,3.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2019,21,77,,20.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2019,21,5,,4.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2019,21,23,,5.0,6.0,8.0,Finished,0,Abu Dhabi Grand Prix
+2019,21,11,,10.0,7.0,6.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,4,,6.0,8.0,4.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,26,,13.0,9.0,2.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,55,,8.0,10.0,1.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,3,,7.0,11.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,27,,9.0,12.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,7,,17.0,13.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,20,,14.0,14.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,8,,15.0,15.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,99,,16.0,16.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,63,,18.0,17.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2019,21,10,,11.0,18.0,0.0,+2 Laps,0,Abu Dhabi Grand Prix
+2019,21,88,,19.0,19.0,0.0,+2 Laps,0,Abu Dhabi Grand Prix
+2019,21,18,,12.0,20.0,0.0,Brakes,0,Abu Dhabi Grand Prix
+2020,1,77,,1.0,1.0,25.0,Finished,1,Austrian Grand Prix
+2020,1,16,,7.0,2.0,18.0,Finished,0,Austrian Grand Prix
+2020,1,4,,3.0,3.0,16.0,Finished,0,Austrian Grand Prix
+2020,1,44,,5.0,4.0,12.0,Finished,0,Austrian Grand Prix
+2020,1,55,,8.0,5.0,10.0,Finished,0,Austrian Grand Prix
+2020,1,11,,6.0,6.0,8.0,Finished,0,Austrian Grand Prix
+2020,1,10,,12.0,7.0,6.0,Finished,0,Austrian Grand Prix
+2020,1,31,,14.0,8.0,4.0,Finished,0,Austrian Grand Prix
+2020,1,99,,18.0,9.0,2.0,Finished,0,Austrian Grand Prix
+2020,1,5,,11.0,10.0,1.0,Finished,0,Austrian Grand Prix
+2020,1,6,,20.0,11.0,0.0,Finished,0,Austrian Grand Prix
+2020,1,26,,13.0,12.0,0.0,Suspension,0,Austrian Grand Prix
+2020,1,23,,4.0,13.0,0.0,Electronics,0,Austrian Grand Prix
+2020,1,7,,19.0,14.0,0.0,Wheel,0,Austrian Grand Prix
+2020,1,63,,17.0,15.0,0.0,Fuel pressure,0,Austrian Grand Prix
+2020,1,8,,15.0,16.0,0.0,Brakes,0,Austrian Grand Prix
+2020,1,20,,16.0,17.0,0.0,Brakes,0,Austrian Grand Prix
+2020,1,18,,9.0,18.0,0.0,Engine,0,Austrian Grand Prix
+2020,1,3,,10.0,19.0,0.0,Overheating,0,Austrian Grand Prix
+2020,1,33,,2.0,20.0,0.0,Electronics,0,Austrian Grand Prix
+2020,2,44,,1.0,1.0,25.0,Finished,1,Styrian Grand Prix
+2020,2,77,,4.0,2.0,18.0,Finished,0,Styrian Grand Prix
+2020,2,33,,2.0,3.0,15.0,Finished,0,Styrian Grand Prix
+2020,2,23,,6.0,4.0,12.0,Finished,0,Styrian Grand Prix
+2020,2,4,,9.0,5.0,10.0,Finished,0,Styrian Grand Prix
+2020,2,11,,17.0,6.0,8.0,Finished,0,Styrian Grand Prix
+2020,2,18,,12.0,7.0,6.0,Finished,0,Styrian Grand Prix
+2020,2,3,,8.0,8.0,4.0,Finished,0,Styrian Grand Prix
+2020,2,55,,3.0,9.0,3.0,+1 Lap,0,Styrian Grand Prix
+2020,2,26,,13.0,10.0,1.0,+1 Lap,0,Styrian Grand Prix
+2020,2,7,,16.0,11.0,0.0,+1 Lap,0,Styrian Grand Prix
+2020,2,20,,15.0,12.0,0.0,+1 Lap,0,Styrian Grand Prix
+2020,2,8,,0.0,13.0,0.0,+1 Lap,0,Styrian Grand Prix
+2020,2,99,,19.0,14.0,0.0,+1 Lap,0,Styrian Grand Prix
+2020,2,10,,7.0,15.0,0.0,+1 Lap,0,Styrian Grand Prix
+2020,2,63,,11.0,16.0,0.0,+2 Laps,0,Styrian Grand Prix
+2020,2,6,,18.0,17.0,0.0,+2 Laps,0,Styrian Grand Prix
+2020,2,31,,5.0,18.0,0.0,Overheating,0,Styrian Grand Prix
+2020,2,16,,14.0,19.0,0.0,Collision damage,0,Styrian Grand Prix
+2020,2,5,,10.0,20.0,0.0,Collision damage,0,Styrian Grand Prix
+2020,3,44,,1.0,1.0,26.0,Finished,1,Hungarian Grand Prix
+2020,3,33,,7.0,2.0,18.0,Finished,0,Hungarian Grand Prix
+2020,3,77,,2.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2020,3,18,,3.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2020,3,23,,13.0,5.0,10.0,Finished,0,Hungarian Grand Prix
+2020,3,5,,5.0,6.0,8.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,11,,4.0,7.0,6.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,3,,11.0,8.0,4.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,55,,9.0,9.0,2.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,20,,0.0,10.0,1.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,16,,6.0,11.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,26,,17.0,12.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,4,,8.0,13.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,31,,14.0,14.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,7,,20.0,15.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,8,,0.0,16.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,99,,19.0,17.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,63,,12.0,18.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2020,3,6,,15.0,19.0,0.0,+5 Laps,0,Hungarian Grand Prix
+2020,3,10,,10.0,20.0,0.0,Engine,0,Hungarian Grand Prix
+2020,4,44,,1.0,1.0,25.0,Finished,1,British Grand Prix
+2020,4,33,,3.0,2.0,19.0,Finished,0,British Grand Prix
+2020,4,16,,4.0,3.0,15.0,Finished,0,British Grand Prix
+2020,4,3,,8.0,4.0,12.0,Finished,0,British Grand Prix
+2020,4,4,,5.0,5.0,10.0,Finished,0,British Grand Prix
+2020,4,31,,9.0,6.0,8.0,Finished,0,British Grand Prix
+2020,4,10,,11.0,7.0,6.0,Finished,0,British Grand Prix
+2020,4,23,,12.0,8.0,4.0,Finished,0,British Grand Prix
+2020,4,18,,6.0,9.0,2.0,Finished,0,British Grand Prix
+2020,4,5,,10.0,10.0,1.0,Finished,0,British Grand Prix
+2020,4,77,,2.0,11.0,0.0,Finished,0,British Grand Prix
+2020,4,63,,20.0,12.0,0.0,Finished,0,British Grand Prix
+2020,4,55,,7.0,13.0,0.0,Finished,0,British Grand Prix
+2020,4,99,,15.0,14.0,0.0,Finished,0,British Grand Prix
+2020,4,6,,18.0,15.0,0.0,Finished,0,British Grand Prix
+2020,4,8,,17.0,16.0,0.0,Finished,0,British Grand Prix
+2020,4,7,,16.0,17.0,0.0,+1 Lap,0,British Grand Prix
+2020,4,26,,19.0,18.0,0.0,Accident,0,British Grand Prix
+2020,4,20,,14.0,19.0,0.0,Collision,0,British Grand Prix
+2020,4,27,,13.0,20.0,0.0,Power Unit,0,British Grand Prix
+2020,5,33,,4.0,1.0,25.0,Finished,1,70th Anniversary Grand Prix
+2020,5,44,,2.0,2.0,19.0,Finished,0,70th Anniversary Grand Prix
+2020,5,77,,1.0,3.0,15.0,Finished,0,70th Anniversary Grand Prix
+2020,5,16,,8.0,4.0,12.0,Finished,0,70th Anniversary Grand Prix
+2020,5,23,,9.0,5.0,10.0,Finished,0,70th Anniversary Grand Prix
+2020,5,18,,6.0,6.0,8.0,Finished,0,70th Anniversary Grand Prix
+2020,5,27,,3.0,7.0,6.0,Finished,0,70th Anniversary Grand Prix
+2020,5,31,,14.0,8.0,4.0,Finished,0,70th Anniversary Grand Prix
+2020,5,4,,10.0,9.0,2.0,Finished,0,70th Anniversary Grand Prix
+2020,5,26,,16.0,10.0,1.0,Finished,0,70th Anniversary Grand Prix
+2020,5,10,,7.0,11.0,0.0,Finished,0,70th Anniversary Grand Prix
+2020,5,5,,11.0,12.0,0.0,Finished,0,70th Anniversary Grand Prix
+2020,5,55,,12.0,13.0,0.0,Finished,0,70th Anniversary Grand Prix
+2020,5,3,,5.0,14.0,0.0,+1 Lap,0,70th Anniversary Grand Prix
+2020,5,7,,20.0,15.0,0.0,+1 Lap,0,70th Anniversary Grand Prix
+2020,5,8,,13.0,16.0,0.0,+1 Lap,0,70th Anniversary Grand Prix
+2020,5,99,,19.0,17.0,0.0,+1 Lap,0,70th Anniversary Grand Prix
+2020,5,63,,15.0,18.0,0.0,+1 Lap,0,70th Anniversary Grand Prix
+2020,5,6,,18.0,19.0,0.0,+1 Lap,0,70th Anniversary Grand Prix
+2020,5,20,,17.0,20.0,0.0,Retired,0,70th Anniversary Grand Prix
+2020,6,44,,1.0,1.0,25.0,Finished,1,Spanish Grand Prix
+2020,6,33,,3.0,2.0,18.0,Finished,0,Spanish Grand Prix
+2020,6,77,,2.0,3.0,16.0,Finished,0,Spanish Grand Prix
+2020,6,18,,5.0,4.0,12.0,+1 Lap,0,Spanish Grand Prix
+2020,6,11,,4.0,5.0,10.0,+1 Lap,0,Spanish Grand Prix
+2020,6,55,,7.0,6.0,8.0,+1 Lap,0,Spanish Grand Prix
+2020,6,5,,11.0,7.0,6.0,+1 Lap,0,Spanish Grand Prix
+2020,6,23,,6.0,8.0,4.0,+1 Lap,0,Spanish Grand Prix
+2020,6,10,,10.0,9.0,2.0,+1 Lap,0,Spanish Grand Prix
+2020,6,4,,8.0,10.0,1.0,+1 Lap,0,Spanish Grand Prix
+2020,6,3,,13.0,11.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,26,,12.0,12.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,31,,15.0,13.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,7,,14.0,14.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,20,,16.0,15.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,99,,20.0,16.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,63,,18.0,17.0,0.0,+1 Lap,0,Spanish Grand Prix
+2020,6,6,,19.0,18.0,0.0,+2 Laps,0,Spanish Grand Prix
+2020,6,8,,17.0,19.0,0.0,+2 Laps,0,Spanish Grand Prix
+2020,6,16,,9.0,20.0,0.0,Electronics,0,Spanish Grand Prix
+2020,7,44,,1.0,1.0,25.0,Finished,1,Belgian Grand Prix
+2020,7,77,,2.0,2.0,18.0,Finished,0,Belgian Grand Prix
+2020,7,33,,3.0,3.0,15.0,Finished,0,Belgian Grand Prix
+2020,7,3,,4.0,4.0,13.0,Finished,0,Belgian Grand Prix
+2020,7,31,,6.0,5.0,10.0,Finished,0,Belgian Grand Prix
+2020,7,23,,5.0,6.0,8.0,Finished,0,Belgian Grand Prix
+2020,7,4,,10.0,7.0,6.0,Finished,0,Belgian Grand Prix
+2020,7,10,,12.0,8.0,4.0,Finished,0,Belgian Grand Prix
+2020,7,18,,9.0,9.0,2.0,Finished,0,Belgian Grand Prix
+2020,7,11,,8.0,10.0,1.0,Finished,0,Belgian Grand Prix
+2020,7,26,,11.0,11.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,7,,16.0,12.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,5,,14.0,13.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,16,,13.0,14.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,8,,17.0,15.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,6,,19.0,16.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,20,,20.0,17.0,0.0,Finished,0,Belgian Grand Prix
+2020,7,99,,18.0,18.0,0.0,Accident,0,Belgian Grand Prix
+2020,7,63,,15.0,19.0,0.0,Debris,0,Belgian Grand Prix
+2020,7,55,,7.0,20.0,0.0,Exhaust,0,Belgian Grand Prix
+2020,8,10,,10.0,1.0,25.0,Finished,1,Italian Grand Prix
+2020,8,55,,3.0,2.0,18.0,Finished,0,Italian Grand Prix
+2020,8,18,,8.0,3.0,15.0,Finished,0,Italian Grand Prix
+2020,8,4,,6.0,4.0,12.0,Finished,0,Italian Grand Prix
+2020,8,77,,2.0,5.0,10.0,Finished,0,Italian Grand Prix
+2020,8,3,,7.0,6.0,8.0,Finished,0,Italian Grand Prix
+2020,8,44,,1.0,7.0,7.0,Finished,0,Italian Grand Prix
+2020,8,31,,12.0,8.0,4.0,Finished,0,Italian Grand Prix
+2020,8,26,,11.0,9.0,2.0,Finished,0,Italian Grand Prix
+2020,8,11,,4.0,10.0,1.0,Finished,0,Italian Grand Prix
+2020,8,6,,20.0,11.0,0.0,Finished,0,Italian Grand Prix
+2020,8,8,,16.0,12.0,0.0,Finished,0,Italian Grand Prix
+2020,8,7,,14.0,13.0,0.0,Finished,0,Italian Grand Prix
+2020,8,63,,19.0,14.0,0.0,Finished,0,Italian Grand Prix
+2020,8,23,,9.0,15.0,0.0,Finished,0,Italian Grand Prix
+2020,8,99,,18.0,16.0,0.0,Finished,0,Italian Grand Prix
+2020,8,33,,5.0,17.0,0.0,Power Unit,0,Italian Grand Prix
+2020,8,16,,13.0,18.0,0.0,Accident,0,Italian Grand Prix
+2020,8,20,,15.0,19.0,0.0,Power Unit,0,Italian Grand Prix
+2020,8,5,,17.0,20.0,0.0,Brakes,0,Italian Grand Prix
+2020,9,44,,1.0,1.0,26.0,Finished,1,Tuscan Grand Prix
+2020,9,77,,2.0,2.0,18.0,Finished,0,Tuscan Grand Prix
+2020,9,23,,4.0,3.0,15.0,Finished,0,Tuscan Grand Prix
+2020,9,3,,8.0,4.0,12.0,Finished,0,Tuscan Grand Prix
+2020,9,11,,7.0,5.0,10.0,Finished,0,Tuscan Grand Prix
+2020,9,4,,11.0,6.0,8.0,Finished,0,Tuscan Grand Prix
+2020,9,26,,12.0,7.0,6.0,Finished,0,Tuscan Grand Prix
+2020,9,16,,5.0,8.0,4.0,Finished,0,Tuscan Grand Prix
+2020,9,7,,13.0,9.0,2.0,Finished,0,Tuscan Grand Prix
+2020,9,5,,14.0,10.0,1.0,Finished,0,Tuscan Grand Prix
+2020,9,63,,18.0,11.0,0.0,Finished,0,Tuscan Grand Prix
+2020,9,8,,15.0,12.0,0.0,Finished,0,Tuscan Grand Prix
+2020,9,18,,6.0,13.0,0.0,Puncture,0,Tuscan Grand Prix
+2020,9,31,,10.0,14.0,0.0,Brakes,0,Tuscan Grand Prix
+2020,9,6,,19.0,15.0,0.0,Collision,0,Tuscan Grand Prix
+2020,9,20,,20.0,16.0,0.0,Collision,0,Tuscan Grand Prix
+2020,9,99,,17.0,17.0,0.0,Collision,0,Tuscan Grand Prix
+2020,9,55,,9.0,18.0,0.0,Collision,0,Tuscan Grand Prix
+2020,9,33,,3.0,19.0,0.0,Collision,0,Tuscan Grand Prix
+2020,9,10,,16.0,20.0,0.0,Collision,0,Tuscan Grand Prix
+2020,10,77,,3.0,1.0,26.0,Finished,1,Russian Grand Prix
+2020,10,33,,2.0,2.0,18.0,Finished,0,Russian Grand Prix
+2020,10,44,,1.0,3.0,15.0,Finished,0,Russian Grand Prix
+2020,10,11,,4.0,4.0,12.0,Finished,0,Russian Grand Prix
+2020,10,3,,5.0,5.0,10.0,Finished,0,Russian Grand Prix
+2020,10,16,,10.0,6.0,8.0,Finished,0,Russian Grand Prix
+2020,10,31,,7.0,7.0,6.0,Finished,0,Russian Grand Prix
+2020,10,26,,11.0,8.0,4.0,Finished,0,Russian Grand Prix
+2020,10,10,,9.0,9.0,2.0,Finished,0,Russian Grand Prix
+2020,10,23,,15.0,10.0,1.0,Finished,0,Russian Grand Prix
+2020,10,99,,17.0,11.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,20,,18.0,12.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,5,,14.0,13.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,7,,19.0,14.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,4,,8.0,15.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,6,,20.0,16.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,8,,16.0,17.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,63,,13.0,18.0,0.0,+1 Lap,0,Russian Grand Prix
+2020,10,55,,6.0,19.0,0.0,Accident,0,Russian Grand Prix
+2020,10,18,,12.0,20.0,0.0,Collision,0,Russian Grand Prix
+2020,11,44,,2.0,1.0,25.0,Finished,1,Eifel Grand Prix
+2020,11,33,,3.0,2.0,19.0,Finished,0,Eifel Grand Prix
+2020,11,3,,6.0,3.0,15.0,Finished,0,Eifel Grand Prix
+2020,11,11,,9.0,4.0,12.0,Finished,0,Eifel Grand Prix
+2020,11,55,,10.0,5.0,10.0,Finished,0,Eifel Grand Prix
+2020,11,10,,12.0,6.0,8.0,Finished,0,Eifel Grand Prix
+2020,11,16,,4.0,7.0,6.0,Finished,0,Eifel Grand Prix
+2020,11,27,,20.0,8.0,4.0,Finished,0,Eifel Grand Prix
+2020,11,8,,16.0,9.0,2.0,Finished,0,Eifel Grand Prix
+2020,11,99,,14.0,10.0,1.0,Finished,0,Eifel Grand Prix
+2020,11,5,,11.0,11.0,0.0,Finished,0,Eifel Grand Prix
+2020,11,7,,19.0,12.0,0.0,Finished,0,Eifel Grand Prix
+2020,11,20,,15.0,13.0,0.0,Finished,0,Eifel Grand Prix
+2020,11,6,,18.0,14.0,0.0,Finished,0,Eifel Grand Prix
+2020,11,26,,13.0,15.0,0.0,Finished,0,Eifel Grand Prix
+2020,11,4,,8.0,16.0,0.0,Power Unit,0,Eifel Grand Prix
+2020,11,23,,5.0,17.0,0.0,Radiator,0,Eifel Grand Prix
+2020,11,31,,7.0,18.0,0.0,Gearbox,0,Eifel Grand Prix
+2020,11,77,,1.0,19.0,0.0,Power Unit,0,Eifel Grand Prix
+2020,11,63,,17.0,20.0,0.0,Collision,0,Eifel Grand Prix
+2020,12,44,,1.0,1.0,26.0,Finished,1,Portuguese Grand Prix
+2020,12,77,,2.0,2.0,18.0,Finished,0,Portuguese Grand Prix
+2020,12,33,,3.0,3.0,15.0,Finished,0,Portuguese Grand Prix
+2020,12,16,,4.0,4.0,12.0,Finished,0,Portuguese Grand Prix
+2020,12,10,,9.0,5.0,10.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,55,,7.0,6.0,8.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,11,,5.0,7.0,6.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,31,,11.0,8.0,4.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,3,,10.0,9.0,2.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,5,,15.0,10.0,1.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,7,,16.0,11.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,23,,6.0,12.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,4,,8.0,13.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,63,,14.0,14.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,99,,17.0,15.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,20,,19.0,16.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,8,,18.0,17.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2020,12,6,,20.0,18.0,0.0,+2 Laps,0,Portuguese Grand Prix
+2020,12,26,,13.0,19.0,0.0,+2 Laps,0,Portuguese Grand Prix
+2020,12,18,,12.0,20.0,0.0,Collision damage,0,Portuguese Grand Prix
+2020,13,44,,2.0,1.0,26.0,Finished,1,Emilia Romagna Grand Prix
+2020,13,77,,1.0,2.0,18.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,3,,5.0,3.0,15.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,26,,8.0,4.0,12.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,16,,7.0,5.0,10.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,11,,11.0,6.0,8.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,55,,10.0,7.0,6.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,4,,9.0,8.0,4.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,7,,18.0,9.0,2.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,99,,20.0,10.0,1.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,6,,19.0,11.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,5,,14.0,12.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,18,,15.0,13.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,8,,16.0,14.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,23,,6.0,15.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2020,13,63,,13.0,16.0,0.0,Accident,0,Emilia Romagna Grand Prix
+2020,13,33,,3.0,17.0,0.0,Puncture,0,Emilia Romagna Grand Prix
+2020,13,20,,17.0,18.0,0.0,Illness,0,Emilia Romagna Grand Prix
+2020,13,31,,12.0,19.0,0.0,Gearbox,0,Emilia Romagna Grand Prix
+2020,13,10,,4.0,20.0,0.0,Water pressure,0,Emilia Romagna Grand Prix
+2020,14,44,,6.0,1.0,25.0,Finished,1,Turkish Grand Prix
+2020,14,11,,3.0,2.0,18.0,Finished,0,Turkish Grand Prix
+2020,14,5,,11.0,3.0,15.0,Finished,0,Turkish Grand Prix
+2020,14,16,,12.0,4.0,12.0,Finished,0,Turkish Grand Prix
+2020,14,55,,15.0,5.0,10.0,Finished,0,Turkish Grand Prix
+2020,14,33,,2.0,6.0,8.0,Finished,0,Turkish Grand Prix
+2020,14,23,,4.0,7.0,6.0,Finished,0,Turkish Grand Prix
+2020,14,4,,14.0,8.0,5.0,Finished,0,Turkish Grand Prix
+2020,14,18,,1.0,9.0,2.0,Finished,0,Turkish Grand Prix
+2020,14,3,,5.0,10.0,1.0,Finished,0,Turkish Grand Prix
+2020,14,31,,7.0,11.0,0.0,+1 Lap,0,Turkish Grand Prix
+2020,14,26,,16.0,12.0,0.0,+1 Lap,0,Turkish Grand Prix
+2020,14,10,,19.0,13.0,0.0,+1 Lap,0,Turkish Grand Prix
+2020,14,77,,9.0,14.0,0.0,+1 Lap,0,Turkish Grand Prix
+2020,14,7,,8.0,15.0,0.0,+1 Lap,0,Turkish Grand Prix
+2020,14,63,,0.0,16.0,0.0,+1 Lap,0,Turkish Grand Prix
+2020,14,20,,13.0,17.0,0.0,Withdrew,0,Turkish Grand Prix
+2020,14,8,,17.0,18.0,0.0,Collision damage,0,Turkish Grand Prix
+2020,14,6,,0.0,19.0,0.0,Collision damage,0,Turkish Grand Prix
+2020,14,99,,10.0,20.0,0.0,Gearbox,0,Turkish Grand Prix
+2020,15,44,,1.0,1.0,25.0,Finished,1,Bahrain Grand Prix
+2020,15,33,,3.0,2.0,19.0,Finished,0,Bahrain Grand Prix
+2020,15,23,,4.0,3.0,15.0,Finished,0,Bahrain Grand Prix
+2020,15,4,,9.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2020,15,55,,15.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2020,15,10,,8.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2020,15,3,,6.0,7.0,6.0,Finished,0,Bahrain Grand Prix
+2020,15,77,,2.0,8.0,4.0,Finished,0,Bahrain Grand Prix
+2020,15,31,,7.0,9.0,2.0,Finished,0,Bahrain Grand Prix
+2020,15,16,,12.0,10.0,1.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,26,,10.0,11.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,63,,14.0,12.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,5,,11.0,13.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,6,,20.0,14.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,7,,17.0,15.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,99,,16.0,16.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,20,,18.0,17.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2020,15,11,,5.0,18.0,0.0,Engine,0,Bahrain Grand Prix
+2020,15,18,,13.0,19.0,0.0,Collision,0,Bahrain Grand Prix
+2020,15,8,,19.0,20.0,0.0,Collision,0,Bahrain Grand Prix
+2020,16,11,,5.0,1.0,25.0,Finished,1,Sakhir Grand Prix
+2020,16,31,,11.0,2.0,18.0,Finished,0,Sakhir Grand Prix
+2020,16,18,,10.0,3.0,15.0,Finished,0,Sakhir Grand Prix
+2020,16,55,,8.0,4.0,12.0,Finished,0,Sakhir Grand Prix
+2020,16,3,,7.0,5.0,10.0,Finished,0,Sakhir Grand Prix
+2020,16,23,,12.0,6.0,8.0,Finished,0,Sakhir Grand Prix
+2020,16,26,,6.0,7.0,6.0,Finished,0,Sakhir Grand Prix
+2020,16,77,,1.0,8.0,4.0,Finished,0,Sakhir Grand Prix
+2020,16,63,,2.0,9.0,3.0,Finished,0,Sakhir Grand Prix
+2020,16,4,,19.0,10.0,1.0,Finished,0,Sakhir Grand Prix
+2020,16,10,,9.0,11.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,5,,13.0,12.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,99,,14.0,13.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,7,,18.0,14.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,20,,15.0,15.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,89,,17.0,16.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,51,,20.0,17.0,0.0,Finished,0,Sakhir Grand Prix
+2020,16,6,,16.0,18.0,0.0,Engine,0,Sakhir Grand Prix
+2020,16,33,,3.0,19.0,0.0,Accident,0,Sakhir Grand Prix
+2020,16,16,,4.0,20.0,0.0,Collision,0,Sakhir Grand Prix
+2020,17,33,,1.0,1.0,25.0,Finished,1,Abu Dhabi Grand Prix
+2020,17,77,,2.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,44,,3.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,23,,5.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,4,,4.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,55,,6.0,6.0,8.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,3,,11.0,7.0,7.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,10,,9.0,8.0,4.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,31,,10.0,9.0,2.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,18,,8.0,10.0,1.0,Finished,0,Abu Dhabi Grand Prix
+2020,17,26,,7.0,11.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,7,,15.0,12.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,16,,12.0,13.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,5,,13.0,14.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,63,,16.0,15.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,99,,14.0,16.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,6,,18.0,17.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,20,,20.0,18.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2020,17,51,,17.0,19.0,0.0,+2 Laps,0,Abu Dhabi Grand Prix
+2020,17,11,,19.0,20.0,0.0,Transmission,0,Abu Dhabi Grand Prix
+2021,1,44,,2.0,1.0,25.0,Finished,1,Bahrain Grand Prix
+2021,1,33,,1.0,2.0,18.0,Finished,0,Bahrain Grand Prix
+2021,1,77,,3.0,3.0,16.0,Finished,0,Bahrain Grand Prix
+2021,1,4,,7.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2021,1,11,,0.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2021,1,16,,4.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2021,1,3,,6.0,7.0,6.0,Finished,0,Bahrain Grand Prix
+2021,1,55,,8.0,8.0,4.0,Finished,0,Bahrain Grand Prix
+2021,1,22,,13.0,9.0,2.0,Finished,0,Bahrain Grand Prix
+2021,1,18,,10.0,10.0,1.0,Finished,0,Bahrain Grand Prix
+2021,1,7,,14.0,11.0,0.0,Finished,0,Bahrain Grand Prix
+2021,1,99,,12.0,12.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2021,1,31,,16.0,13.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2021,1,63,,15.0,14.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2021,1,5,,20.0,15.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2021,1,47,,18.0,16.0,0.0,+1 Lap,0,Bahrain Grand Prix
+2021,1,10,,5.0,17.0,0.0,Retired,0,Bahrain Grand Prix
+2021,1,6,,17.0,18.0,0.0,Retired,0,Bahrain Grand Prix
+2021,1,14,,9.0,19.0,0.0,Brakes,0,Bahrain Grand Prix
+2021,1,9,,19.0,20.0,0.0,Accident,0,Bahrain Grand Prix
+2021,2,33,,3.0,1.0,25.0,Finished,1,Emilia Romagna Grand Prix
+2021,2,44,,1.0,2.0,19.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,4,,7.0,3.0,15.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,16,,4.0,4.0,12.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,55,,11.0,5.0,10.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,3,,6.0,6.0,8.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,10,,5.0,7.0,6.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,18,,10.0,8.0,4.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,31,,9.0,9.0,2.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,14,,15.0,10.0,1.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,11,,2.0,11.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,22,,20.0,12.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,7,,16.0,13.0,0.0,Finished,0,Emilia Romagna Grand Prix
+2021,2,99,,17.0,14.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2021,2,5,,0.0,15.0,0.0,Gearbox,0,Emilia Romagna Grand Prix
+2021,2,47,,18.0,16.0,0.0,+2 Laps,0,Emilia Romagna Grand Prix
+2021,2,9,,19.0,17.0,0.0,+2 Laps,0,Emilia Romagna Grand Prix
+2021,2,77,,8.0,18.0,0.0,Collision,0,Emilia Romagna Grand Prix
+2021,2,63,,12.0,19.0,0.0,Collision,0,Emilia Romagna Grand Prix
+2021,2,6,,14.0,20.0,0.0,Collision,0,Emilia Romagna Grand Prix
+2021,3,44,,2.0,1.0,25.0,Finished,1,Portuguese Grand Prix
+2021,3,33,,3.0,2.0,18.0,Finished,0,Portuguese Grand Prix
+2021,3,77,,1.0,3.0,16.0,Finished,0,Portuguese Grand Prix
+2021,3,11,,4.0,4.0,12.0,Finished,0,Portuguese Grand Prix
+2021,3,4,,7.0,5.0,10.0,Finished,0,Portuguese Grand Prix
+2021,3,16,,8.0,6.0,8.0,Finished,0,Portuguese Grand Prix
+2021,3,31,,6.0,7.0,6.0,Finished,0,Portuguese Grand Prix
+2021,3,14,,13.0,8.0,4.0,Finished,0,Portuguese Grand Prix
+2021,3,3,,16.0,9.0,2.0,Finished,0,Portuguese Grand Prix
+2021,3,10,,9.0,10.0,1.0,Finished,0,Portuguese Grand Prix
+2021,3,55,,5.0,11.0,0.0,Finished,0,Portuguese Grand Prix
+2021,3,99,,12.0,12.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2021,3,5,,10.0,13.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2021,3,18,,17.0,14.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2021,3,22,,14.0,15.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2021,3,63,,11.0,16.0,0.0,+1 Lap,0,Portuguese Grand Prix
+2021,3,47,,19.0,17.0,0.0,+2 Laps,0,Portuguese Grand Prix
+2021,3,6,,18.0,18.0,0.0,+2 Laps,0,Portuguese Grand Prix
+2021,3,9,,20.0,19.0,0.0,+2 Laps,0,Portuguese Grand Prix
+2021,3,7,,15.0,20.0,0.0,Collision damage,0,Portuguese Grand Prix
+2021,4,44,,1.0,1.0,25.0,Finished,1,Spanish Grand Prix
+2021,4,33,,2.0,2.0,19.0,Finished,0,Spanish Grand Prix
+2021,4,77,,3.0,3.0,15.0,Finished,0,Spanish Grand Prix
+2021,4,16,,4.0,4.0,12.0,Finished,0,Spanish Grand Prix
+2021,4,11,,8.0,5.0,10.0,Finished,0,Spanish Grand Prix
+2021,4,3,,7.0,6.0,8.0,Finished,0,Spanish Grand Prix
+2021,4,55,,6.0,7.0,6.0,Finished,0,Spanish Grand Prix
+2021,4,4,,9.0,8.0,4.0,+1 Lap,0,Spanish Grand Prix
+2021,4,31,,5.0,9.0,2.0,+1 Lap,0,Spanish Grand Prix
+2021,4,10,,12.0,10.0,1.0,+1 Lap,0,Spanish Grand Prix
+2021,4,18,,11.0,11.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,7,,17.0,12.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,5,,13.0,13.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,63,,15.0,14.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,99,,14.0,15.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,6,,19.0,16.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,14,,10.0,17.0,0.0,+1 Lap,0,Spanish Grand Prix
+2021,4,47,,18.0,18.0,0.0,+2 Laps,0,Spanish Grand Prix
+2021,4,9,,20.0,19.0,0.0,+2 Laps,0,Spanish Grand Prix
+2021,4,22,,16.0,20.0,0.0,Electrical,0,Spanish Grand Prix
+2021,5,33,,2.0,1.0,25.0,Finished,1,Monaco Grand Prix
+2021,5,55,,4.0,2.0,18.0,Finished,0,Monaco Grand Prix
+2021,5,4,,5.0,3.0,15.0,Finished,0,Monaco Grand Prix
+2021,5,11,,9.0,4.0,12.0,Finished,0,Monaco Grand Prix
+2021,5,5,,8.0,5.0,10.0,Finished,0,Monaco Grand Prix
+2021,5,10,,6.0,6.0,8.0,Finished,0,Monaco Grand Prix
+2021,5,44,,7.0,7.0,7.0,Finished,0,Monaco Grand Prix
+2021,5,18,,13.0,8.0,4.0,+1 Lap,0,Monaco Grand Prix
+2021,5,31,,11.0,9.0,2.0,+1 Lap,0,Monaco Grand Prix
+2021,5,99,,10.0,10.0,1.0,+1 Lap,0,Monaco Grand Prix
+2021,5,7,,14.0,11.0,0.0,+1 Lap,0,Monaco Grand Prix
+2021,5,3,,12.0,12.0,0.0,+1 Lap,0,Monaco Grand Prix
+2021,5,14,,17.0,13.0,0.0,+1 Lap,0,Monaco Grand Prix
+2021,5,63,,15.0,14.0,0.0,+1 Lap,0,Monaco Grand Prix
+2021,5,6,,18.0,15.0,0.0,+1 Lap,0,Monaco Grand Prix
+2021,5,22,,16.0,16.0,0.0,+1 Lap,0,Monaco Grand Prix
+2021,5,9,,19.0,17.0,0.0,+3 Laps,0,Monaco Grand Prix
+2021,5,47,,20.0,18.0,0.0,+3 Laps,0,Monaco Grand Prix
+2021,5,77,,3.0,19.0,0.0,Wheel nut,0,Monaco Grand Prix
+2021,5,16,,1.0,20.0,0.0,Driveshaft,0,Monaco Grand Prix
+2021,6,11,,6.0,1.0,25.0,Finished,1,Azerbaijan Grand Prix
+2021,6,5,,11.0,2.0,18.0,Finished,0,Azerbaijan Grand Prix
+2021,6,10,,4.0,3.0,15.0,Finished,0,Azerbaijan Grand Prix
+2021,6,16,,1.0,4.0,12.0,Finished,0,Azerbaijan Grand Prix
+2021,6,4,,9.0,5.0,10.0,Finished,0,Azerbaijan Grand Prix
+2021,6,14,,8.0,6.0,8.0,Finished,0,Azerbaijan Grand Prix
+2021,6,22,,7.0,7.0,6.0,Finished,0,Azerbaijan Grand Prix
+2021,6,55,,5.0,8.0,4.0,Finished,0,Azerbaijan Grand Prix
+2021,6,3,,13.0,9.0,2.0,Finished,0,Azerbaijan Grand Prix
+2021,6,7,,14.0,10.0,1.0,Finished,0,Azerbaijan Grand Prix
+2021,6,99,,20.0,11.0,0.0,Finished,0,Azerbaijan Grand Prix
+2021,6,77,,10.0,12.0,0.0,Finished,0,Azerbaijan Grand Prix
+2021,6,47,,17.0,13.0,0.0,Finished,0,Azerbaijan Grand Prix
+2021,6,9,,18.0,14.0,0.0,Finished,0,Azerbaijan Grand Prix
+2021,6,44,,2.0,15.0,0.0,Finished,0,Azerbaijan Grand Prix
+2021,6,6,,16.0,16.0,0.0,Finished,0,Azerbaijan Grand Prix
+2021,6,63,,15.0,17.0,0.0,Gearbox,0,Azerbaijan Grand Prix
+2021,6,33,,3.0,18.0,0.0,Accident,0,Azerbaijan Grand Prix
+2021,6,18,,19.0,19.0,0.0,Accident,0,Azerbaijan Grand Prix
+2021,6,31,,12.0,20.0,0.0,Turbo,0,Azerbaijan Grand Prix
+2021,7,33,,1.0,1.0,26.0,Finished,1,French Grand Prix
+2021,7,44,,2.0,2.0,18.0,Finished,0,French Grand Prix
+2021,7,11,,4.0,3.0,15.0,Finished,0,French Grand Prix
+2021,7,77,,3.0,4.0,12.0,Finished,0,French Grand Prix
+2021,7,4,,8.0,5.0,10.0,Finished,0,French Grand Prix
+2021,7,3,,10.0,6.0,8.0,Finished,0,French Grand Prix
+2021,7,10,,6.0,7.0,6.0,Finished,0,French Grand Prix
+2021,7,14,,9.0,8.0,4.0,Finished,0,French Grand Prix
+2021,7,5,,12.0,9.0,2.0,Finished,0,French Grand Prix
+2021,7,18,,19.0,10.0,1.0,Finished,0,French Grand Prix
+2021,7,55,,5.0,11.0,0.0,Finished,0,French Grand Prix
+2021,7,63,,14.0,12.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,22,,0.0,13.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,31,,11.0,14.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,99,,13.0,15.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,16,,7.0,16.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,7,,17.0,17.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,6,,16.0,18.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,47,,15.0,19.0,0.0,+1 Lap,0,French Grand Prix
+2021,7,9,,18.0,20.0,0.0,+1 Lap,0,French Grand Prix
+2021,8,33,,1.0,1.0,25.0,Finished,1,Styrian Grand Prix
+2021,8,44,,2.0,2.0,19.0,Finished,0,Styrian Grand Prix
+2021,8,77,,5.0,3.0,15.0,Finished,0,Styrian Grand Prix
+2021,8,11,,4.0,4.0,12.0,Finished,0,Styrian Grand Prix
+2021,8,4,,3.0,5.0,10.0,+1 Lap,0,Styrian Grand Prix
+2021,8,55,,12.0,6.0,8.0,+1 Lap,0,Styrian Grand Prix
+2021,8,16,,7.0,7.0,6.0,+1 Lap,0,Styrian Grand Prix
+2021,8,18,,9.0,8.0,4.0,+1 Lap,0,Styrian Grand Prix
+2021,8,14,,8.0,9.0,2.0,+1 Lap,0,Styrian Grand Prix
+2021,8,22,,11.0,10.0,1.0,+1 Lap,0,Styrian Grand Prix
+2021,8,7,,18.0,11.0,0.0,+1 Lap,0,Styrian Grand Prix
+2021,8,5,,14.0,12.0,0.0,+1 Lap,0,Styrian Grand Prix
+2021,8,3,,13.0,13.0,0.0,+1 Lap,0,Styrian Grand Prix
+2021,8,31,,17.0,14.0,0.0,+1 Lap,0,Styrian Grand Prix
+2021,8,99,,15.0,15.0,0.0,+1 Lap,0,Styrian Grand Prix
+2021,8,47,,19.0,16.0,0.0,+2 Laps,0,Styrian Grand Prix
+2021,8,6,,16.0,17.0,0.0,+3 Laps,0,Styrian Grand Prix
+2021,8,9,,20.0,18.0,0.0,+3 Laps,0,Styrian Grand Prix
+2021,8,63,,10.0,19.0,0.0,Engine,0,Styrian Grand Prix
+2021,8,10,,6.0,20.0,0.0,Collision,0,Styrian Grand Prix
+2021,9,33,,1.0,1.0,26.0,Finished,1,Austrian Grand Prix
+2021,9,77,,5.0,2.0,18.0,Finished,0,Austrian Grand Prix
+2021,9,4,,2.0,3.0,15.0,Finished,0,Austrian Grand Prix
+2021,9,44,,4.0,4.0,12.0,Finished,0,Austrian Grand Prix
+2021,9,55,,10.0,5.0,10.0,Finished,0,Austrian Grand Prix
+2021,9,11,,3.0,6.0,8.0,Finished,0,Austrian Grand Prix
+2021,9,3,,13.0,7.0,6.0,Finished,0,Austrian Grand Prix
+2021,9,16,,12.0,8.0,4.0,Finished,0,Austrian Grand Prix
+2021,9,10,,6.0,9.0,2.0,Finished,0,Austrian Grand Prix
+2021,9,14,,14.0,10.0,1.0,+1 Lap,0,Austrian Grand Prix
+2021,9,63,,8.0,11.0,0.0,+1 Lap,0,Austrian Grand Prix
+2021,9,22,,7.0,12.0,0.0,+1 Lap,0,Austrian Grand Prix
+2021,9,18,,9.0,13.0,0.0,+1 Lap,0,Austrian Grand Prix
+2021,9,99,,15.0,14.0,0.0,+1 Lap,0,Austrian Grand Prix
+2021,9,7,,16.0,15.0,0.0,+1 Lap,0,Austrian Grand Prix
+2021,9,6,,18.0,16.0,0.0,+1 Lap,0,Austrian Grand Prix
+2021,9,5,,11.0,17.0,0.0,Collision,0,Austrian Grand Prix
+2021,9,47,,19.0,18.0,0.0,+2 Laps,0,Austrian Grand Prix
+2021,9,9,,20.0,19.0,0.0,+2 Laps,0,Austrian Grand Prix
+2021,9,31,,17.0,20.0,0.0,Collision,0,Austrian Grand Prix
+2021,10,44,,2.0,1.0,25.0,Finished,1,British Grand Prix
+2021,10,16,,4.0,2.0,18.0,Finished,0,British Grand Prix
+2021,10,77,,3.0,3.0,15.0,Finished,0,British Grand Prix
+2021,10,4,,5.0,4.0,12.0,Finished,0,British Grand Prix
+2021,10,3,,6.0,5.0,10.0,Finished,0,British Grand Prix
+2021,10,55,,10.0,6.0,8.0,Finished,0,British Grand Prix
+2021,10,14,,7.0,7.0,6.0,Finished,0,British Grand Prix
+2021,10,18,,14.0,8.0,4.0,Finished,0,British Grand Prix
+2021,10,31,,9.0,9.0,2.0,Finished,0,British Grand Prix
+2021,10,22,,16.0,10.0,1.0,Finished,0,British Grand Prix
+2021,10,10,,11.0,11.0,0.0,Finished,0,British Grand Prix
+2021,10,63,,12.0,12.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,99,,15.0,13.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,6,,17.0,14.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,7,,13.0,15.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,11,,0.0,16.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,9,,19.0,17.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,47,,18.0,18.0,0.0,+1 Lap,0,British Grand Prix
+2021,10,5,,8.0,19.0,0.0,Retired,0,British Grand Prix
+2021,10,33,,1.0,20.0,0.0,Collision,0,British Grand Prix
+2021,11,31,,8.0,1.0,25.0,Finished,1,Hungarian Grand Prix
+2021,11,44,,1.0,2.0,18.0,Finished,0,Hungarian Grand Prix
+2021,11,55,,15.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2021,11,14,,9.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2021,11,10,,5.0,5.0,11.0,Finished,0,Hungarian Grand Prix
+2021,11,22,,16.0,6.0,8.0,Finished,0,Hungarian Grand Prix
+2021,11,6,,18.0,7.0,6.0,Finished,0,Hungarian Grand Prix
+2021,11,63,,17.0,8.0,4.0,Finished,0,Hungarian Grand Prix
+2021,11,33,,3.0,9.0,2.0,Finished,0,Hungarian Grand Prix
+2021,11,7,,13.0,10.0,1.0,+1 Lap,0,Hungarian Grand Prix
+2021,11,3,,11.0,11.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2021,11,47,,20.0,12.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2021,11,99,,0.0,13.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2021,11,9,,19.0,14.0,0.0,Collision,0,Hungarian Grand Prix
+2021,11,4,,6.0,15.0,0.0,Collision,0,Hungarian Grand Prix
+2021,11,77,,2.0,16.0,0.0,Collision,0,Hungarian Grand Prix
+2021,11,11,,4.0,17.0,0.0,Collision,0,Hungarian Grand Prix
+2021,11,16,,7.0,18.0,0.0,Collision,0,Hungarian Grand Prix
+2021,11,18,,12.0,19.0,0.0,Collision,0,Hungarian Grand Prix
+2021,11,5,,10.0,20.0,0.0,Disqualified,0,Hungarian Grand Prix
+2021,12,33,,1.0,1.0,12.5,Finished,1,Belgian Grand Prix
+2021,12,63,,2.0,2.0,9.0,Finished,0,Belgian Grand Prix
+2021,12,44,,3.0,3.0,7.5,Finished,0,Belgian Grand Prix
+2021,12,3,,4.0,4.0,6.0,Finished,0,Belgian Grand Prix
+2021,12,5,,5.0,5.0,5.0,Finished,0,Belgian Grand Prix
+2021,12,10,,6.0,6.0,4.0,Finished,0,Belgian Grand Prix
+2021,12,31,,8.0,7.0,3.0,Finished,0,Belgian Grand Prix
+2021,12,16,,9.0,8.0,2.0,Finished,0,Belgian Grand Prix
+2021,12,6,,10.0,9.0,1.0,Finished,0,Belgian Grand Prix
+2021,12,55,,11.0,10.0,0.5,Finished,0,Belgian Grand Prix
+2021,12,14,,12.0,11.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,77,,13.0,12.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,99,,14.0,13.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,4,,15.0,14.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,22,,16.0,15.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,47,,17.0,16.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,9,,18.0,17.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,7,,0.0,18.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,11,,0.0,19.0,0.0,Finished,0,Belgian Grand Prix
+2021,12,18,,19.0,20.0,0.0,Finished,0,Belgian Grand Prix
+2021,13,33,,1.0,1.0,25.0,Finished,1,Dutch Grand Prix
+2021,13,44,,2.0,2.0,19.0,Finished,0,Dutch Grand Prix
+2021,13,77,,3.0,3.0,15.0,Finished,0,Dutch Grand Prix
+2021,13,10,,4.0,4.0,12.0,+1 Lap,0,Dutch Grand Prix
+2021,13,16,,5.0,5.0,10.0,+1 Lap,0,Dutch Grand Prix
+2021,13,14,,9.0,6.0,8.0,+1 Lap,0,Dutch Grand Prix
+2021,13,55,,6.0,7.0,6.0,+1 Lap,0,Dutch Grand Prix
+2021,13,11,,0.0,8.0,4.0,+1 Lap,0,Dutch Grand Prix
+2021,13,31,,8.0,9.0,2.0,+1 Lap,0,Dutch Grand Prix
+2021,13,4,,13.0,10.0,1.0,+1 Lap,0,Dutch Grand Prix
+2021,13,3,,10.0,11.0,0.0,+1 Lap,0,Dutch Grand Prix
+2021,13,18,,12.0,12.0,0.0,+2 Laps,0,Dutch Grand Prix
+2021,13,5,,15.0,13.0,0.0,+2 Laps,0,Dutch Grand Prix
+2021,13,99,,7.0,14.0,0.0,+2 Laps,0,Dutch Grand Prix
+2021,13,88,,16.0,15.0,0.0,+2 Laps,0,Dutch Grand Prix
+2021,13,6,,0.0,16.0,0.0,+2 Laps,0,Dutch Grand Prix
+2021,13,63,,11.0,17.0,0.0,Gearbox,0,Dutch Grand Prix
+2021,13,47,,17.0,18.0,0.0,+3 Laps,0,Dutch Grand Prix
+2021,13,22,,14.0,19.0,0.0,Power Unit,0,Dutch Grand Prix
+2021,13,9,,18.0,20.0,0.0,Hydraulics,0,Dutch Grand Prix
+2021,14,3,,2.0,1.0,26.0,Finished,1,Italian Grand Prix
+2021,14,4,,3.0,2.0,18.0,Finished,0,Italian Grand Prix
+2021,14,77,,19.0,3.0,15.0,Finished,0,Italian Grand Prix
+2021,14,16,,5.0,4.0,12.0,Finished,0,Italian Grand Prix
+2021,14,11,,8.0,5.0,10.0,Finished,0,Italian Grand Prix
+2021,14,55,,6.0,6.0,8.0,Finished,0,Italian Grand Prix
+2021,14,18,,9.0,7.0,6.0,Finished,0,Italian Grand Prix
+2021,14,14,,10.0,8.0,4.0,Finished,0,Italian Grand Prix
+2021,14,63,,14.0,9.0,2.0,Finished,0,Italian Grand Prix
+2021,14,31,,12.0,10.0,1.0,Finished,0,Italian Grand Prix
+2021,14,6,,13.0,11.0,0.0,Finished,0,Italian Grand Prix
+2021,14,5,,11.0,12.0,0.0,Finished,0,Italian Grand Prix
+2021,14,99,,7.0,13.0,0.0,Finished,0,Italian Grand Prix
+2021,14,88,,17.0,14.0,0.0,Finished,0,Italian Grand Prix
+2021,14,47,,18.0,15.0,0.0,Finished,0,Italian Grand Prix
+2021,14,9,,16.0,16.0,0.0,Power Unit,0,Italian Grand Prix
+2021,14,44,,4.0,17.0,0.0,Collision,0,Italian Grand Prix
+2021,14,33,,1.0,18.0,0.0,Collision,0,Italian Grand Prix
+2021,14,10,,0.0,19.0,0.0,Suspension,0,Italian Grand Prix
+2021,14,22,,0.0,20.0,0.0,Brakes,0,Italian Grand Prix
+2021,15,44,,4.0,1.0,25.0,Finished,1,Russian Grand Prix
+2021,15,33,,20.0,2.0,18.0,Finished,0,Russian Grand Prix
+2021,15,55,,2.0,3.0,15.0,Finished,0,Russian Grand Prix
+2021,15,3,,5.0,4.0,12.0,Finished,0,Russian Grand Prix
+2021,15,77,,16.0,5.0,10.0,Finished,0,Russian Grand Prix
+2021,15,14,,6.0,6.0,8.0,Finished,0,Russian Grand Prix
+2021,15,4,,1.0,7.0,7.0,Finished,0,Russian Grand Prix
+2021,15,7,,13.0,8.0,4.0,Finished,0,Russian Grand Prix
+2021,15,11,,8.0,9.0,2.0,Finished,0,Russian Grand Prix
+2021,15,63,,3.0,10.0,1.0,Finished,0,Russian Grand Prix
+2021,15,18,,7.0,11.0,0.0,Finished,0,Russian Grand Prix
+2021,15,5,,10.0,12.0,0.0,+1 Lap,0,Russian Grand Prix
+2021,15,10,,11.0,13.0,0.0,+1 Lap,0,Russian Grand Prix
+2021,15,31,,9.0,14.0,0.0,+1 Lap,0,Russian Grand Prix
+2021,15,16,,19.0,15.0,0.0,+1 Lap,0,Russian Grand Prix
+2021,15,99,,17.0,16.0,0.0,+1 Lap,0,Russian Grand Prix
+2021,15,22,,12.0,17.0,0.0,+1 Lap,0,Russian Grand Prix
+2021,15,9,,15.0,18.0,0.0,+2 Laps,0,Russian Grand Prix
+2021,15,6,,18.0,19.0,0.0,Accident,0,Russian Grand Prix
+2021,15,47,,14.0,20.0,0.0,Oil leak,0,Russian Grand Prix
+2021,16,77,,1.0,1.0,26.0,Finished,1,Turkish Grand Prix
+2021,16,33,,2.0,2.0,18.0,Finished,0,Turkish Grand Prix
+2021,16,11,,6.0,3.0,15.0,Finished,0,Turkish Grand Prix
+2021,16,16,,3.0,4.0,12.0,Finished,0,Turkish Grand Prix
+2021,16,44,,11.0,5.0,10.0,Finished,0,Turkish Grand Prix
+2021,16,10,,4.0,6.0,8.0,Finished,0,Turkish Grand Prix
+2021,16,4,,7.0,7.0,6.0,Finished,0,Turkish Grand Prix
+2021,16,55,,19.0,8.0,4.0,Finished,0,Turkish Grand Prix
+2021,16,18,,8.0,9.0,2.0,Finished,0,Turkish Grand Prix
+2021,16,31,,12.0,10.0,1.0,+1 Lap,0,Turkish Grand Prix
+2021,16,99,,16.0,11.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,7,,17.0,12.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,3,,20.0,13.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,22,,9.0,14.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,63,,13.0,15.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,14,,5.0,16.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,6,,15.0,17.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,5,,10.0,18.0,0.0,+1 Lap,0,Turkish Grand Prix
+2021,16,47,,14.0,19.0,0.0,+2 Laps,0,Turkish Grand Prix
+2021,16,9,,18.0,20.0,0.0,+2 Laps,0,Turkish Grand Prix
+2021,17,33,,1.0,1.0,25.0,Finished,1,United States Grand Prix
+2021,17,44,,2.0,2.0,19.0,Finished,0,United States Grand Prix
+2021,17,11,,3.0,3.0,15.0,Finished,0,United States Grand Prix
+2021,17,16,,4.0,4.0,12.0,Finished,0,United States Grand Prix
+2021,17,3,,6.0,5.0,10.0,Finished,0,United States Grand Prix
+2021,17,77,,9.0,6.0,8.0,Finished,0,United States Grand Prix
+2021,17,55,,5.0,7.0,6.0,Finished,0,United States Grand Prix
+2021,17,4,,7.0,8.0,4.0,Finished,0,United States Grand Prix
+2021,17,22,,10.0,9.0,2.0,+1 Lap,0,United States Grand Prix
+2021,17,5,,18.0,10.0,1.0,+1 Lap,0,United States Grand Prix
+2021,17,99,,12.0,11.0,0.0,+1 Lap,0,United States Grand Prix
+2021,17,18,,13.0,12.0,0.0,+1 Lap,0,United States Grand Prix
+2021,17,7,,15.0,13.0,0.0,+1 Lap,0,United States Grand Prix
+2021,17,63,,20.0,14.0,0.0,+1 Lap,0,United States Grand Prix
+2021,17,6,,14.0,15.0,0.0,+1 Lap,0,United States Grand Prix
+2021,17,47,,16.0,16.0,0.0,+2 Laps,0,United States Grand Prix
+2021,17,9,,17.0,17.0,0.0,+2 Laps,0,United States Grand Prix
+2021,17,14,,19.0,18.0,0.0,Rear wing,0,United States Grand Prix
+2021,17,31,,11.0,19.0,0.0,Mechanical,0,United States Grand Prix
+2021,17,10,,8.0,20.0,0.0,Suspension,0,United States Grand Prix
+2021,18,33,,3.0,1.0,25.0,Finished,1,Mexico City Grand Prix
+2021,18,44,,2.0,2.0,18.0,Finished,0,Mexico City Grand Prix
+2021,18,11,,4.0,3.0,15.0,Finished,0,Mexico City Grand Prix
+2021,18,10,,5.0,4.0,12.0,Finished,0,Mexico City Grand Prix
+2021,18,16,,8.0,5.0,10.0,Finished,0,Mexico City Grand Prix
+2021,18,55,,6.0,6.0,8.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,5,,9.0,7.0,6.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,7,,10.0,8.0,4.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,14,,12.0,9.0,2.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,4,,18.0,10.0,1.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,99,,11.0,11.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,3,,7.0,12.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,31,,19.0,13.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2021,18,18,,20.0,14.0,0.0,+2 Laps,0,Mexico City Grand Prix
+2021,18,77,,1.0,15.0,0.0,+2 Laps,0,Mexico City Grand Prix
+2021,18,63,,16.0,16.0,0.0,+2 Laps,0,Mexico City Grand Prix
+2021,18,6,,13.0,17.0,0.0,+2 Laps,0,Mexico City Grand Prix
+2021,18,9,,15.0,18.0,0.0,+3 Laps,0,Mexico City Grand Prix
+2021,18,47,,14.0,19.0,0.0,Collision,0,Mexico City Grand Prix
+2021,18,22,,17.0,20.0,0.0,Collision,0,Mexico City Grand Prix
+2021,19,44,,10.0,1.0,25.0,Finished,1,São Paulo Grand Prix
+2021,19,33,,2.0,2.0,18.0,Finished,0,São Paulo Grand Prix
+2021,19,77,,1.0,3.0,15.0,Finished,0,São Paulo Grand Prix
+2021,19,11,,4.0,4.0,13.0,Finished,0,São Paulo Grand Prix
+2021,19,16,,6.0,5.0,10.0,Finished,0,São Paulo Grand Prix
+2021,19,55,,3.0,6.0,8.0,Finished,0,São Paulo Grand Prix
+2021,19,10,,7.0,7.0,6.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,31,,8.0,8.0,4.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,14,,12.0,9.0,2.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,4,,5.0,10.0,1.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,5,,9.0,11.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,7,,0.0,12.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,63,,17.0,13.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,99,,13.0,14.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,22,,15.0,15.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,6,,16.0,16.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2021,19,9,,19.0,17.0,0.0,+2 Laps,0,São Paulo Grand Prix
+2021,19,47,,18.0,18.0,0.0,+2 Laps,0,São Paulo Grand Prix
+2021,19,3,,11.0,19.0,0.0,Power loss,0,São Paulo Grand Prix
+2021,19,18,,14.0,20.0,0.0,Collision damage,0,São Paulo Grand Prix
+2021,20,44,,1.0,1.0,25.0,Finished,1,Qatar Grand Prix
+2021,20,33,,7.0,2.0,19.0,Finished,0,Qatar Grand Prix
+2021,20,14,,3.0,3.0,15.0,Finished,0,Qatar Grand Prix
+2021,20,11,,11.0,4.0,12.0,Finished,0,Qatar Grand Prix
+2021,20,31,,9.0,5.0,10.0,Finished,0,Qatar Grand Prix
+2021,20,18,,12.0,6.0,8.0,Finished,0,Qatar Grand Prix
+2021,20,55,,5.0,7.0,6.0,Finished,0,Qatar Grand Prix
+2021,20,16,,13.0,8.0,4.0,Finished,0,Qatar Grand Prix
+2021,20,4,,4.0,9.0,2.0,+1 Lap,0,Qatar Grand Prix
+2021,20,5,,10.0,10.0,1.0,+1 Lap,0,Qatar Grand Prix
+2021,20,10,,2.0,11.0,0.0,+1 Lap,0,Qatar Grand Prix
+2021,20,3,,14.0,12.0,0.0,+1 Lap,0,Qatar Grand Prix
+2021,20,22,,8.0,13.0,0.0,+1 Lap,0,Qatar Grand Prix
+2021,20,7,,16.0,14.0,0.0,+1 Lap,0,Qatar Grand Prix
+2021,20,99,,18.0,15.0,0.0,+1 Lap,0,Qatar Grand Prix
+2021,20,47,,19.0,16.0,0.0,+1 Lap,0,Qatar Grand Prix
+2021,20,63,,15.0,17.0,0.0,+2 Laps,0,Qatar Grand Prix
+2021,20,9,,20.0,18.0,0.0,+2 Laps,0,Qatar Grand Prix
+2021,20,6,,17.0,19.0,0.0,Puncture,0,Qatar Grand Prix
+2021,20,77,,6.0,20.0,0.0,Damage,0,Qatar Grand Prix
+2021,21,44,,1.0,1.0,26.0,Finished,1,Saudi Arabian Grand Prix
+2021,21,33,,3.0,2.0,18.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,77,,2.0,3.0,15.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,31,,9.0,4.0,12.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,3,,11.0,5.0,10.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,10,,6.0,6.0,8.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,16,,4.0,7.0,6.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,55,,15.0,8.0,4.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,99,,10.0,9.0,2.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,4,,7.0,10.0,1.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,18,,18.0,11.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,6,,16.0,12.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2021,21,14,,13.0,13.0,0.0,+1 Lap,0,Saudi Arabian Grand Prix
+2021,21,22,,8.0,14.0,0.0,+1 Lap,0,Saudi Arabian Grand Prix
+2021,21,7,,12.0,15.0,0.0,+1 Lap,0,Saudi Arabian Grand Prix
+2021,21,5,,17.0,16.0,0.0,Collision damage,0,Saudi Arabian Grand Prix
+2021,21,11,,5.0,17.0,0.0,Collision,0,Saudi Arabian Grand Prix
+2021,21,9,,20.0,18.0,0.0,Collision,0,Saudi Arabian Grand Prix
+2021,21,63,,14.0,19.0,0.0,Collision,0,Saudi Arabian Grand Prix
+2021,21,47,,19.0,20.0,0.0,Accident,0,Saudi Arabian Grand Prix
+2021,22,33,,1.0,1.0,26.0,Finished,1,Abu Dhabi Grand Prix
+2021,22,44,,2.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,55,,5.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,22,,8.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,10,,12.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,77,,6.0,6.0,8.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,4,,3.0,7.0,6.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,14,,11.0,8.0,4.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,31,,9.0,9.0,2.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,16,,7.0,10.0,1.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,5,,15.0,11.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2021,22,3,,10.0,12.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2021,22,18,,13.0,13.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2021,22,47,,19.0,14.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2021,22,11,,4.0,15.0,0.0,Engine,0,Abu Dhabi Grand Prix
+2021,22,6,,16.0,16.0,0.0,Accident,0,Abu Dhabi Grand Prix
+2021,22,99,,14.0,17.0,0.0,Gearbox,0,Abu Dhabi Grand Prix
+2021,22,63,,17.0,18.0,0.0,Gearbox,0,Abu Dhabi Grand Prix
+2021,22,7,,18.0,19.0,0.0,Brakes,0,Abu Dhabi Grand Prix
+2021,22,9,,,,0.0,Illness,0,Abu Dhabi Grand Prix
+2022,1,16,,1.0,1.0,26.0,Finished,1,Bahrain Grand Prix
+2022,1,55,,3.0,2.0,18.0,Finished,0,Bahrain Grand Prix
+2022,1,44,,5.0,3.0,15.0,Finished,0,Bahrain Grand Prix
+2022,1,63,,9.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2022,1,20,,7.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2022,1,77,,6.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2022,1,31,,11.0,7.0,6.0,Finished,0,Bahrain Grand Prix
+2022,1,22,,16.0,8.0,4.0,Finished,0,Bahrain Grand Prix
+2022,1,14,,8.0,9.0,2.0,Finished,0,Bahrain Grand Prix
+2022,1,24,,15.0,10.0,1.0,Finished,0,Bahrain Grand Prix
+2022,1,47,,12.0,11.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,18,,19.0,12.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,23,,14.0,13.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,3,,18.0,14.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,4,,13.0,15.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,6,,20.0,16.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,27,,17.0,17.0,0.0,Finished,0,Bahrain Grand Prix
+2022,1,11,,4.0,18.0,0.0,Fuel pressure,0,Bahrain Grand Prix
+2022,1,1,,2.0,19.0,0.0,Fuel pressure,0,Bahrain Grand Prix
+2022,1,10,,10.0,20.0,0.0,Power Unit,0,Bahrain Grand Prix
+2022,2,1,,4.0,1.0,25.0,Finished,1,Saudi Arabian Grand Prix
+2022,2,16,,2.0,2.0,19.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,55,,3.0,3.0,15.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,11,,1.0,4.0,12.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,63,,6.0,5.0,10.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,31,,5.0,6.0,8.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,4,,11.0,7.0,6.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,10,,9.0,8.0,4.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,20,,10.0,9.0,2.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,44,,15.0,10.0,1.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,24,,12.0,11.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,27,,17.0,12.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2022,2,18,,13.0,13.0,0.0,+1 Lap,0,Saudi Arabian Grand Prix
+2022,2,23,,16.0,14.0,0.0,Collision damage,0,Saudi Arabian Grand Prix
+2022,2,77,,8.0,15.0,0.0,Cooling system,0,Saudi Arabian Grand Prix
+2022,2,14,,7.0,16.0,0.0,Water pump,0,Saudi Arabian Grand Prix
+2022,2,3,,14.0,17.0,0.0,Gearbox,0,Saudi Arabian Grand Prix
+2022,2,6,,18.0,18.0,0.0,Accident,0,Saudi Arabian Grand Prix
+2022,2,22,,19.0,19.0,0.0,Power Unit,0,Saudi Arabian Grand Prix
+2022,2,47,,,,0.0,Withdrew,0,Saudi Arabian Grand Prix
+2022,3,16,,1.0,1.0,26.0,Finished,1,Australian Grand Prix
+2022,3,11,,3.0,2.0,18.0,Finished,0,Australian Grand Prix
+2022,3,63,,6.0,3.0,15.0,Finished,0,Australian Grand Prix
+2022,3,44,,5.0,4.0,12.0,Finished,0,Australian Grand Prix
+2022,3,4,,4.0,5.0,10.0,Finished,0,Australian Grand Prix
+2022,3,3,,7.0,6.0,8.0,Finished,0,Australian Grand Prix
+2022,3,31,,8.0,7.0,6.0,Finished,0,Australian Grand Prix
+2022,3,77,,12.0,8.0,4.0,Finished,0,Australian Grand Prix
+2022,3,10,,11.0,9.0,2.0,Finished,0,Australian Grand Prix
+2022,3,23,,20.0,10.0,1.0,Finished,0,Australian Grand Prix
+2022,3,24,,14.0,11.0,0.0,Finished,0,Australian Grand Prix
+2022,3,18,,19.0,12.0,0.0,Finished,0,Australian Grand Prix
+2022,3,47,,15.0,13.0,0.0,+1 Lap,0,Australian Grand Prix
+2022,3,20,,16.0,14.0,0.0,+1 Lap,0,Australian Grand Prix
+2022,3,22,,13.0,15.0,0.0,+1 Lap,0,Australian Grand Prix
+2022,3,6,,18.0,16.0,0.0,+1 Lap,0,Australian Grand Prix
+2022,3,14,,10.0,17.0,0.0,+1 Lap,0,Australian Grand Prix
+2022,3,1,,2.0,18.0,0.0,Fuel leak,0,Australian Grand Prix
+2022,3,5,,17.0,19.0,0.0,Accident,0,Australian Grand Prix
+2022,3,55,,9.0,20.0,0.0,Spun off,0,Australian Grand Prix
+2022,4,1,,1.0,1.0,26.0,Finished,1,Emilia Romagna Grand Prix
+2022,4,11,,3.0,2.0,18.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,4,,5.0,3.0,15.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,63,,11.0,4.0,12.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,77,,7.0,5.0,10.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,16,,2.0,6.0,8.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,22,,12.0,7.0,6.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,5,,13.0,8.0,4.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,20,,8.0,9.0,2.0,Finished,0,Emilia Romagna Grand Prix
+2022,4,18,,15.0,10.0,1.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,23,,18.0,11.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,10,,17.0,12.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,44,,14.0,13.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,31,,16.0,14.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,24,,0.0,15.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,6,,19.0,16.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,47,,10.0,17.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,3,,6.0,18.0,0.0,+1 Lap,0,Emilia Romagna Grand Prix
+2022,4,14,,9.0,19.0,0.0,Collision damage,0,Emilia Romagna Grand Prix
+2022,4,55,,4.0,20.0,0.0,Collision,0,Emilia Romagna Grand Prix
+2022,5,1,,3.0,1.0,26.0,Finished,1,Miami Grand Prix
+2022,5,16,,1.0,2.0,18.0,Finished,0,Miami Grand Prix
+2022,5,55,,2.0,3.0,15.0,Finished,0,Miami Grand Prix
+2022,5,11,,4.0,4.0,12.0,Finished,0,Miami Grand Prix
+2022,5,63,,12.0,5.0,10.0,Finished,0,Miami Grand Prix
+2022,5,44,,6.0,6.0,8.0,Finished,0,Miami Grand Prix
+2022,5,77,,5.0,7.0,6.0,Finished,0,Miami Grand Prix
+2022,5,31,,20.0,8.0,4.0,Finished,0,Miami Grand Prix
+2022,5,23,,18.0,9.0,2.0,Finished,0,Miami Grand Prix
+2022,5,18,,0.0,10.0,1.0,Finished,0,Miami Grand Prix
+2022,5,14,,11.0,11.0,0.0,Finished,0,Miami Grand Prix
+2022,5,22,,9.0,12.0,0.0,Finished,0,Miami Grand Prix
+2022,5,3,,14.0,13.0,0.0,Finished,0,Miami Grand Prix
+2022,5,6,,19.0,14.0,0.0,Finished,0,Miami Grand Prix
+2022,5,47,,15.0,15.0,0.0,Finished,0,Miami Grand Prix
+2022,5,20,,16.0,16.0,0.0,Front wing,0,Miami Grand Prix
+2022,5,5,,0.0,17.0,0.0,Collision,0,Miami Grand Prix
+2022,5,10,,7.0,18.0,0.0,Suspension,0,Miami Grand Prix
+2022,5,4,,8.0,19.0,0.0,Collision,0,Miami Grand Prix
+2022,5,24,,17.0,20.0,0.0,Water leak,0,Miami Grand Prix
+2022,6,1,,2.0,1.0,25.0,Finished,1,Spanish Grand Prix
+2022,6,11,,5.0,2.0,19.0,Finished,0,Spanish Grand Prix
+2022,6,63,,4.0,3.0,15.0,Finished,0,Spanish Grand Prix
+2022,6,55,,3.0,4.0,12.0,Finished,0,Spanish Grand Prix
+2022,6,44,,6.0,5.0,10.0,Finished,0,Spanish Grand Prix
+2022,6,77,,7.0,6.0,8.0,Finished,0,Spanish Grand Prix
+2022,6,31,,12.0,7.0,6.0,Finished,0,Spanish Grand Prix
+2022,6,4,,11.0,8.0,4.0,Finished,0,Spanish Grand Prix
+2022,6,14,,20.0,9.0,2.0,+1 Lap,0,Spanish Grand Prix
+2022,6,22,,13.0,10.0,1.0,+1 Lap,0,Spanish Grand Prix
+2022,6,5,,16.0,11.0,0.0,+1 Lap,0,Spanish Grand Prix
+2022,6,3,,9.0,12.0,0.0,+1 Lap,0,Spanish Grand Prix
+2022,6,10,,14.0,13.0,0.0,+1 Lap,0,Spanish Grand Prix
+2022,6,47,,10.0,14.0,0.0,+1 Lap,0,Spanish Grand Prix
+2022,6,18,,17.0,15.0,0.0,+1 Lap,0,Spanish Grand Prix
+2022,6,6,,19.0,16.0,0.0,+2 Laps,0,Spanish Grand Prix
+2022,6,20,,8.0,17.0,0.0,+2 Laps,0,Spanish Grand Prix
+2022,6,23,,18.0,18.0,0.0,+2 Laps,0,Spanish Grand Prix
+2022,6,24,,15.0,19.0,0.0,Power loss,0,Spanish Grand Prix
+2022,6,16,,1.0,20.0,0.0,Turbo,0,Spanish Grand Prix
+2022,7,11,,3.0,1.0,25.0,Finished,1,Monaco Grand Prix
+2022,7,55,,2.0,2.0,18.0,Finished,0,Monaco Grand Prix
+2022,7,1,,4.0,3.0,15.0,Finished,0,Monaco Grand Prix
+2022,7,16,,1.0,4.0,12.0,Finished,0,Monaco Grand Prix
+2022,7,63,,6.0,5.0,10.0,Finished,0,Monaco Grand Prix
+2022,7,4,,5.0,6.0,9.0,Finished,0,Monaco Grand Prix
+2022,7,14,,7.0,7.0,6.0,Finished,0,Monaco Grand Prix
+2022,7,44,,8.0,8.0,4.0,Finished,0,Monaco Grand Prix
+2022,7,77,,12.0,9.0,2.0,Finished,0,Monaco Grand Prix
+2022,7,5,,9.0,10.0,1.0,Finished,0,Monaco Grand Prix
+2022,7,10,,17.0,11.0,0.0,Finished,0,Monaco Grand Prix
+2022,7,31,,10.0,12.0,0.0,Finished,0,Monaco Grand Prix
+2022,7,3,,14.0,13.0,0.0,Finished,0,Monaco Grand Prix
+2022,7,18,,18.0,14.0,0.0,Finished,0,Monaco Grand Prix
+2022,7,6,,19.0,15.0,0.0,+1 Lap,0,Monaco Grand Prix
+2022,7,24,,20.0,16.0,0.0,+1 Lap,0,Monaco Grand Prix
+2022,7,22,,11.0,17.0,0.0,+1 Lap,0,Monaco Grand Prix
+2022,7,23,,16.0,18.0,0.0,Mechanical,0,Monaco Grand Prix
+2022,7,47,,15.0,19.0,0.0,Accident,0,Monaco Grand Prix
+2022,7,20,,13.0,20.0,0.0,Water pressure,0,Monaco Grand Prix
+2022,8,1,,3.0,1.0,25.0,Finished,1,Azerbaijan Grand Prix
+2022,8,11,,2.0,2.0,19.0,Finished,0,Azerbaijan Grand Prix
+2022,8,63,,5.0,3.0,15.0,Finished,0,Azerbaijan Grand Prix
+2022,8,44,,7.0,4.0,12.0,Finished,0,Azerbaijan Grand Prix
+2022,8,10,,6.0,5.0,10.0,Finished,0,Azerbaijan Grand Prix
+2022,8,5,,9.0,6.0,8.0,Finished,0,Azerbaijan Grand Prix
+2022,8,14,,10.0,7.0,6.0,Finished,0,Azerbaijan Grand Prix
+2022,8,3,,12.0,8.0,4.0,Finished,0,Azerbaijan Grand Prix
+2022,8,4,,11.0,9.0,2.0,Finished,0,Azerbaijan Grand Prix
+2022,8,31,,13.0,10.0,1.0,Finished,0,Azerbaijan Grand Prix
+2022,8,77,,15.0,11.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2022,8,23,,17.0,12.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2022,8,22,,8.0,13.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2022,8,47,,20.0,14.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2022,8,6,,18.0,15.0,0.0,+1 Lap,0,Azerbaijan Grand Prix
+2022,8,18,,19.0,16.0,0.0,Vibrations,0,Azerbaijan Grand Prix
+2022,8,20,,16.0,17.0,0.0,Power Unit,0,Azerbaijan Grand Prix
+2022,8,24,,14.0,18.0,0.0,Hydraulics,0,Azerbaijan Grand Prix
+2022,8,16,,1.0,19.0,0.0,Power Unit,0,Azerbaijan Grand Prix
+2022,8,55,,4.0,20.0,0.0,Hydraulics,0,Azerbaijan Grand Prix
+2022,9,1,,1.0,1.0,25.0,Finished,1,Canadian Grand Prix
+2022,9,55,,3.0,2.0,19.0,Finished,0,Canadian Grand Prix
+2022,9,44,,4.0,3.0,15.0,Finished,0,Canadian Grand Prix
+2022,9,63,,8.0,4.0,12.0,Finished,0,Canadian Grand Prix
+2022,9,16,,19.0,5.0,10.0,Finished,0,Canadian Grand Prix
+2022,9,31,,7.0,6.0,8.0,Finished,0,Canadian Grand Prix
+2022,9,77,,11.0,7.0,6.0,Finished,0,Canadian Grand Prix
+2022,9,24,,10.0,8.0,4.0,Finished,0,Canadian Grand Prix
+2022,9,14,,2.0,9.0,2.0,Finished,0,Canadian Grand Prix
+2022,9,18,,17.0,10.0,1.0,Finished,0,Canadian Grand Prix
+2022,9,3,,9.0,11.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,5,,16.0,12.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,23,,12.0,13.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,10,,15.0,14.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,4,,14.0,15.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,6,,18.0,16.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,20,,5.0,17.0,0.0,Finished,0,Canadian Grand Prix
+2022,9,22,,20.0,18.0,0.0,Accident,0,Canadian Grand Prix
+2022,9,47,,6.0,19.0,0.0,Engine,0,Canadian Grand Prix
+2022,9,11,,13.0,20.0,0.0,Gearbox,0,Canadian Grand Prix
+2022,10,55,,1.0,1.0,25.0,Finished,1,British Grand Prix
+2022,10,11,,4.0,2.0,18.0,Finished,0,British Grand Prix
+2022,10,44,,5.0,3.0,16.0,Finished,0,British Grand Prix
+2022,10,16,,3.0,4.0,12.0,Finished,0,British Grand Prix
+2022,10,14,,7.0,5.0,10.0,Finished,0,British Grand Prix
+2022,10,4,,6.0,6.0,8.0,Finished,0,British Grand Prix
+2022,10,1,,2.0,7.0,6.0,Finished,0,British Grand Prix
+2022,10,47,,19.0,8.0,4.0,Finished,0,British Grand Prix
+2022,10,5,,18.0,9.0,2.0,Finished,0,British Grand Prix
+2022,10,20,,17.0,10.0,1.0,Finished,0,British Grand Prix
+2022,10,18,,20.0,11.0,0.0,Finished,0,British Grand Prix
+2022,10,6,,10.0,12.0,0.0,Finished,0,British Grand Prix
+2022,10,3,,14.0,13.0,0.0,Finished,0,British Grand Prix
+2022,10,22,,13.0,14.0,0.0,Finished,0,British Grand Prix
+2022,10,31,,15.0,15.0,0.0,Fuel pump,0,British Grand Prix
+2022,10,10,,11.0,16.0,0.0,Collision damage,0,British Grand Prix
+2022,10,77,,12.0,17.0,0.0,Gearbox,0,British Grand Prix
+2022,10,63,,8.0,18.0,0.0,Collision,0,British Grand Prix
+2022,10,24,,9.0,19.0,0.0,Collision,0,British Grand Prix
+2022,10,23,,16.0,20.0,0.0,Collision,0,British Grand Prix
+2022,11,16,,2.0,1.0,25.0,Finished,1,Austrian Grand Prix
+2022,11,1,,1.0,2.0,19.0,Finished,0,Austrian Grand Prix
+2022,11,44,,8.0,3.0,15.0,Finished,0,Austrian Grand Prix
+2022,11,63,,4.0,4.0,12.0,Finished,0,Austrian Grand Prix
+2022,11,31,,6.0,5.0,10.0,Finished,0,Austrian Grand Prix
+2022,11,47,,9.0,6.0,8.0,+1 Lap,0,Austrian Grand Prix
+2022,11,4,,10.0,7.0,6.0,+1 Lap,0,Austrian Grand Prix
+2022,11,20,,7.0,8.0,4.0,+1 Lap,0,Austrian Grand Prix
+2022,11,3,,11.0,9.0,2.0,+1 Lap,0,Austrian Grand Prix
+2022,11,14,,19.0,10.0,1.0,+1 Lap,0,Austrian Grand Prix
+2022,11,77,,0.0,11.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,23,,15.0,12.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,18,,12.0,13.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,24,,13.0,14.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,10,,14.0,15.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,22,,16.0,16.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,5,,18.0,17.0,0.0,+1 Lap,0,Austrian Grand Prix
+2022,11,55,,3.0,18.0,0.0,Power Unit,0,Austrian Grand Prix
+2022,11,6,,17.0,19.0,0.0,Undertray,0,Austrian Grand Prix
+2022,11,11,,5.0,20.0,0.0,Collision damage,0,Austrian Grand Prix
+2022,12,1,,2.0,1.0,25.0,Finished,1,French Grand Prix
+2022,12,44,,4.0,2.0,18.0,Finished,0,French Grand Prix
+2022,12,63,,6.0,3.0,15.0,Finished,0,French Grand Prix
+2022,12,11,,3.0,4.0,12.0,Finished,0,French Grand Prix
+2022,12,55,,19.0,5.0,11.0,Finished,0,French Grand Prix
+2022,12,14,,7.0,6.0,8.0,Finished,0,French Grand Prix
+2022,12,4,,5.0,7.0,6.0,Finished,0,French Grand Prix
+2022,12,31,,10.0,8.0,4.0,Finished,0,French Grand Prix
+2022,12,3,,9.0,9.0,2.0,Finished,0,French Grand Prix
+2022,12,18,,15.0,10.0,1.0,Finished,0,French Grand Prix
+2022,12,5,,12.0,11.0,0.0,Finished,0,French Grand Prix
+2022,12,10,,14.0,12.0,0.0,Finished,0,French Grand Prix
+2022,12,23,,13.0,13.0,0.0,Finished,0,French Grand Prix
+2022,12,77,,11.0,14.0,0.0,Finished,0,French Grand Prix
+2022,12,47,,17.0,15.0,0.0,Finished,0,French Grand Prix
+2022,12,24,,16.0,16.0,0.0,+6 Laps,0,French Grand Prix
+2022,12,6,,18.0,17.0,0.0,Collision damage,0,French Grand Prix
+2022,12,20,,20.0,18.0,0.0,Collision damage,0,French Grand Prix
+2022,12,16,,1.0,19.0,0.0,Accident,0,French Grand Prix
+2022,12,22,,8.0,20.0,0.0,Undertray,0,French Grand Prix
+2022,13,1,,10.0,1.0,25.0,Finished,1,Hungarian Grand Prix
+2022,13,44,,7.0,2.0,19.0,Finished,0,Hungarian Grand Prix
+2022,13,63,,1.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2022,13,55,,2.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2022,13,11,,11.0,5.0,10.0,Finished,0,Hungarian Grand Prix
+2022,13,16,,3.0,6.0,8.0,Finished,0,Hungarian Grand Prix
+2022,13,4,,4.0,7.0,6.0,Finished,0,Hungarian Grand Prix
+2022,13,14,,6.0,8.0,4.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,31,,5.0,9.0,2.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,5,,18.0,10.0,1.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,18,,14.0,11.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,10,,0.0,12.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,24,,12.0,13.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,47,,15.0,14.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,3,,9.0,15.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,20,,13.0,16.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,23,,17.0,17.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,6,,19.0,18.0,0.0,+1 Lap,0,Hungarian Grand Prix
+2022,13,22,,16.0,19.0,0.0,+2 Laps,0,Hungarian Grand Prix
+2022,13,77,,8.0,20.0,0.0,Power Unit,0,Hungarian Grand Prix
+2022,14,1,,14.0,1.0,26.0,Finished,1,Belgian Grand Prix
+2022,14,11,,2.0,2.0,18.0,Finished,0,Belgian Grand Prix
+2022,14,55,,1.0,3.0,15.0,Finished,0,Belgian Grand Prix
+2022,14,63,,5.0,4.0,12.0,Finished,0,Belgian Grand Prix
+2022,14,14,,3.0,5.0,10.0,Finished,0,Belgian Grand Prix
+2022,14,16,,15.0,6.0,8.0,Finished,0,Belgian Grand Prix
+2022,14,31,,16.0,7.0,6.0,Finished,0,Belgian Grand Prix
+2022,14,5,,10.0,8.0,4.0,Finished,0,Belgian Grand Prix
+2022,14,10,,0.0,9.0,2.0,Finished,0,Belgian Grand Prix
+2022,14,23,,6.0,10.0,1.0,Finished,0,Belgian Grand Prix
+2022,14,18,,9.0,11.0,0.0,Finished,0,Belgian Grand Prix
+2022,14,4,,17.0,12.0,0.0,Finished,0,Belgian Grand Prix
+2022,14,22,,0.0,13.0,0.0,Finished,0,Belgian Grand Prix
+2022,14,24,,18.0,14.0,0.0,Finished,0,Belgian Grand Prix
+2022,14,3,,7.0,15.0,0.0,Finished,0,Belgian Grand Prix
+2022,14,20,,12.0,16.0,0.0,+1 Lap,0,Belgian Grand Prix
+2022,14,47,,19.0,17.0,0.0,+1 Lap,0,Belgian Grand Prix
+2022,14,6,,11.0,18.0,0.0,+1 Lap,0,Belgian Grand Prix
+2022,14,77,,13.0,19.0,0.0,Accident,0,Belgian Grand Prix
+2022,14,44,,4.0,20.0,0.0,Collision damage,0,Belgian Grand Prix
+2022,15,1,,1.0,1.0,26.0,Finished,1,Dutch Grand Prix
+2022,15,63,,6.0,2.0,18.0,Finished,0,Dutch Grand Prix
+2022,15,16,,2.0,3.0,15.0,Finished,0,Dutch Grand Prix
+2022,15,44,,4.0,4.0,12.0,Finished,0,Dutch Grand Prix
+2022,15,11,,5.0,5.0,10.0,Finished,0,Dutch Grand Prix
+2022,15,14,,13.0,6.0,8.0,Finished,0,Dutch Grand Prix
+2022,15,4,,7.0,7.0,6.0,Finished,0,Dutch Grand Prix
+2022,15,55,,3.0,8.0,4.0,Finished,0,Dutch Grand Prix
+2022,15,31,,12.0,9.0,2.0,Finished,0,Dutch Grand Prix
+2022,15,18,,10.0,10.0,1.0,Finished,0,Dutch Grand Prix
+2022,15,10,,11.0,11.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,23,,15.0,12.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,47,,8.0,13.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,5,,19.0,14.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,20,,18.0,15.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,24,,14.0,16.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,3,,17.0,17.0,0.0,Finished,0,Dutch Grand Prix
+2022,15,6,,20.0,18.0,0.0,+1 Lap,0,Dutch Grand Prix
+2022,15,77,,16.0,19.0,0.0,Engine,0,Dutch Grand Prix
+2022,15,22,,9.0,20.0,0.0,Differential,0,Dutch Grand Prix
+2022,16,1,,7.0,1.0,25.0,Finished,1,Italian Grand Prix
+2022,16,16,,1.0,2.0,18.0,Finished,0,Italian Grand Prix
+2022,16,63,,2.0,3.0,15.0,Finished,0,Italian Grand Prix
+2022,16,55,,18.0,4.0,12.0,Finished,0,Italian Grand Prix
+2022,16,44,,19.0,5.0,10.0,Finished,0,Italian Grand Prix
+2022,16,11,,13.0,6.0,9.0,Finished,0,Italian Grand Prix
+2022,16,4,,3.0,7.0,6.0,Finished,0,Italian Grand Prix
+2022,16,10,,5.0,8.0,4.0,Finished,0,Italian Grand Prix
+2022,16,45,,8.0,9.0,2.0,Finished,0,Italian Grand Prix
+2022,16,24,,9.0,10.0,1.0,Finished,0,Italian Grand Prix
+2022,16,31,,14.0,11.0,0.0,Finished,0,Italian Grand Prix
+2022,16,47,,17.0,12.0,0.0,Finished,0,Italian Grand Prix
+2022,16,77,,15.0,13.0,0.0,+1 Lap,0,Italian Grand Prix
+2022,16,22,,20.0,14.0,0.0,+1 Lap,0,Italian Grand Prix
+2022,16,6,,10.0,15.0,0.0,+1 Lap,0,Italian Grand Prix
+2022,16,20,,16.0,16.0,0.0,+1 Lap,0,Italian Grand Prix
+2022,16,3,,4.0,17.0,0.0,Oil leak,0,Italian Grand Prix
+2022,16,18,,12.0,18.0,0.0,Engine,0,Italian Grand Prix
+2022,16,14,,6.0,19.0,0.0,Water pressure,0,Italian Grand Prix
+2022,16,5,,11.0,20.0,0.0,Engine,0,Italian Grand Prix
+2022,17,11,,2.0,1.0,25.0,Finished,1,Singapore Grand Prix
+2022,17,16,,1.0,2.0,18.0,Finished,0,Singapore Grand Prix
+2022,17,55,,4.0,3.0,15.0,Finished,0,Singapore Grand Prix
+2022,17,4,,6.0,4.0,12.0,Finished,0,Singapore Grand Prix
+2022,17,3,,16.0,5.0,10.0,Finished,0,Singapore Grand Prix
+2022,17,18,,11.0,6.0,8.0,Finished,0,Singapore Grand Prix
+2022,17,1,,8.0,7.0,6.0,Finished,0,Singapore Grand Prix
+2022,17,5,,13.0,8.0,4.0,Finished,0,Singapore Grand Prix
+2022,17,44,,3.0,9.0,2.0,Finished,0,Singapore Grand Prix
+2022,17,10,,7.0,10.0,1.0,Finished,0,Singapore Grand Prix
+2022,17,77,,15.0,11.0,0.0,Finished,0,Singapore Grand Prix
+2022,17,20,,9.0,12.0,0.0,Finished,0,Singapore Grand Prix
+2022,17,47,,12.0,13.0,0.0,+1 Lap,0,Singapore Grand Prix
+2022,17,63,,0.0,14.0,0.0,+2 Laps,0,Singapore Grand Prix
+2022,17,22,,10.0,15.0,0.0,Accident,0,Singapore Grand Prix
+2022,17,31,,17.0,16.0,0.0,Engine,0,Singapore Grand Prix
+2022,17,23,,18.0,17.0,0.0,Collision damage,0,Singapore Grand Prix
+2022,17,14,,5.0,18.0,0.0,Engine,0,Singapore Grand Prix
+2022,17,6,,19.0,19.0,0.0,Collision damage,0,Singapore Grand Prix
+2022,17,24,,14.0,20.0,0.0,Collision,0,Singapore Grand Prix
+2022,18,1,,1.0,1.0,25.0,Finished,1,Japanese Grand Prix
+2022,18,11,,4.0,2.0,18.0,Finished,0,Japanese Grand Prix
+2022,18,16,,2.0,3.0,15.0,Finished,0,Japanese Grand Prix
+2022,18,31,,5.0,4.0,12.0,Finished,0,Japanese Grand Prix
+2022,18,44,,6.0,5.0,10.0,Finished,0,Japanese Grand Prix
+2022,18,5,,9.0,6.0,8.0,Finished,0,Japanese Grand Prix
+2022,18,14,,7.0,7.0,6.0,Finished,0,Japanese Grand Prix
+2022,18,63,,8.0,8.0,4.0,Finished,0,Japanese Grand Prix
+2022,18,6,,20.0,9.0,2.0,Finished,0,Japanese Grand Prix
+2022,18,4,,10.0,10.0,1.0,Finished,0,Japanese Grand Prix
+2022,18,3,,11.0,11.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,18,,19.0,12.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,22,,13.0,13.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,20,,18.0,14.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,77,,12.0,15.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,24,,14.0,16.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,47,,15.0,17.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,10,,17.0,18.0,0.0,Finished,0,Japanese Grand Prix
+2022,18,55,,3.0,19.0,0.0,Accident,0,Japanese Grand Prix
+2022,18,23,,16.0,20.0,0.0,Hydraulics,0,Japanese Grand Prix
+2022,19,1,,2.0,1.0,25.0,Finished,1,United States Grand Prix
+2022,19,44,,3.0,2.0,18.0,Finished,0,United States Grand Prix
+2022,19,16,,12.0,3.0,15.0,Finished,0,United States Grand Prix
+2022,19,11,,9.0,4.0,12.0,Finished,0,United States Grand Prix
+2022,19,63,,4.0,5.0,11.0,Finished,0,United States Grand Prix
+2022,19,4,,6.0,6.0,8.0,Finished,0,United States Grand Prix
+2022,19,14,,14.0,7.0,6.0,Finished,0,United States Grand Prix
+2022,19,5,,10.0,8.0,4.0,Finished,0,United States Grand Prix
+2022,19,20,,13.0,9.0,2.0,Finished,0,United States Grand Prix
+2022,19,22,,19.0,10.0,1.0,Finished,0,United States Grand Prix
+2022,19,31,,0.0,11.0,0.0,Finished,0,United States Grand Prix
+2022,19,24,,18.0,12.0,0.0,Finished,0,United States Grand Prix
+2022,19,23,,8.0,13.0,0.0,Finished,0,United States Grand Prix
+2022,19,10,,11.0,14.0,0.0,Finished,0,United States Grand Prix
+2022,19,47,,16.0,15.0,0.0,Finished,0,United States Grand Prix
+2022,19,3,,15.0,16.0,0.0,Finished,0,United States Grand Prix
+2022,19,6,,17.0,17.0,0.0,Finished,0,United States Grand Prix
+2022,19,18,,5.0,18.0,0.0,Collision,0,United States Grand Prix
+2022,19,77,,7.0,19.0,0.0,Spun off,0,United States Grand Prix
+2022,19,55,,1.0,20.0,0.0,Collision damage,0,United States Grand Prix
+2022,20,1,,1.0,1.0,25.0,Finished,1,Mexico City Grand Prix
+2022,20,44,,3.0,2.0,18.0,Finished,0,Mexico City Grand Prix
+2022,20,11,,4.0,3.0,15.0,Finished,0,Mexico City Grand Prix
+2022,20,63,,2.0,4.0,13.0,Finished,0,Mexico City Grand Prix
+2022,20,55,,5.0,5.0,10.0,Finished,0,Mexico City Grand Prix
+2022,20,16,,7.0,6.0,8.0,Finished,0,Mexico City Grand Prix
+2022,20,3,,11.0,7.0,6.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,31,,10.0,8.0,4.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,4,,8.0,9.0,2.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,77,,6.0,10.0,1.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,10,,14.0,11.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,23,,17.0,12.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,24,,12.0,13.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,5,,16.0,14.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,18,,20.0,15.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,47,,15.0,16.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,20,,19.0,17.0,0.0,+1 Lap,0,Mexico City Grand Prix
+2022,20,6,,18.0,18.0,0.0,+2 Laps,0,Mexico City Grand Prix
+2022,20,14,,9.0,19.0,0.0,Engine,0,Mexico City Grand Prix
+2022,20,22,,13.0,20.0,0.0,Collision damage,0,Mexico City Grand Prix
+2022,21,63,,1.0,1.0,26.0,Finished,1,São Paulo Grand Prix
+2022,21,44,,2.0,2.0,18.0,Finished,0,São Paulo Grand Prix
+2022,21,55,,7.0,3.0,15.0,Finished,0,São Paulo Grand Prix
+2022,21,16,,5.0,4.0,12.0,Finished,0,São Paulo Grand Prix
+2022,21,14,,17.0,5.0,10.0,Finished,0,São Paulo Grand Prix
+2022,21,1,,3.0,6.0,8.0,Finished,0,São Paulo Grand Prix
+2022,21,11,,4.0,7.0,6.0,Finished,0,São Paulo Grand Prix
+2022,21,31,,16.0,8.0,4.0,Finished,0,São Paulo Grand Prix
+2022,21,77,,14.0,9.0,2.0,Finished,0,São Paulo Grand Prix
+2022,21,18,,15.0,10.0,1.0,Finished,0,São Paulo Grand Prix
+2022,21,5,,9.0,11.0,0.0,Finished,0,São Paulo Grand Prix
+2022,21,24,,13.0,12.0,0.0,Finished,0,São Paulo Grand Prix
+2022,21,47,,12.0,13.0,0.0,Finished,0,São Paulo Grand Prix
+2022,21,10,,10.0,14.0,0.0,Finished,0,São Paulo Grand Prix
+2022,21,23,,19.0,15.0,0.0,Finished,0,São Paulo Grand Prix
+2022,21,6,,18.0,16.0,0.0,Finished,0,São Paulo Grand Prix
+2022,21,22,,0.0,17.0,0.0,+1 Lap,0,São Paulo Grand Prix
+2022,21,4,,6.0,18.0,0.0,Gearbox,0,São Paulo Grand Prix
+2022,21,20,,8.0,19.0,0.0,Collision,0,São Paulo Grand Prix
+2022,21,3,,11.0,20.0,0.0,Collision,0,São Paulo Grand Prix
+2022,22,1,,1.0,1.0,25.0,Finished,1,Abu Dhabi Grand Prix
+2022,22,16,,3.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,11,,2.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,55,,4.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,63,,6.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,4,,7.0,6.0,9.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,31,,8.0,7.0,6.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,18,,14.0,8.0,4.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,3,,13.0,9.0,2.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,5,,9.0,10.0,1.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,22,,11.0,11.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2022,22,24,,15.0,12.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2022,22,23,,19.0,13.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2022,22,10,,17.0,14.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2022,22,77,,18.0,15.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2022,22,47,,12.0,16.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2022,22,20,,16.0,17.0,0.0,+1 Lap,0,Abu Dhabi Grand Prix
+2022,22,44,,5.0,18.0,0.0,Hydraulics,0,Abu Dhabi Grand Prix
+2022,22,6,,20.0,19.0,0.0,Collision damage,0,Abu Dhabi Grand Prix
+2022,22,14,,10.0,20.0,0.0,Water leak,0,Abu Dhabi Grand Prix
+2023,1,1,,1.0,1.0,25.0,Finished,1,Bahrain Grand Prix
+2023,1,11,,2.0,2.0,18.0,Finished,0,Bahrain Grand Prix
+2023,1,14,,5.0,3.0,15.0,Finished,0,Bahrain Grand Prix
+2023,1,55,,4.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2023,1,44,,7.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2023,1,18,,8.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2023,1,63,,6.0,7.0,6.0,Finished,0,Bahrain Grand Prix
+2023,1,77,,12.0,8.0,4.0,Finished,0,Bahrain Grand Prix
+2023,1,10,,20.0,9.0,2.0,Finished,0,Bahrain Grand Prix
+2023,1,23,,15.0,10.0,1.0,Finished,0,Bahrain Grand Prix
+2023,1,22,,14.0,11.0,0.0,Finished,0,Bahrain Grand Prix
+2023,1,2,,16.0,12.0,0.0,Lapped,0,Bahrain Grand Prix
+2023,1,20,,17.0,13.0,0.0,Lapped,0,Bahrain Grand Prix
+2023,1,21,,19.0,14.0,0.0,Lapped,0,Bahrain Grand Prix
+2023,1,27,,10.0,15.0,0.0,Lapped,0,Bahrain Grand Prix
+2023,1,24,,13.0,16.0,0.0,Lapped,0,Bahrain Grand Prix
+2023,1,4,,11.0,17.0,0.0,Lapped,0,Bahrain Grand Prix
+2023,1,31,,9.0,18.0,0.0,Retired,0,Bahrain Grand Prix
+2023,1,16,,3.0,19.0,0.0,Retired,0,Bahrain Grand Prix
+2023,1,81,,18.0,20.0,0.0,Retired,0,Bahrain Grand Prix
+2023,2,11,,1.0,1.0,25.0,Finished,1,Saudi Arabian Grand Prix
+2023,2,1,,15.0,2.0,19.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,14,,2.0,3.0,15.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,63,,3.0,4.0,12.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,44,,7.0,5.0,10.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,55,,4.0,6.0,8.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,16,,12.0,7.0,6.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,31,,6.0,8.0,4.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,10,,9.0,9.0,2.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,20,,13.0,10.0,1.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,22,,16.0,11.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,27,,10.0,12.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,24,,11.0,13.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,21,,18.0,14.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,81,,8.0,15.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,2,,20.0,16.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,4,,19.0,17.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2023,2,77,,14.0,18.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2023,2,23,,17.0,19.0,0.0,Retired,0,Saudi Arabian Grand Prix
+2023,2,18,,5.0,20.0,0.0,Retired,0,Saudi Arabian Grand Prix
+2023,3,1,,1.0,1.0,25.0,Finished,1,Australian Grand Prix
+2023,3,44,,3.0,2.0,18.0,Finished,0,Australian Grand Prix
+2023,3,14,,4.0,3.0,15.0,Finished,0,Australian Grand Prix
+2023,3,18,,6.0,4.0,12.0,Finished,0,Australian Grand Prix
+2023,3,11,,20.0,5.0,11.0,Finished,0,Australian Grand Prix
+2023,3,4,,13.0,6.0,8.0,Finished,0,Australian Grand Prix
+2023,3,27,,10.0,7.0,6.0,Finished,0,Australian Grand Prix
+2023,3,81,,16.0,8.0,4.0,Finished,0,Australian Grand Prix
+2023,3,24,,17.0,9.0,2.0,Finished,0,Australian Grand Prix
+2023,3,22,,12.0,10.0,1.0,Finished,0,Australian Grand Prix
+2023,3,77,,19.0,11.0,0.0,Finished,0,Australian Grand Prix
+2023,3,55,,5.0,12.0,0.0,Finished,0,Australian Grand Prix
+2023,3,10,,9.0,13.0,0.0,Retired,0,Australian Grand Prix
+2023,3,31,,11.0,14.0,0.0,Retired,0,Australian Grand Prix
+2023,3,21,,15.0,15.0,0.0,Retired,0,Australian Grand Prix
+2023,3,2,,18.0,16.0,0.0,Retired,0,Australian Grand Prix
+2023,3,20,,14.0,17.0,0.0,Retired,0,Australian Grand Prix
+2023,3,63,,2.0,18.0,0.0,Retired,0,Australian Grand Prix
+2023,3,23,,8.0,19.0,0.0,Retired,0,Australian Grand Prix
+2023,3,16,,7.0,20.0,0.0,Retired,0,Australian Grand Prix
+2023,4,11,,3.0,1.0,25.0,Finished,1,Azerbaijan Grand Prix
+2023,4,1,,2.0,2.0,18.0,Finished,0,Azerbaijan Grand Prix
+2023,4,16,,1.0,3.0,15.0,Finished,0,Azerbaijan Grand Prix
+2023,4,14,,6.0,4.0,12.0,Finished,0,Azerbaijan Grand Prix
+2023,4,55,,4.0,5.0,10.0,Finished,0,Azerbaijan Grand Prix
+2023,4,44,,5.0,6.0,8.0,Finished,0,Azerbaijan Grand Prix
+2023,4,18,,9.0,7.0,6.0,Finished,0,Azerbaijan Grand Prix
+2023,4,63,,11.0,8.0,5.0,Finished,0,Azerbaijan Grand Prix
+2023,4,4,,7.0,9.0,2.0,Finished,0,Azerbaijan Grand Prix
+2023,4,22,,8.0,10.0,1.0,Finished,0,Azerbaijan Grand Prix
+2023,4,81,,10.0,11.0,0.0,Finished,0,Azerbaijan Grand Prix
+2023,4,23,,12.0,12.0,0.0,Finished,0,Azerbaijan Grand Prix
+2023,4,20,,16.0,13.0,0.0,Finished,0,Azerbaijan Grand Prix
+2023,4,10,,17.0,14.0,0.0,Finished,0,Azerbaijan Grand Prix
+2023,4,31,,19.0,15.0,0.0,Finished,0,Azerbaijan Grand Prix
+2023,4,2,,14.0,16.0,0.0,Finished,0,Azerbaijan Grand Prix
+2023,4,27,,20.0,17.0,0.0,Lapped,0,Azerbaijan Grand Prix
+2023,4,77,,13.0,18.0,0.0,Lapped,0,Azerbaijan Grand Prix
+2023,4,24,,15.0,19.0,0.0,Retired,0,Azerbaijan Grand Prix
+2023,4,21,,18.0,20.0,0.0,Retired,0,Azerbaijan Grand Prix
+2023,5,1,,9.0,1.0,26.0,Finished,1,Miami Grand Prix
+2023,5,11,,1.0,2.0,18.0,Finished,0,Miami Grand Prix
+2023,5,14,,2.0,3.0,15.0,Finished,0,Miami Grand Prix
+2023,5,63,,6.0,4.0,12.0,Finished,0,Miami Grand Prix
+2023,5,55,,3.0,5.0,10.0,Finished,0,Miami Grand Prix
+2023,5,44,,13.0,6.0,8.0,Finished,0,Miami Grand Prix
+2023,5,16,,7.0,7.0,6.0,Finished,0,Miami Grand Prix
+2023,5,10,,5.0,8.0,4.0,Finished,0,Miami Grand Prix
+2023,5,31,,8.0,9.0,2.0,Finished,0,Miami Grand Prix
+2023,5,20,,4.0,10.0,1.0,Finished,0,Miami Grand Prix
+2023,5,22,,17.0,11.0,0.0,Finished,0,Miami Grand Prix
+2023,5,18,,18.0,12.0,0.0,Finished,0,Miami Grand Prix
+2023,5,77,,10.0,13.0,0.0,Finished,0,Miami Grand Prix
+2023,5,23,,11.0,14.0,0.0,Finished,0,Miami Grand Prix
+2023,5,27,,12.0,15.0,0.0,Finished,0,Miami Grand Prix
+2023,5,24,,14.0,16.0,0.0,Finished,0,Miami Grand Prix
+2023,5,4,,16.0,17.0,0.0,Finished,0,Miami Grand Prix
+2023,5,21,,15.0,18.0,0.0,Finished,0,Miami Grand Prix
+2023,5,81,,19.0,19.0,0.0,Lapped,0,Miami Grand Prix
+2023,5,2,,20.0,20.0,0.0,Lapped,0,Miami Grand Prix
+2023,6,1,,1.0,1.0,25.0,Finished,1,Monaco Grand Prix
+2023,6,14,,2.0,2.0,18.0,Finished,0,Monaco Grand Prix
+2023,6,31,,3.0,3.0,15.0,Finished,0,Monaco Grand Prix
+2023,6,44,,5.0,4.0,13.0,Finished,0,Monaco Grand Prix
+2023,6,63,,8.0,5.0,10.0,Finished,0,Monaco Grand Prix
+2023,6,16,,6.0,6.0,8.0,Finished,0,Monaco Grand Prix
+2023,6,10,,7.0,7.0,6.0,Finished,0,Monaco Grand Prix
+2023,6,55,,4.0,8.0,4.0,Finished,0,Monaco Grand Prix
+2023,6,4,,10.0,9.0,2.0,Lapped,0,Monaco Grand Prix
+2023,6,81,,11.0,10.0,1.0,Lapped,0,Monaco Grand Prix
+2023,6,77,,15.0,11.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,21,,12.0,12.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,24,,19.0,13.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,23,,13.0,14.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,22,,9.0,15.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,11,,20.0,16.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,27,,18.0,17.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,2,,16.0,18.0,0.0,Lapped,0,Monaco Grand Prix
+2023,6,20,,17.0,19.0,0.0,Retired,0,Monaco Grand Prix
+2023,6,18,,14.0,20.0,0.0,Retired,0,Monaco Grand Prix
+2023,7,1,,1.0,1.0,26.0,Finished,1,Spanish Grand Prix
+2023,7,44,,4.0,2.0,18.0,Finished,0,Spanish Grand Prix
+2023,7,63,,12.0,3.0,15.0,Finished,0,Spanish Grand Prix
+2023,7,11,,11.0,4.0,12.0,Finished,0,Spanish Grand Prix
+2023,7,55,,2.0,5.0,10.0,Finished,0,Spanish Grand Prix
+2023,7,18,,5.0,6.0,8.0,Finished,0,Spanish Grand Prix
+2023,7,14,,8.0,7.0,6.0,Finished,0,Spanish Grand Prix
+2023,7,31,,6.0,8.0,4.0,Finished,0,Spanish Grand Prix
+2023,7,24,,13.0,9.0,2.0,Finished,0,Spanish Grand Prix
+2023,7,10,,10.0,10.0,1.0,Finished,0,Spanish Grand Prix
+2023,7,16,,19.0,11.0,0.0,Finished,0,Spanish Grand Prix
+2023,7,22,,15.0,12.0,0.0,Finished,0,Spanish Grand Prix
+2023,7,81,,9.0,13.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,21,,14.0,14.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,27,,7.0,15.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,23,,18.0,16.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,4,,3.0,17.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,20,,17.0,18.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,77,,16.0,19.0,0.0,Lapped,0,Spanish Grand Prix
+2023,7,2,,20.0,20.0,0.0,Lapped,0,Spanish Grand Prix
+2023,8,1,,1.0,1.0,25.0,Finished,1,Canadian Grand Prix
+2023,8,14,,2.0,2.0,18.0,Finished,0,Canadian Grand Prix
+2023,8,44,,3.0,3.0,15.0,Finished,0,Canadian Grand Prix
+2023,8,16,,10.0,4.0,12.0,Finished,0,Canadian Grand Prix
+2023,8,55,,11.0,5.0,10.0,Finished,0,Canadian Grand Prix
+2023,8,11,,12.0,6.0,9.0,Finished,0,Canadian Grand Prix
+2023,8,23,,9.0,7.0,6.0,Finished,0,Canadian Grand Prix
+2023,8,31,,6.0,8.0,4.0,Finished,0,Canadian Grand Prix
+2023,8,18,,16.0,9.0,2.0,Finished,0,Canadian Grand Prix
+2023,8,77,,14.0,10.0,1.0,Finished,0,Canadian Grand Prix
+2023,8,81,,8.0,11.0,0.0,Finished,0,Canadian Grand Prix
+2023,8,10,,15.0,12.0,0.0,Finished,0,Canadian Grand Prix
+2023,8,4,,7.0,13.0,0.0,Finished,0,Canadian Grand Prix
+2023,8,22,,19.0,14.0,0.0,Finished,0,Canadian Grand Prix
+2023,8,27,,5.0,15.0,0.0,Lapped,0,Canadian Grand Prix
+2023,8,24,,20.0,16.0,0.0,Lapped,0,Canadian Grand Prix
+2023,8,20,,13.0,17.0,0.0,Lapped,0,Canadian Grand Prix
+2023,8,21,,17.0,18.0,0.0,Lapped,0,Canadian Grand Prix
+2023,8,63,,4.0,19.0,0.0,Retired,0,Canadian Grand Prix
+2023,8,2,,18.0,20.0,0.0,Retired,0,Canadian Grand Prix
+2023,9,1,,1.0,1.0,26.0,Finished,1,Austrian Grand Prix
+2023,9,16,,2.0,2.0,18.0,Finished,0,Austrian Grand Prix
+2023,9,11,,15.0,3.0,15.0,Finished,0,Austrian Grand Prix
+2023,9,4,,4.0,4.0,12.0,Finished,0,Austrian Grand Prix
+2023,9,14,,7.0,5.0,10.0,Finished,0,Austrian Grand Prix
+2023,9,55,,3.0,6.0,8.0,Finished,0,Austrian Grand Prix
+2023,9,63,,11.0,7.0,6.0,Finished,0,Austrian Grand Prix
+2023,9,44,,5.0,8.0,4.0,Finished,0,Austrian Grand Prix
+2023,9,18,,6.0,9.0,2.0,Finished,0,Austrian Grand Prix
+2023,9,10,,9.0,10.0,1.0,Finished,0,Austrian Grand Prix
+2023,9,23,,10.0,11.0,0.0,Finished,0,Austrian Grand Prix
+2023,9,24,,17.0,12.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,2,,18.0,13.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,31,,12.0,14.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,77,,14.0,15.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,81,,13.0,16.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,21,,20.0,17.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,20,,19.0,18.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,22,,16.0,19.0,0.0,Lapped,0,Austrian Grand Prix
+2023,9,27,,8.0,20.0,0.0,Retired,0,Austrian Grand Prix
+2023,10,1,,1.0,1.0,26.0,Finished,1,British Grand Prix
+2023,10,4,,2.0,2.0,18.0,Finished,0,British Grand Prix
+2023,10,44,,7.0,3.0,15.0,Finished,0,British Grand Prix
+2023,10,81,,3.0,4.0,12.0,Finished,0,British Grand Prix
+2023,10,63,,6.0,5.0,10.0,Finished,0,British Grand Prix
+2023,10,11,,15.0,6.0,8.0,Finished,0,British Grand Prix
+2023,10,14,,9.0,7.0,6.0,Finished,0,British Grand Prix
+2023,10,23,,8.0,8.0,4.0,Finished,0,British Grand Prix
+2023,10,16,,4.0,9.0,2.0,Finished,0,British Grand Prix
+2023,10,55,,5.0,10.0,1.0,Finished,0,British Grand Prix
+2023,10,2,,14.0,11.0,0.0,Finished,0,British Grand Prix
+2023,10,77,,20.0,12.0,0.0,Finished,0,British Grand Prix
+2023,10,27,,11.0,13.0,0.0,Finished,0,British Grand Prix
+2023,10,18,,12.0,14.0,0.0,Finished,0,British Grand Prix
+2023,10,24,,17.0,15.0,0.0,Finished,0,British Grand Prix
+2023,10,22,,16.0,16.0,0.0,Finished,0,British Grand Prix
+2023,10,21,,18.0,17.0,0.0,Finished,0,British Grand Prix
+2023,10,10,,10.0,18.0,0.0,Retired,0,British Grand Prix
+2023,10,20,,19.0,19.0,0.0,Retired,0,British Grand Prix
+2023,10,31,,13.0,20.0,0.0,Retired,0,British Grand Prix
+2023,11,1,,2.0,1.0,26.0,Finished,1,Hungarian Grand Prix
+2023,11,4,,3.0,2.0,18.0,Finished,0,Hungarian Grand Prix
+2023,11,11,,9.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2023,11,44,,1.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2023,11,81,,4.0,5.0,10.0,Finished,0,Hungarian Grand Prix
+2023,11,63,,18.0,6.0,8.0,Finished,0,Hungarian Grand Prix
+2023,11,16,,6.0,7.0,6.0,Finished,0,Hungarian Grand Prix
+2023,11,55,,11.0,8.0,4.0,Finished,0,Hungarian Grand Prix
+2023,11,14,,8.0,9.0,2.0,Finished,0,Hungarian Grand Prix
+2023,11,18,,14.0,10.0,1.0,Lapped,0,Hungarian Grand Prix
+2023,11,23,,16.0,11.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,77,,7.0,12.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,3,,13.0,13.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,27,,10.0,14.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,22,,17.0,15.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,24,,5.0,16.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,20,,19.0,17.0,0.0,Lapped,0,Hungarian Grand Prix
+2023,11,2,,20.0,18.0,0.0,Retired,0,Hungarian Grand Prix
+2023,11,31,,12.0,19.0,0.0,Retired,0,Hungarian Grand Prix
+2023,11,10,,15.0,20.0,0.0,Retired,0,Hungarian Grand Prix
+2023,12,1,,6.0,1.0,25.0,Finished,1,Belgian Grand Prix
+2023,12,11,,2.0,2.0,18.0,Finished,0,Belgian Grand Prix
+2023,12,16,,1.0,3.0,15.0,Finished,0,Belgian Grand Prix
+2023,12,44,,3.0,4.0,13.0,Finished,0,Belgian Grand Prix
+2023,12,14,,9.0,5.0,10.0,Finished,0,Belgian Grand Prix
+2023,12,63,,8.0,6.0,8.0,Finished,0,Belgian Grand Prix
+2023,12,4,,7.0,7.0,6.0,Finished,0,Belgian Grand Prix
+2023,12,31,,14.0,8.0,4.0,Finished,0,Belgian Grand Prix
+2023,12,18,,10.0,9.0,2.0,Finished,0,Belgian Grand Prix
+2023,12,22,,11.0,10.0,1.0,Finished,0,Belgian Grand Prix
+2023,12,10,,12.0,11.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,77,,13.0,12.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,24,,17.0,13.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,23,,15.0,14.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,20,,16.0,15.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,3,,19.0,16.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,2,,18.0,17.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,27,,20.0,18.0,0.0,Finished,0,Belgian Grand Prix
+2023,12,55,,4.0,19.0,0.0,Retired,0,Belgian Grand Prix
+2023,12,81,,5.0,20.0,0.0,Retired,0,Belgian Grand Prix
+2023,13,1,,1.0,1.0,25.0,Finished,1,Dutch Grand Prix
+2023,13,14,,5.0,2.0,19.0,Finished,0,Dutch Grand Prix
+2023,13,10,,12.0,3.0,15.0,Finished,0,Dutch Grand Prix
+2023,13,11,,7.0,4.0,12.0,Finished,0,Dutch Grand Prix
+2023,13,55,,6.0,5.0,10.0,Finished,0,Dutch Grand Prix
+2023,13,44,,13.0,6.0,8.0,Finished,0,Dutch Grand Prix
+2023,13,4,,2.0,7.0,6.0,Finished,0,Dutch Grand Prix
+2023,13,23,,4.0,8.0,4.0,Finished,0,Dutch Grand Prix
+2023,13,81,,8.0,9.0,2.0,Finished,0,Dutch Grand Prix
+2023,13,31,,16.0,10.0,1.0,Finished,0,Dutch Grand Prix
+2023,13,18,,11.0,11.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,27,,14.0,12.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,40,,19.0,13.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,77,,18.0,14.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,22,,17.0,15.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,20,,0.0,16.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,63,,3.0,17.0,0.0,Finished,0,Dutch Grand Prix
+2023,13,24,,15.0,18.0,0.0,Accident,0,Dutch Grand Prix
+2023,13,16,,9.0,19.0,0.0,Undertray,0,Dutch Grand Prix
+2023,13,2,,10.0,20.0,0.0,Accident,0,Dutch Grand Prix
+2023,14,1,,2.0,1.0,25.0,Finished,1,Italian Grand Prix
+2023,14,11,,5.0,2.0,18.0,Finished,0,Italian Grand Prix
+2023,14,55,,1.0,3.0,15.0,Finished,0,Italian Grand Prix
+2023,14,16,,3.0,4.0,12.0,Finished,0,Italian Grand Prix
+2023,14,63,,4.0,5.0,10.0,Finished,0,Italian Grand Prix
+2023,14,44,,8.0,6.0,8.0,Finished,0,Italian Grand Prix
+2023,14,23,,6.0,7.0,6.0,Finished,0,Italian Grand Prix
+2023,14,4,,9.0,8.0,4.0,Finished,0,Italian Grand Prix
+2023,14,14,,10.0,9.0,2.0,Finished,0,Italian Grand Prix
+2023,14,77,,14.0,10.0,1.0,Finished,0,Italian Grand Prix
+2023,14,40,,12.0,11.0,0.0,Finished,0,Italian Grand Prix
+2023,14,81,,7.0,12.0,0.0,Finished,0,Italian Grand Prix
+2023,14,2,,15.0,13.0,0.0,Finished,0,Italian Grand Prix
+2023,14,24,,16.0,14.0,0.0,Finished,0,Italian Grand Prix
+2023,14,10,,17.0,15.0,0.0,Finished,0,Italian Grand Prix
+2023,14,18,,20.0,16.0,0.0,Finished,0,Italian Grand Prix
+2023,14,27,,13.0,17.0,0.0,Lapped,0,Italian Grand Prix
+2023,14,20,,19.0,18.0,0.0,Lapped,0,Italian Grand Prix
+2023,14,31,,18.0,19.0,0.0,Retired,0,Italian Grand Prix
+2023,14,22,,11.0,20.0,0.0,Did not start,0,Italian Grand Prix
+2023,15,55,,1.0,1.0,25.0,Finished,1,Singapore Grand Prix
+2023,15,4,,4.0,2.0,18.0,Finished,0,Singapore Grand Prix
+2023,15,44,,5.0,3.0,16.0,Finished,0,Singapore Grand Prix
+2023,15,16,,3.0,4.0,12.0,Finished,0,Singapore Grand Prix
+2023,15,1,,11.0,5.0,10.0,Finished,0,Singapore Grand Prix
+2023,15,10,,12.0,6.0,8.0,Finished,0,Singapore Grand Prix
+2023,15,81,,17.0,7.0,6.0,Finished,0,Singapore Grand Prix
+2023,15,11,,13.0,8.0,4.0,Finished,0,Singapore Grand Prix
+2023,15,40,,10.0,9.0,2.0,Finished,0,Singapore Grand Prix
+2023,15,20,,6.0,10.0,1.0,Finished,0,Singapore Grand Prix
+2023,15,23,,14.0,11.0,0.0,Finished,0,Singapore Grand Prix
+2023,15,24,,19.0,12.0,0.0,Finished,0,Singapore Grand Prix
+2023,15,27,,9.0,13.0,0.0,Finished,0,Singapore Grand Prix
+2023,15,2,,18.0,14.0,0.0,Finished,0,Singapore Grand Prix
+2023,15,14,,7.0,15.0,0.0,Finished,0,Singapore Grand Prix
+2023,15,63,,2.0,16.0,0.0,Retired,0,Singapore Grand Prix
+2023,15,77,,16.0,17.0,0.0,Retired,0,Singapore Grand Prix
+2023,15,31,,8.0,18.0,0.0,Retired,0,Singapore Grand Prix
+2023,15,22,,15.0,19.0,0.0,Retired,0,Singapore Grand Prix
+2023,15,18,,,,0.0,Withdrew,0,Singapore Grand Prix
+2023,16,1,,1.0,1.0,26.0,Finished,1,Japanese Grand Prix
+2023,16,4,,3.0,2.0,18.0,Finished,0,Japanese Grand Prix
+2023,16,81,,2.0,3.0,15.0,Finished,0,Japanese Grand Prix
+2023,16,16,,4.0,4.0,12.0,Finished,0,Japanese Grand Prix
+2023,16,44,,7.0,5.0,10.0,Finished,0,Japanese Grand Prix
+2023,16,55,,6.0,6.0,8.0,Finished,0,Japanese Grand Prix
+2023,16,63,,8.0,7.0,6.0,Finished,0,Japanese Grand Prix
+2023,16,14,,10.0,8.0,4.0,Finished,0,Japanese Grand Prix
+2023,16,31,,14.0,9.0,2.0,Finished,0,Japanese Grand Prix
+2023,16,10,,12.0,10.0,1.0,Finished,0,Japanese Grand Prix
+2023,16,40,,11.0,11.0,0.0,Lapped,0,Japanese Grand Prix
+2023,16,22,,9.0,12.0,0.0,Lapped,0,Japanese Grand Prix
+2023,16,24,,19.0,13.0,0.0,Lapped,0,Japanese Grand Prix
+2023,16,27,,18.0,14.0,0.0,Lapped,0,Japanese Grand Prix
+2023,16,20,,15.0,15.0,0.0,Lapped,0,Japanese Grand Prix
+2023,16,23,,13.0,16.0,0.0,Retired,0,Japanese Grand Prix
+2023,16,2,,20.0,17.0,0.0,Retired,0,Japanese Grand Prix
+2023,16,18,,17.0,18.0,0.0,Retired,0,Japanese Grand Prix
+2023,16,11,,5.0,19.0,0.0,Retired,0,Japanese Grand Prix
+2023,16,77,,16.0,20.0,0.0,Retired,0,Japanese Grand Prix
+2023,17,1,,1.0,1.0,26.0,Finished,1,Qatar Grand Prix
+2023,17,81,,6.0,2.0,18.0,Finished,0,Qatar Grand Prix
+2023,17,4,,10.0,3.0,15.0,Finished,0,Qatar Grand Prix
+2023,17,63,,2.0,4.0,12.0,Finished,0,Qatar Grand Prix
+2023,17,16,,5.0,5.0,10.0,Finished,0,Qatar Grand Prix
+2023,17,14,,4.0,6.0,8.0,Finished,0,Qatar Grand Prix
+2023,17,31,,8.0,7.0,6.0,Finished,0,Qatar Grand Prix
+2023,17,77,,9.0,8.0,4.0,Finished,0,Qatar Grand Prix
+2023,17,24,,19.0,9.0,2.0,Finished,0,Qatar Grand Prix
+2023,17,11,,20.0,10.0,1.0,Finished,0,Qatar Grand Prix
+2023,17,18,,16.0,11.0,0.0,Finished,0,Qatar Grand Prix
+2023,17,10,,7.0,12.0,0.0,Finished,0,Qatar Grand Prix
+2023,17,23,,13.0,13.0,0.0,Finished,0,Qatar Grand Prix
+2023,17,20,,18.0,14.0,0.0,Lapped,0,Qatar Grand Prix
+2023,17,22,,11.0,15.0,0.0,Lapped,0,Qatar Grand Prix
+2023,17,27,,14.0,16.0,0.0,Lapped,0,Qatar Grand Prix
+2023,17,40,,17.0,17.0,0.0,Lapped,0,Qatar Grand Prix
+2023,17,2,,15.0,18.0,0.0,Retired,0,Qatar Grand Prix
+2023,17,44,,3.0,19.0,0.0,Retired,0,Qatar Grand Prix
+2023,17,55,,12.0,20.0,0.0,Did not start,0,Qatar Grand Prix
+2023,18,1,,6.0,1.0,25.0,Finished,1,United States Grand Prix
+2023,18,4,,2.0,2.0,18.0,Finished,0,United States Grand Prix
+2023,18,55,,4.0,3.0,15.0,Finished,0,United States Grand Prix
+2023,18,11,,9.0,4.0,12.0,Finished,0,United States Grand Prix
+2023,18,63,,5.0,5.0,10.0,Finished,0,United States Grand Prix
+2023,18,10,,7.0,6.0,8.0,Finished,0,United States Grand Prix
+2023,18,18,,20.0,7.0,6.0,Finished,0,United States Grand Prix
+2023,18,22,,11.0,8.0,5.0,Finished,0,United States Grand Prix
+2023,18,23,,15.0,9.0,2.0,Finished,0,United States Grand Prix
+2023,18,2,,16.0,10.0,1.0,Finished,0,United States Grand Prix
+2023,18,27,,18.0,11.0,0.0,Finished,0,United States Grand Prix
+2023,18,77,,13.0,12.0,0.0,Finished,0,United States Grand Prix
+2023,18,24,,12.0,13.0,0.0,Lapped,0,United States Grand Prix
+2023,18,20,,17.0,14.0,0.0,Lapped,0,United States Grand Prix
+2023,18,3,,14.0,15.0,0.0,Lapped,0,United States Grand Prix
+2023,18,14,,19.0,16.0,0.0,Retired,0,United States Grand Prix
+2023,18,81,,10.0,17.0,0.0,Retired,0,United States Grand Prix
+2023,18,31,,8.0,18.0,0.0,Retired,0,United States Grand Prix
+2023,18,44,,3.0,19.0,0.0,Disqualified,0,United States Grand Prix
+2023,18,16,,1.0,20.0,0.0,Disqualified,0,United States Grand Prix
+2023,19,1,,3.0,1.0,25.0,Finished,1,Mexico City Grand Prix
+2023,19,44,,6.0,2.0,19.0,Finished,0,Mexico City Grand Prix
+2023,19,16,,1.0,3.0,15.0,Finished,0,Mexico City Grand Prix
+2023,19,55,,2.0,4.0,12.0,Finished,0,Mexico City Grand Prix
+2023,19,4,,17.0,5.0,10.0,Finished,0,Mexico City Grand Prix
+2023,19,63,,8.0,6.0,8.0,Finished,0,Mexico City Grand Prix
+2023,19,3,,4.0,7.0,6.0,Finished,0,Mexico City Grand Prix
+2023,19,81,,7.0,8.0,4.0,Finished,0,Mexico City Grand Prix
+2023,19,23,,14.0,9.0,2.0,Finished,0,Mexico City Grand Prix
+2023,19,31,,15.0,10.0,1.0,Finished,0,Mexico City Grand Prix
+2023,19,10,,11.0,11.0,0.0,Finished,0,Mexico City Grand Prix
+2023,19,22,,18.0,12.0,0.0,Finished,0,Mexico City Grand Prix
+2023,19,27,,12.0,13.0,0.0,Finished,0,Mexico City Grand Prix
+2023,19,24,,10.0,14.0,0.0,Finished,0,Mexico City Grand Prix
+2023,19,77,,9.0,15.0,0.0,Finished,0,Mexico City Grand Prix
+2023,19,2,,19.0,16.0,0.0,Retired,0,Mexico City Grand Prix
+2023,19,18,,0.0,17.0,0.0,Collision damage,0,Mexico City Grand Prix
+2023,19,14,,13.0,18.0,0.0,Withdrew,0,Mexico City Grand Prix
+2023,19,20,,16.0,19.0,0.0,Accident,0,Mexico City Grand Prix
+2023,19,11,,5.0,20.0,0.0,Collision damage,0,Mexico City Grand Prix
+2023,20,1,,1.0,1.0,25.0,Finished,1,São Paulo Grand Prix
+2023,20,4,,6.0,2.0,19.0,Finished,0,São Paulo Grand Prix
+2023,20,14,,4.0,3.0,15.0,Finished,0,São Paulo Grand Prix
+2023,20,11,,9.0,4.0,12.0,Finished,0,São Paulo Grand Prix
+2023,20,18,,3.0,5.0,10.0,Finished,0,São Paulo Grand Prix
+2023,20,55,,7.0,6.0,8.0,Finished,0,São Paulo Grand Prix
+2023,20,10,,15.0,7.0,6.0,Finished,0,São Paulo Grand Prix
+2023,20,44,,5.0,8.0,4.0,Finished,0,São Paulo Grand Prix
+2023,20,22,,16.0,9.0,2.0,Finished,0,São Paulo Grand Prix
+2023,20,31,,14.0,10.0,1.0,Lapped,0,São Paulo Grand Prix
+2023,20,2,,19.0,11.0,0.0,Lapped,0,São Paulo Grand Prix
+2023,20,27,,11.0,12.0,0.0,Lapped,0,São Paulo Grand Prix
+2023,20,3,,17.0,13.0,0.0,Lapped,0,São Paulo Grand Prix
+2023,20,81,,10.0,14.0,0.0,Lapped,0,São Paulo Grand Prix
+2023,20,63,,8.0,15.0,0.0,Retired,0,São Paulo Grand Prix
+2023,20,77,,18.0,16.0,0.0,Retired,0,São Paulo Grand Prix
+2023,20,24,,20.0,17.0,0.0,Retired,0,São Paulo Grand Prix
+2023,20,20,,12.0,18.0,0.0,Retired,0,São Paulo Grand Prix
+2023,20,23,,13.0,19.0,0.0,Retired,0,São Paulo Grand Prix
+2023,20,16,,2.0,20.0,0.0,Did not start,0,São Paulo Grand Prix
+2023,21,1,,2.0,1.0,25.0,Finished,1,Las Vegas Grand Prix
+2023,21,16,,1.0,2.0,18.0,Finished,0,Las Vegas Grand Prix
+2023,21,11,,11.0,3.0,15.0,Finished,0,Las Vegas Grand Prix
+2023,21,31,,16.0,4.0,12.0,Finished,0,Las Vegas Grand Prix
+2023,21,18,,19.0,5.0,10.0,Finished,0,Las Vegas Grand Prix
+2023,21,55,,12.0,6.0,8.0,Finished,0,Las Vegas Grand Prix
+2023,21,44,,10.0,7.0,6.0,Finished,0,Las Vegas Grand Prix
+2023,21,63,,3.0,8.0,4.0,Finished,0,Las Vegas Grand Prix
+2023,21,14,,9.0,9.0,2.0,Finished,0,Las Vegas Grand Prix
+2023,21,81,,18.0,10.0,2.0,Finished,0,Las Vegas Grand Prix
+2023,21,10,,4.0,11.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,23,,5.0,12.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,20,,8.0,13.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,3,,14.0,14.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,24,,17.0,15.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,2,,6.0,16.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,77,,7.0,17.0,0.0,Finished,0,Las Vegas Grand Prix
+2023,21,22,,20.0,18.0,0.0,Retired,0,Las Vegas Grand Prix
+2023,21,27,,13.0,19.0,0.0,Retired,0,Las Vegas Grand Prix
+2023,21,4,,15.0,20.0,0.0,Retired,0,Las Vegas Grand Prix
+2023,22,1,,1.0,1.0,26.0,Finished,1,Abu Dhabi Grand Prix
+2023,22,16,,2.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,63,,4.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,11,,9.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,4,,5.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,81,,3.0,6.0,8.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,14,,7.0,7.0,6.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,22,,6.0,8.0,4.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,44,,11.0,9.0,2.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,18,,13.0,10.0,1.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,3,,15.0,11.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,31,,12.0,12.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,10,,10.0,13.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,23,,14.0,14.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,27,,8.0,15.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,2,,20.0,16.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,24,,19.0,17.0,0.0,Finished,0,Abu Dhabi Grand Prix
+2023,22,55,,16.0,18.0,0.0,Retired,0,Abu Dhabi Grand Prix
+2023,22,77,,18.0,19.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2023,22,20,,17.0,20.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,1,1,,1.0,1.0,26.0,Finished,1,Bahrain Grand Prix
+2024,1,11,,5.0,2.0,18.0,Finished,0,Bahrain Grand Prix
+2024,1,55,,4.0,3.0,15.0,Finished,0,Bahrain Grand Prix
+2024,1,16,,2.0,4.0,12.0,Finished,0,Bahrain Grand Prix
+2024,1,63,,3.0,5.0,10.0,Finished,0,Bahrain Grand Prix
+2024,1,4,,7.0,6.0,8.0,Finished,0,Bahrain Grand Prix
+2024,1,44,,9.0,7.0,6.0,Finished,0,Bahrain Grand Prix
+2024,1,81,,8.0,8.0,4.0,Finished,0,Bahrain Grand Prix
+2024,1,14,,6.0,9.0,2.0,Finished,0,Bahrain Grand Prix
+2024,1,18,,12.0,10.0,1.0,Finished,0,Bahrain Grand Prix
+2024,1,24,,17.0,11.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,20,,15.0,12.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,3,,14.0,13.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,22,,11.0,14.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,23,,13.0,15.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,27,,10.0,16.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,31,,19.0,17.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,10,,20.0,18.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,77,,16.0,19.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,1,2,,18.0,20.0,0.0,Lapped,0,Bahrain Grand Prix
+2024,2,1,,1.0,1.0,25.0,Finished,1,Saudi Arabian Grand Prix
+2024,2,11,,3.0,2.0,18.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,16,,2.0,3.0,16.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,81,,5.0,4.0,12.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,14,,4.0,5.0,10.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,63,,7.0,6.0,8.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,38,,11.0,7.0,6.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,4,,6.0,8.0,4.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,44,,8.0,9.0,2.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,27,,15.0,10.0,1.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,23,,12.0,11.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,20,,13.0,12.0,0.0,Finished,0,Saudi Arabian Grand Prix
+2024,2,31,,17.0,13.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2024,2,2,,19.0,14.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2024,2,22,,9.0,15.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2024,2,3,,14.0,16.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2024,2,77,,16.0,17.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2024,2,24,,20.0,18.0,0.0,Lapped,0,Saudi Arabian Grand Prix
+2024,2,18,,10.0,19.0,0.0,Retired,0,Saudi Arabian Grand Prix
+2024,2,10,,18.0,20.0,0.0,Retired,0,Saudi Arabian Grand Prix
+2024,3,55,,2.0,1.0,25.0,Finished,1,Australian Grand Prix
+2024,3,16,,4.0,2.0,19.0,Finished,0,Australian Grand Prix
+2024,3,4,,3.0,3.0,15.0,Finished,0,Australian Grand Prix
+2024,3,81,,5.0,4.0,12.0,Finished,0,Australian Grand Prix
+2024,3,11,,6.0,5.0,10.0,Finished,0,Australian Grand Prix
+2024,3,18,,9.0,6.0,8.0,Finished,0,Australian Grand Prix
+2024,3,22,,8.0,7.0,6.0,Finished,0,Australian Grand Prix
+2024,3,14,,10.0,8.0,4.0,Finished,0,Australian Grand Prix
+2024,3,27,,16.0,9.0,2.0,Finished,0,Australian Grand Prix
+2024,3,20,,14.0,10.0,1.0,Lapped,0,Australian Grand Prix
+2024,3,23,,12.0,11.0,0.0,Lapped,0,Australian Grand Prix
+2024,3,3,,18.0,12.0,0.0,Lapped,0,Australian Grand Prix
+2024,3,10,,17.0,13.0,0.0,Lapped,0,Australian Grand Prix
+2024,3,77,,13.0,14.0,0.0,Lapped,0,Australian Grand Prix
+2024,3,24,,19.0,15.0,0.0,Lapped,0,Australian Grand Prix
+2024,3,31,,15.0,16.0,0.0,Lapped,0,Australian Grand Prix
+2024,3,63,,7.0,17.0,0.0,Retired,0,Australian Grand Prix
+2024,3,44,,11.0,18.0,0.0,Retired,0,Australian Grand Prix
+2024,3,1,,1.0,19.0,0.0,Retired,0,Australian Grand Prix
+2024,4,1,,1.0,1.0,26.0,Finished,1,Japanese Grand Prix
+2024,4,11,,2.0,2.0,18.0,Finished,0,Japanese Grand Prix
+2024,4,55,,4.0,3.0,15.0,Finished,0,Japanese Grand Prix
+2024,4,16,,8.0,4.0,12.0,Finished,0,Japanese Grand Prix
+2024,4,4,,3.0,5.0,10.0,Finished,0,Japanese Grand Prix
+2024,4,14,,5.0,6.0,8.0,Finished,0,Japanese Grand Prix
+2024,4,63,,9.0,7.0,6.0,Finished,0,Japanese Grand Prix
+2024,4,81,,6.0,8.0,4.0,Finished,0,Japanese Grand Prix
+2024,4,44,,7.0,9.0,2.0,Finished,0,Japanese Grand Prix
+2024,4,22,,10.0,10.0,1.0,Lapped,0,Japanese Grand Prix
+2024,4,27,,12.0,11.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,18,,16.0,12.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,20,,18.0,13.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,77,,13.0,14.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,31,,15.0,15.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,10,,17.0,16.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,2,,19.0,17.0,0.0,Lapped,0,Japanese Grand Prix
+2024,4,24,,20.0,18.0,0.0,Retired,0,Japanese Grand Prix
+2024,4,3,,11.0,19.0,0.0,Retired,0,Japanese Grand Prix
+2024,4,23,,14.0,20.0,0.0,Retired,0,Japanese Grand Prix
+2024,5,1,,1.0,1.0,25.0,Finished,1,Chinese Grand Prix
+2024,5,4,,4.0,2.0,18.0,Finished,0,Chinese Grand Prix
+2024,5,11,,2.0,3.0,15.0,Finished,0,Chinese Grand Prix
+2024,5,16,,6.0,4.0,12.0,Finished,0,Chinese Grand Prix
+2024,5,55,,7.0,5.0,10.0,Finished,0,Chinese Grand Prix
+2024,5,63,,8.0,6.0,8.0,Finished,0,Chinese Grand Prix
+2024,5,14,,3.0,7.0,7.0,Finished,0,Chinese Grand Prix
+2024,5,81,,5.0,8.0,4.0,Finished,0,Chinese Grand Prix
+2024,5,44,,18.0,9.0,2.0,Finished,0,Chinese Grand Prix
+2024,5,27,,9.0,10.0,1.0,Finished,0,Chinese Grand Prix
+2024,5,31,,13.0,11.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,23,,14.0,12.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,10,,15.0,13.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,24,,16.0,14.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,18,,11.0,15.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,20,,17.0,16.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,2,,20.0,17.0,0.0,Finished,0,Chinese Grand Prix
+2024,5,3,,12.0,18.0,0.0,Retired,0,Chinese Grand Prix
+2024,5,22,,19.0,19.0,0.0,Retired,0,Chinese Grand Prix
+2024,5,77,,10.0,20.0,0.0,Retired,0,Chinese Grand Prix
+2024,6,4,,5.0,1.0,25.0,Finished,1,Miami Grand Prix
+2024,6,1,,1.0,2.0,18.0,Finished,0,Miami Grand Prix
+2024,6,16,,2.0,3.0,15.0,Finished,0,Miami Grand Prix
+2024,6,11,,4.0,4.0,12.0,Finished,0,Miami Grand Prix
+2024,6,55,,3.0,5.0,10.0,Finished,0,Miami Grand Prix
+2024,6,44,,8.0,6.0,8.0,Finished,0,Miami Grand Prix
+2024,6,22,,10.0,7.0,6.0,Finished,0,Miami Grand Prix
+2024,6,63,,7.0,8.0,4.0,Finished,0,Miami Grand Prix
+2024,6,14,,15.0,9.0,2.0,Finished,0,Miami Grand Prix
+2024,6,31,,13.0,10.0,1.0,Finished,0,Miami Grand Prix
+2024,6,27,,9.0,11.0,0.0,Finished,0,Miami Grand Prix
+2024,6,10,,12.0,12.0,0.0,Finished,0,Miami Grand Prix
+2024,6,81,,6.0,13.0,0.0,Finished,0,Miami Grand Prix
+2024,6,24,,19.0,14.0,0.0,Finished,0,Miami Grand Prix
+2024,6,3,,20.0,15.0,0.0,Finished,0,Miami Grand Prix
+2024,6,77,,16.0,16.0,0.0,Finished,0,Miami Grand Prix
+2024,6,18,,11.0,17.0,0.0,Finished,0,Miami Grand Prix
+2024,6,23,,14.0,18.0,0.0,Finished,0,Miami Grand Prix
+2024,6,20,,18.0,19.0,0.0,Finished,0,Miami Grand Prix
+2024,6,2,,17.0,20.0,0.0,Retired,0,Miami Grand Prix
+2024,7,1,,1.0,1.0,25.0,Finished,1,Emilia Romagna Grand Prix
+2024,7,4,,2.0,2.0,18.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,16,,3.0,3.0,15.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,81,,5.0,4.0,12.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,55,,4.0,5.0,10.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,44,,8.0,6.0,8.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,63,,6.0,7.0,7.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,11,,11.0,8.0,4.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,18,,13.0,9.0,2.0,Finished,0,Emilia Romagna Grand Prix
+2024,7,22,,7.0,10.0,1.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,27,,10.0,11.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,20,,18.0,12.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,3,,9.0,13.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,31,,12.0,14.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,24,,17.0,15.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,10,,15.0,16.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,2,,19.0,17.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,77,,16.0,18.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,14,,20.0,19.0,0.0,Lapped,0,Emilia Romagna Grand Prix
+2024,7,23,,14.0,20.0,0.0,Retired,0,Emilia Romagna Grand Prix
+2024,8,16,,1.0,1.0,25.0,Finished,1,Monaco Grand Prix
+2024,8,81,,2.0,2.0,18.0,Finished,0,Monaco Grand Prix
+2024,8,55,,3.0,3.0,15.0,Finished,0,Monaco Grand Prix
+2024,8,4,,4.0,4.0,12.0,Finished,0,Monaco Grand Prix
+2024,8,63,,5.0,5.0,10.0,Finished,0,Monaco Grand Prix
+2024,8,1,,6.0,6.0,8.0,Finished,0,Monaco Grand Prix
+2024,8,44,,7.0,7.0,7.0,Finished,0,Monaco Grand Prix
+2024,8,22,,8.0,8.0,4.0,Lapped,0,Monaco Grand Prix
+2024,8,23,,9.0,9.0,2.0,Lapped,0,Monaco Grand Prix
+2024,8,10,,10.0,10.0,1.0,Lapped,0,Monaco Grand Prix
+2024,8,14,,14.0,11.0,0.0,Lapped,0,Monaco Grand Prix
+2024,8,3,,12.0,12.0,0.0,Lapped,0,Monaco Grand Prix
+2024,8,77,,17.0,13.0,0.0,Lapped,0,Monaco Grand Prix
+2024,8,18,,13.0,14.0,0.0,Lapped,0,Monaco Grand Prix
+2024,8,2,,15.0,15.0,0.0,Lapped,0,Monaco Grand Prix
+2024,8,24,,18.0,16.0,0.0,Lapped,0,Monaco Grand Prix
+2024,8,31,,11.0,17.0,0.0,Retired,0,Monaco Grand Prix
+2024,8,11,,16.0,18.0,0.0,Retired,0,Monaco Grand Prix
+2024,8,27,,19.0,19.0,0.0,Retired,0,Monaco Grand Prix
+2024,8,20,,20.0,20.0,0.0,Retired,0,Monaco Grand Prix
+2024,9,1,,2.0,1.0,25.0,Finished,1,Canadian Grand Prix
+2024,9,4,,3.0,2.0,18.0,Finished,0,Canadian Grand Prix
+2024,9,63,,1.0,3.0,15.0,Finished,0,Canadian Grand Prix
+2024,9,44,,7.0,4.0,13.0,Finished,0,Canadian Grand Prix
+2024,9,81,,4.0,5.0,10.0,Finished,0,Canadian Grand Prix
+2024,9,14,,6.0,6.0,8.0,Finished,0,Canadian Grand Prix
+2024,9,18,,9.0,7.0,6.0,Finished,0,Canadian Grand Prix
+2024,9,3,,5.0,8.0,4.0,Finished,0,Canadian Grand Prix
+2024,9,10,,15.0,9.0,2.0,Finished,0,Canadian Grand Prix
+2024,9,31,,18.0,10.0,1.0,Finished,0,Canadian Grand Prix
+2024,9,27,,17.0,11.0,0.0,Finished,0,Canadian Grand Prix
+2024,9,20,,14.0,12.0,0.0,Finished,0,Canadian Grand Prix
+2024,9,77,,19.0,13.0,0.0,Finished,0,Canadian Grand Prix
+2024,9,22,,8.0,14.0,0.0,Finished,0,Canadian Grand Prix
+2024,9,24,,20.0,15.0,0.0,Lapped,0,Canadian Grand Prix
+2024,9,55,,12.0,16.0,0.0,Retired,0,Canadian Grand Prix
+2024,9,23,,10.0,17.0,0.0,Retired,0,Canadian Grand Prix
+2024,9,11,,16.0,18.0,0.0,Retired,0,Canadian Grand Prix
+2024,9,16,,11.0,19.0,0.0,Retired,0,Canadian Grand Prix
+2024,9,2,,13.0,20.0,0.0,Retired,0,Canadian Grand Prix
+2024,10,1,,2.0,1.0,25.0,Finished,1,Spanish Grand Prix
+2024,10,4,,1.0,2.0,19.0,Finished,0,Spanish Grand Prix
+2024,10,44,,3.0,3.0,15.0,Finished,0,Spanish Grand Prix
+2024,10,63,,4.0,4.0,12.0,Finished,0,Spanish Grand Prix
+2024,10,16,,5.0,5.0,10.0,Finished,0,Spanish Grand Prix
+2024,10,55,,6.0,6.0,8.0,Finished,0,Spanish Grand Prix
+2024,10,81,,9.0,7.0,6.0,Finished,0,Spanish Grand Prix
+2024,10,11,,11.0,8.0,4.0,Finished,0,Spanish Grand Prix
+2024,10,10,,7.0,9.0,2.0,Finished,0,Spanish Grand Prix
+2024,10,31,,8.0,10.0,1.0,Finished,0,Spanish Grand Prix
+2024,10,27,,13.0,11.0,0.0,Finished,0,Spanish Grand Prix
+2024,10,14,,10.0,12.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,24,,15.0,13.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,18,,14.0,14.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,3,,18.0,15.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,77,,12.0,16.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,20,,16.0,17.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,23,,20.0,18.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,22,,17.0,19.0,0.0,Lapped,0,Spanish Grand Prix
+2024,10,2,,19.0,20.0,0.0,Lapped,0,Spanish Grand Prix
+2024,11,63,,3.0,1.0,25.0,Finished,1,Austrian Grand Prix
+2024,11,81,,7.0,2.0,18.0,Finished,0,Austrian Grand Prix
+2024,11,55,,4.0,3.0,15.0,Finished,0,Austrian Grand Prix
+2024,11,44,,5.0,4.0,12.0,Finished,0,Austrian Grand Prix
+2024,11,1,,1.0,5.0,10.0,Finished,0,Austrian Grand Prix
+2024,11,27,,9.0,6.0,8.0,Finished,0,Austrian Grand Prix
+2024,11,11,,8.0,7.0,6.0,Finished,0,Austrian Grand Prix
+2024,11,20,,12.0,8.0,4.0,Finished,0,Austrian Grand Prix
+2024,11,3,,11.0,9.0,2.0,Finished,0,Austrian Grand Prix
+2024,11,10,,13.0,10.0,1.0,Finished,0,Austrian Grand Prix
+2024,11,16,,6.0,11.0,0.0,Finished,0,Austrian Grand Prix
+2024,11,31,,10.0,12.0,0.0,Finished,0,Austrian Grand Prix
+2024,11,18,,17.0,13.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,22,,14.0,14.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,23,,16.0,15.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,77,,18.0,16.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,24,,20.0,17.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,14,,15.0,18.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,2,,19.0,19.0,0.0,Lapped,0,Austrian Grand Prix
+2024,11,4,,2.0,20.0,0.0,Lapped,0,Austrian Grand Prix
+2024,12,44,,2.0,1.0,25.0,Finished,1,British Grand Prix
+2024,12,1,,4.0,2.0,18.0,Finished,0,British Grand Prix
+2024,12,4,,3.0,3.0,15.0,Finished,0,British Grand Prix
+2024,12,81,,5.0,4.0,12.0,Finished,0,British Grand Prix
+2024,12,55,,7.0,5.0,11.0,Finished,0,British Grand Prix
+2024,12,27,,6.0,6.0,8.0,Finished,0,British Grand Prix
+2024,12,18,,8.0,7.0,6.0,Finished,0,British Grand Prix
+2024,12,14,,10.0,8.0,4.0,Finished,0,British Grand Prix
+2024,12,23,,9.0,9.0,2.0,Finished,0,British Grand Prix
+2024,12,22,,13.0,10.0,1.0,Finished,0,British Grand Prix
+2024,12,2,,12.0,11.0,0.0,Finished,0,British Grand Prix
+2024,12,20,,17.0,12.0,0.0,Finished,0,British Grand Prix
+2024,12,3,,15.0,13.0,0.0,Lapped,0,British Grand Prix
+2024,12,16,,11.0,14.0,0.0,Lapped,0,British Grand Prix
+2024,12,77,,16.0,15.0,0.0,Lapped,0,British Grand Prix
+2024,12,31,,18.0,16.0,0.0,Lapped,0,British Grand Prix
+2024,12,11,,20.0,17.0,0.0,Lapped,0,British Grand Prix
+2024,12,24,,14.0,18.0,0.0,Lapped,0,British Grand Prix
+2024,12,63,,1.0,19.0,0.0,Retired,0,British Grand Prix
+2024,12,10,,19.0,20.0,0.0,Did not start,0,British Grand Prix
+2024,13,81,,2.0,1.0,25.0,Finished,1,Hungarian Grand Prix
+2024,13,4,,1.0,2.0,18.0,Finished,0,Hungarian Grand Prix
+2024,13,44,,5.0,3.0,15.0,Finished,0,Hungarian Grand Prix
+2024,13,16,,6.0,4.0,12.0,Finished,0,Hungarian Grand Prix
+2024,13,1,,3.0,5.0,10.0,Finished,0,Hungarian Grand Prix
+2024,13,55,,4.0,6.0,8.0,Finished,0,Hungarian Grand Prix
+2024,13,11,,16.0,7.0,6.0,Finished,0,Hungarian Grand Prix
+2024,13,63,,17.0,8.0,5.0,Finished,0,Hungarian Grand Prix
+2024,13,22,,10.0,9.0,2.0,Finished,0,Hungarian Grand Prix
+2024,13,18,,8.0,10.0,1.0,Finished,0,Hungarian Grand Prix
+2024,13,14,,7.0,11.0,0.0,Finished,0,Hungarian Grand Prix
+2024,13,3,,9.0,12.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,27,,11.0,13.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,23,,13.0,14.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,20,,15.0,15.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,77,,12.0,16.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,2,,14.0,17.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,31,,19.0,18.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,24,,18.0,19.0,0.0,Lapped,0,Hungarian Grand Prix
+2024,13,10,,20.0,20.0,0.0,Retired,0,Hungarian Grand Prix
+2024,14,44,,3.0,1.0,25.0,Finished,1,Belgian Grand Prix
+2024,14,81,,5.0,2.0,18.0,Finished,0,Belgian Grand Prix
+2024,14,16,,1.0,3.0,15.0,Finished,0,Belgian Grand Prix
+2024,14,1,,11.0,4.0,12.0,Finished,0,Belgian Grand Prix
+2024,14,4,,4.0,5.0,10.0,Finished,0,Belgian Grand Prix
+2024,14,55,,7.0,6.0,8.0,Finished,0,Belgian Grand Prix
+2024,14,11,,2.0,7.0,7.0,Finished,0,Belgian Grand Prix
+2024,14,14,,8.0,8.0,4.0,Finished,0,Belgian Grand Prix
+2024,14,31,,9.0,9.0,2.0,Finished,0,Belgian Grand Prix
+2024,14,3,,13.0,10.0,1.0,Finished,0,Belgian Grand Prix
+2024,14,18,,15.0,11.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,23,,10.0,12.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,10,,12.0,13.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,20,,17.0,14.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,77,,14.0,15.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,22,,20.0,16.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,2,,18.0,17.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,27,,16.0,18.0,0.0,Finished,0,Belgian Grand Prix
+2024,14,24,,19.0,19.0,0.0,Retired,0,Belgian Grand Prix
+2024,14,63,,6.0,20.0,0.0,Disqualified,0,Belgian Grand Prix
+2024,15,4,,1.0,1.0,26.0,Finished,1,Dutch Grand Prix
+2024,15,1,,2.0,2.0,18.0,Finished,0,Dutch Grand Prix
+2024,15,16,,6.0,3.0,15.0,Finished,0,Dutch Grand Prix
+2024,15,81,,3.0,4.0,12.0,Finished,0,Dutch Grand Prix
+2024,15,55,,10.0,5.0,10.0,Finished,0,Dutch Grand Prix
+2024,15,11,,5.0,6.0,8.0,Finished,0,Dutch Grand Prix
+2024,15,63,,4.0,7.0,6.0,Finished,0,Dutch Grand Prix
+2024,15,44,,14.0,8.0,4.0,Finished,0,Dutch Grand Prix
+2024,15,10,,9.0,9.0,2.0,Lapped,0,Dutch Grand Prix
+2024,15,14,,7.0,10.0,1.0,Lapped,0,Dutch Grand Prix
+2024,15,27,,12.0,11.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,3,,13.0,12.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,18,,8.0,13.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,23,,19.0,14.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,31,,15.0,15.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,2,,18.0,16.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,22,,11.0,17.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,20,,20.0,18.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,77,,16.0,19.0,0.0,Lapped,0,Dutch Grand Prix
+2024,15,24,,17.0,20.0,0.0,Lapped,0,Dutch Grand Prix
+2024,16,16,,4.0,1.0,25.0,Finished,1,Italian Grand Prix
+2024,16,81,,2.0,2.0,18.0,Finished,0,Italian Grand Prix
+2024,16,4,,1.0,3.0,16.0,Finished,0,Italian Grand Prix
+2024,16,55,,5.0,4.0,12.0,Finished,0,Italian Grand Prix
+2024,16,44,,6.0,5.0,10.0,Finished,0,Italian Grand Prix
+2024,16,1,,7.0,6.0,8.0,Finished,0,Italian Grand Prix
+2024,16,63,,3.0,7.0,6.0,Finished,0,Italian Grand Prix
+2024,16,11,,8.0,8.0,4.0,Finished,0,Italian Grand Prix
+2024,16,23,,9.0,9.0,2.0,Finished,0,Italian Grand Prix
+2024,16,20,,13.0,10.0,1.0,Finished,0,Italian Grand Prix
+2024,16,14,,11.0,11.0,0.0,Finished,0,Italian Grand Prix
+2024,16,43,,18.0,12.0,0.0,Finished,0,Italian Grand Prix
+2024,16,3,,12.0,13.0,0.0,Finished,0,Italian Grand Prix
+2024,16,31,,15.0,14.0,0.0,Lapped,0,Italian Grand Prix
+2024,16,10,,14.0,15.0,0.0,Lapped,0,Italian Grand Prix
+2024,16,77,,19.0,16.0,0.0,Lapped,0,Italian Grand Prix
+2024,16,27,,10.0,17.0,0.0,Lapped,0,Italian Grand Prix
+2024,16,24,,20.0,18.0,0.0,Lapped,0,Italian Grand Prix
+2024,16,18,,17.0,19.0,0.0,Lapped,0,Italian Grand Prix
+2024,16,22,,16.0,20.0,0.0,Retired,0,Italian Grand Prix
+2024,17,81,,2.0,1.0,25.0,Finished,1,Azerbaijan Grand Prix
+2024,17,16,,1.0,2.0,18.0,Finished,0,Azerbaijan Grand Prix
+2024,17,63,,5.0,3.0,15.0,Finished,0,Azerbaijan Grand Prix
+2024,17,4,,15.0,4.0,13.0,Finished,0,Azerbaijan Grand Prix
+2024,17,1,,6.0,5.0,10.0,Finished,0,Azerbaijan Grand Prix
+2024,17,14,,7.0,6.0,8.0,Finished,0,Azerbaijan Grand Prix
+2024,17,23,,9.0,7.0,6.0,Finished,0,Azerbaijan Grand Prix
+2024,17,43,,8.0,8.0,4.0,Finished,0,Azerbaijan Grand Prix
+2024,17,44,,19.0,9.0,2.0,Finished,0,Azerbaijan Grand Prix
+2024,17,50,,10.0,10.0,1.0,Finished,0,Azerbaijan Grand Prix
+2024,17,27,,12.0,11.0,0.0,Finished,0,Azerbaijan Grand Prix
+2024,17,10,,18.0,12.0,0.0,Finished,0,Azerbaijan Grand Prix
+2024,17,3,,14.0,13.0,0.0,Finished,0,Azerbaijan Grand Prix
+2024,17,24,,17.0,14.0,0.0,Finished,0,Azerbaijan Grand Prix
+2024,17,31,,20.0,15.0,0.0,Lapped,0,Azerbaijan Grand Prix
+2024,17,77,,16.0,16.0,0.0,Lapped,0,Azerbaijan Grand Prix
+2024,17,11,,4.0,17.0,0.0,Retired,0,Azerbaijan Grand Prix
+2024,17,55,,3.0,18.0,0.0,Retired,0,Azerbaijan Grand Prix
+2024,17,18,,13.0,19.0,0.0,Retired,0,Azerbaijan Grand Prix
+2024,17,22,,11.0,20.0,0.0,Retired,0,Azerbaijan Grand Prix
+2024,18,4,,1.0,1.0,25.0,Finished,1,Singapore Grand Prix
+2024,18,1,,2.0,2.0,18.0,Finished,0,Singapore Grand Prix
+2024,18,81,,5.0,3.0,15.0,Finished,0,Singapore Grand Prix
+2024,18,63,,4.0,4.0,12.0,Finished,0,Singapore Grand Prix
+2024,18,16,,9.0,5.0,10.0,Finished,0,Singapore Grand Prix
+2024,18,44,,3.0,6.0,8.0,Finished,0,Singapore Grand Prix
+2024,18,55,,10.0,7.0,6.0,Finished,0,Singapore Grand Prix
+2024,18,14,,7.0,8.0,4.0,Lapped,0,Singapore Grand Prix
+2024,18,27,,6.0,9.0,2.0,Lapped,0,Singapore Grand Prix
+2024,18,11,,13.0,10.0,1.0,Lapped,0,Singapore Grand Prix
+2024,18,43,,12.0,11.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,22,,8.0,12.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,31,,15.0,13.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,18,,17.0,14.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,24,,20.0,15.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,77,,19.0,16.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,10,,18.0,17.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,3,,16.0,18.0,0.0,Lapped,0,Singapore Grand Prix
+2024,18,20,,14.0,19.0,0.0,Retired,0,Singapore Grand Prix
+2024,18,23,,11.0,20.0,0.0,Retired,0,Singapore Grand Prix
+2024,19,16,,4.0,1.0,25.0,Finished,1,United States Grand Prix
+2024,19,55,,3.0,2.0,18.0,Finished,0,United States Grand Prix
+2024,19,1,,2.0,3.0,15.0,Finished,0,United States Grand Prix
+2024,19,4,,1.0,4.0,12.0,Finished,0,United States Grand Prix
+2024,19,81,,5.0,5.0,10.0,Finished,0,United States Grand Prix
+2024,19,63,,20.0,6.0,8.0,Finished,0,United States Grand Prix
+2024,19,11,,9.0,7.0,6.0,Finished,0,United States Grand Prix
+2024,19,27,,11.0,8.0,4.0,Finished,0,United States Grand Prix
+2024,19,30,,19.0,9.0,2.0,Finished,0,United States Grand Prix
+2024,19,43,,15.0,10.0,1.0,Finished,0,United States Grand Prix
+2024,19,20,,8.0,11.0,0.0,Finished,0,United States Grand Prix
+2024,19,10,,6.0,12.0,0.0,Finished,0,United States Grand Prix
+2024,19,14,,7.0,13.0,0.0,Lapped,0,United States Grand Prix
+2024,19,22,,10.0,14.0,0.0,Lapped,0,United States Grand Prix
+2024,19,18,,13.0,15.0,0.0,Lapped,0,United States Grand Prix
+2024,19,23,,14.0,16.0,0.0,Lapped,0,United States Grand Prix
+2024,19,77,,16.0,17.0,0.0,Lapped,0,United States Grand Prix
+2024,19,31,,12.0,18.0,0.0,Lapped,0,United States Grand Prix
+2024,19,24,,18.0,19.0,0.0,Lapped,0,United States Grand Prix
+2024,19,44,,17.0,20.0,0.0,Retired,0,United States Grand Prix
+2024,20,55,,1.0,1.0,25.0,Finished,1,Mexico City Grand Prix
+2024,20,4,,3.0,2.0,18.0,Finished,0,Mexico City Grand Prix
+2024,20,16,,4.0,3.0,16.0,Finished,0,Mexico City Grand Prix
+2024,20,44,,6.0,4.0,12.0,Finished,0,Mexico City Grand Prix
+2024,20,63,,5.0,5.0,10.0,Finished,0,Mexico City Grand Prix
+2024,20,1,,2.0,6.0,8.0,Finished,0,Mexico City Grand Prix
+2024,20,20,,7.0,7.0,6.0,Finished,0,Mexico City Grand Prix
+2024,20,81,,17.0,8.0,4.0,Finished,0,Mexico City Grand Prix
+2024,20,27,,10.0,9.0,2.0,Lapped,0,Mexico City Grand Prix
+2024,20,10,,8.0,10.0,1.0,Lapped,0,Mexico City Grand Prix
+2024,20,18,,14.0,11.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,43,,16.0,12.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,31,,0.0,13.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,77,,15.0,14.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,24,,19.0,15.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,30,,12.0,16.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,11,,18.0,17.0,0.0,Lapped,0,Mexico City Grand Prix
+2024,20,14,,13.0,18.0,0.0,Retired,0,Mexico City Grand Prix
+2024,20,23,,9.0,19.0,0.0,Retired,0,Mexico City Grand Prix
+2024,20,22,,11.0,20.0,0.0,Retired,0,Mexico City Grand Prix
+2024,21,1,,17.0,1.0,26.0,Finished,1,São Paulo Grand Prix
+2024,21,31,,4.0,2.0,18.0,Finished,0,São Paulo Grand Prix
+2024,21,10,,13.0,3.0,15.0,Finished,0,São Paulo Grand Prix
+2024,21,63,,2.0,4.0,12.0,Finished,0,São Paulo Grand Prix
+2024,21,16,,6.0,5.0,10.0,Finished,0,São Paulo Grand Prix
+2024,21,4,,1.0,6.0,8.0,Finished,0,São Paulo Grand Prix
+2024,21,22,,3.0,7.0,6.0,Finished,0,São Paulo Grand Prix
+2024,21,81,,8.0,8.0,4.0,Finished,0,São Paulo Grand Prix
+2024,21,30,,5.0,9.0,2.0,Finished,0,São Paulo Grand Prix
+2024,21,44,,14.0,10.0,1.0,Finished,0,São Paulo Grand Prix
+2024,21,11,,12.0,11.0,0.0,Finished,0,São Paulo Grand Prix
+2024,21,50,,15.0,12.0,0.0,Finished,0,São Paulo Grand Prix
+2024,21,77,,11.0,13.0,0.0,Finished,0,São Paulo Grand Prix
+2024,21,14,,9.0,14.0,0.0,Finished,0,São Paulo Grand Prix
+2024,21,24,,19.0,15.0,0.0,Finished,0,São Paulo Grand Prix
+2024,21,55,,20.0,16.0,0.0,Retired,0,São Paulo Grand Prix
+2024,21,43,,16.0,17.0,0.0,Retired,0,São Paulo Grand Prix
+2024,21,23,,7.0,18.0,0.0,Did not start,0,São Paulo Grand Prix
+2024,21,18,,10.0,19.0,0.0,Did not start,0,São Paulo Grand Prix
+2024,21,27,,18.0,20.0,0.0,Disqualified,0,São Paulo Grand Prix
+2024,22,63,,1.0,1.0,25.0,Finished,1,Las Vegas Grand Prix
+2024,22,44,,10.0,2.0,18.0,Finished,0,Las Vegas Grand Prix
+2024,22,55,,2.0,3.0,15.0,Finished,0,Las Vegas Grand Prix
+2024,22,16,,4.0,4.0,12.0,Finished,0,Las Vegas Grand Prix
+2024,22,1,,5.0,5.0,10.0,Finished,0,Las Vegas Grand Prix
+2024,22,4,,6.0,6.0,9.0,Finished,0,Las Vegas Grand Prix
+2024,22,81,,8.0,7.0,6.0,Finished,0,Las Vegas Grand Prix
+2024,22,27,,9.0,8.0,4.0,Finished,0,Las Vegas Grand Prix
+2024,22,22,,7.0,9.0,2.0,Finished,0,Las Vegas Grand Prix
+2024,22,11,,15.0,10.0,1.0,Finished,0,Las Vegas Grand Prix
+2024,22,14,,16.0,11.0,0.0,Finished,0,Las Vegas Grand Prix
+2024,22,20,,12.0,12.0,0.0,Finished,0,Las Vegas Grand Prix
+2024,22,24,,13.0,13.0,0.0,Finished,0,Las Vegas Grand Prix
+2024,22,43,,20.0,14.0,0.0,Finished,0,Las Vegas Grand Prix
+2024,22,18,,18.0,15.0,0.0,Finished,0,Las Vegas Grand Prix
+2024,22,30,,14.0,16.0,0.0,Finished,0,Las Vegas Grand Prix
+2024,22,31,,11.0,17.0,0.0,Lapped,0,Las Vegas Grand Prix
+2024,22,77,,19.0,18.0,0.0,Lapped,0,Las Vegas Grand Prix
+2024,22,23,,17.0,19.0,0.0,Retired,0,Las Vegas Grand Prix
+2024,22,10,,3.0,20.0,0.0,Retired,0,Las Vegas Grand Prix
+2024,23,1,,2.0,1.0,25.0,Finished,1,Qatar Grand Prix
+2024,23,16,,5.0,2.0,18.0,Finished,0,Qatar Grand Prix
+2024,23,81,,4.0,3.0,15.0,Finished,0,Qatar Grand Prix
+2024,23,63,,1.0,4.0,12.0,Finished,0,Qatar Grand Prix
+2024,23,10,,11.0,5.0,10.0,Finished,0,Qatar Grand Prix
+2024,23,55,,7.0,6.0,8.0,Finished,0,Qatar Grand Prix
+2024,23,14,,8.0,7.0,6.0,Finished,0,Qatar Grand Prix
+2024,23,24,,12.0,8.0,4.0,Finished,0,Qatar Grand Prix
+2024,23,20,,10.0,9.0,2.0,Finished,0,Qatar Grand Prix
+2024,23,4,,3.0,10.0,2.0,Finished,0,Qatar Grand Prix
+2024,23,77,,13.0,11.0,0.0,Finished,0,Qatar Grand Prix
+2024,23,44,,6.0,12.0,0.0,Finished,0,Qatar Grand Prix
+2024,23,22,,14.0,13.0,0.0,Finished,0,Qatar Grand Prix
+2024,23,30,,17.0,14.0,0.0,Finished,0,Qatar Grand Prix
+2024,23,23,,16.0,15.0,0.0,Lapped,0,Qatar Grand Prix
+2024,23,27,,18.0,16.0,0.0,Retired,0,Qatar Grand Prix
+2024,23,11,,9.0,17.0,0.0,Retired,0,Qatar Grand Prix
+2024,23,18,,15.0,18.0,0.0,Retired,0,Qatar Grand Prix
+2024,23,43,,19.0,19.0,0.0,Retired,0,Qatar Grand Prix
+2024,23,31,,20.0,20.0,0.0,Retired,0,Qatar Grand Prix
+2024,24,4,,1.0,1.0,25.0,Finished,1,Abu Dhabi Grand Prix
+2024,24,55,,3.0,2.0,18.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,16,,19.0,3.0,15.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,44,,16.0,4.0,12.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,63,,6.0,5.0,10.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,1,,4.0,6.0,8.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,10,,5.0,7.0,6.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,27,,7.0,8.0,4.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,14,,8.0,9.0,2.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,81,,2.0,10.0,1.0,Finished,0,Abu Dhabi Grand Prix
+2024,24,23,,18.0,11.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,24,22,,11.0,12.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,24,24,,15.0,13.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,24,18,,13.0,14.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,24,61,,17.0,15.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,24,20,,14.0,16.0,0.0,Lapped,0,Abu Dhabi Grand Prix
+2024,24,30,,12.0,17.0,0.0,Retired,0,Abu Dhabi Grand Prix
+2024,24,77,,9.0,18.0,0.0,Retired,0,Abu Dhabi Grand Prix
+2024,24,43,,20.0,19.0,0.0,Retired,0,Abu Dhabi Grand Prix
+2024,24,11,,10.0,20.0,0.0,Retired,0,Abu Dhabi Grand Prix
