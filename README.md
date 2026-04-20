@@ -78,6 +78,9 @@
     ``` python
     train = df[df['season'] < 2024]
     test = df[df['season'] >= 2024]
-    
+    ``` 
+
     Principalmente el modelo no predice con mucha exactitud por la falta de datos con la que fue entrenada, por ahora da una exactitud de 37.5 por ganador de cada carrera. Lo cual lo compara con los ganadores reales de cada carrera.
 
+    ``` python
+    ``` 

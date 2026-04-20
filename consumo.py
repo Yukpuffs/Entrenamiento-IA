@@ -88,9 +88,9 @@ dataset = build_dataset()
 print(dataset.head())
 
 
-dataset = dataset.sort_values(by=['season', 'round'])
+dataset = dataset.sort_values(by=['season', 'round']) # organize dataset for season and round
 
-output_path = os.path.abspath('f1_dataset.csv')
+output_path = os.path.abspath('f1_dataset.csv') 
 
 if dataset.empty:
     print("Dataset vacío, no se generó CSV")
