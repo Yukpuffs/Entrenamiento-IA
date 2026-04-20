@@ -11,7 +11,7 @@ features = [
     'GridPosition',
     'AvgFinishAtTrack',
     'RecentForm',
-    'ConstructorPerformance'
+    'ConstructorPerformance',
 ]
 
 X = df[features]
@@ -20,8 +20,8 @@ y = df['IsWinner']
 df = df.sort_values(by=['season', 'round'])
 
 # Usar últimas temporadas como test
-train = df[df['season'] < 2023]
-test = df[df['season'] >= 2023]
+train = df[df['season'] < 2024]
+test = df[df['season'] >= 2024]
 
 X_train = train[features]
 y_train = train['IsWinner']
@@ -70,7 +70,6 @@ print("\nAccuracy por carrera:", accuracy)
 print("\nEjemplo predicciones:")
 print(predicted_winners.head())
 
-# Usa el df_test que ya creaste (con columnas: pred, season, round, driverId, ...)
 df_plot = df_test.copy()
 
 def plot_top_drivers(season, round_num, top_n=10):
@@ -79,10 +78,9 @@ def plot_top_drivers(season, round_num, top_n=10):
     race = race.sort_values(by='pred', ascending=False).head(top_n)
 
     colors = plt.cm.viridis(race['pred'] / race['pred'].max())
-    plt.bar(race['driverId'].astype(str), race['pred'], color=colors)
 
     plt.figure()
-    plt.bar(race['driverId'].astype(str), race['pred'], color="Paired")
+    plt.bar(race['driverId'].astype(str), race['pred'], color = colors )
     plt.title(f'Probabilidad de ganar - Season {season} Round {round_num}')
     plt.xlabel('Driver')
     plt.ylabel('Probabilidad')
@@ -90,5 +88,4 @@ def plot_top_drivers(season, round_num, top_n=10):
     plt.tight_layout()
     plt.show()
 
-plot_top_drivers(2024, 9)
-
+plot_top_drivers(2024, 2)

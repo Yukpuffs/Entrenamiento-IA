@@ -23,7 +23,7 @@ df['AvgFinishAtTrack'] = (
 df['RecentForm'] = (
     df
     .groupby('driverId')['FinishingPosition']
-    .transform(lambda x: x.shift().rolling(5).mean())
+    .transform(lambda x: x.shift().rolling(10).mean())
 )
 
 # 3. Mejora desde grid
