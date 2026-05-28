@@ -11,41 +11,70 @@ seasons = [2018, 2019, 2020, 2021, 2022, 2023, 2024] # years for extrac informat
 
 def extract_race_results(season, round_num):
     try:
-        session = fastf1.get_session(season, round_num, 'R') # information only for race
-        session.load(telemetry=False, weather=False) 
+        session = fastf1.get_session(season, round_num, 'R')
+        session.load(telemetry=True, weather=True)
 
         resultados = session.results
 
         if resultados is None or resultados.empty:
             return None
 
-        race_info = { # Info race only
+        weather = session.weather_data
+
+        avg_air_temp = weather['AirTemp'].mean()
+        avg_track_temp = weather['TrackTemp'].mean()
+        avg_humidity = weather['Humidity'].mean()
+        avg_wind_speed = weather['WindSpeed'].mean()
+
+        # Si en algún momento llovió
+        rainfall = weather['Rainfall'].any()
+
+        race_info = {
             'season': season,
             'round': round_num,
-            'raceName': session.event['EventName']
+            'raceName': session.event['EventName'],
+            'AvgAirTemp': round(avg_air_temp, 2),
+            'AvgTrackTemp': round(avg_track_temp, 2),
+            'AvgHumidity': round(avg_humidity, 2),
+            'AvgWindSpeed': round(avg_wind_speed, 2),
+            'Rainfall': int(rainfall)
         }
 
-        race_data = [] # list to store the extracted information 
+        race_data = []
 
-        for _, driver in resultados.iterrows(): # iterator for a dataframe
+        for _, driver in resultados.iterrows():
+
+            driver_number = driver.get('DriverNumber')
+
+            laps = session.laps.pick_drivers(driver_number)
+
+            # PIT STOPS
+            pit_stops = laps['Stint'].nunique() - 1
+
+            # LLANTAS
+            tire_compounds = laps['Compound'].dropna().unique()
+            tire_compounds = ",".join(tire_compounds)
+
             position = driver.get('Position')
 
-            row = { # Information to be extrated
+            row = {
                 'season': season,
                 'round': round_num,
-                'driverId': driver.get('DriverNumber'),
+                'driverId': driver_number,
                 'constructorId': driver.get('TeamID'),
                 'GridPosition': driver.get('GridPosition'),
                 'FinishingPosition': position,
                 'Points': driver.get('Points', 0),
                 'Status': driver.get('Status'),
+                'PitStops': pit_stops,
+                'TireCompounds': tire_compounds,
                 'IsWinner': 1 if position == 1 else 0,
                 **race_info
             }
 
-            race_data.append(row) 
+            race_data.append(row)
 
-        return pd.DataFrame(race_data) # Data structure
+        return pd.DataFrame(race_data)
 
     except Exception as e:
         print(f"Error en {season} - Round {round_num}: {e}")
